@@ -1,0 +1,4 @@
+AVIC-RZ501 R7 UTC+2..12 TEST. Pioneer graphics.
+SH4 simulation with mocked NFile, GetUTC and GUI, no device test. Display only.
+56 files checked. R4 graphics unchanged.
+4d5d01989bee1bc4ae5e31d8db083135db6777a5ac7d22d7cfc1e5eede044a49

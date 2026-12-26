@@ -1,0 +1,378 @@
+﻿Текст;Поле;Высота;Шрифт;Ширина;Экран;Индекс
+Формат экрана;266;55;P_FONT_20x24;163.98;AV/AVAUX/BaseOpe.lyt;94
+Счёт;66;24;M_FONT_18x22;46.66;CommonMenu/Gesture/GuideETA.lyt;228
+ОК;82;26;P_FONT_20x24;30.94;Prts/Menu/TitleBar.lyt;173
+Прочее;82;26;P_FONT_20x24;77.19;Prts/Menu/TitleBar.lyt;197
+Фильтр;90;32;P_FONT_16x20;66.17;Prts/Menu/TitleBar.lyt;221
+Слово;121;38;M_FONT_22x26;72.67;Prts/Menu/TitleBar.lyt;245
+Прочее;82;26;P_FONT_20x24;77.19;Prts/Btn/Cmd258_T1_M.lyt;66
+Фильтр;90;32;P_FONT_16x20;66.17;Prts/Btn/Cmd259_T1_M.lyt;61
+Место;86;52;P_FONT_20x24;69.47;AV/DTV/TouchPanel.lyt;34
+Цифры;86;52;P_FONT_20x24;78.46;AV/DTV/TouchPanel.lyt;52
+Жёлт.;74;26;P_FONT_20x24;64.11;AV/DTV/TouchPanel.lyt;64
+Зел.;74;26;P_FONT_20x24;43.96;AV/DTV/TouchPanel.lyt;74
+Красн.;74;26;P_FONT_20x24;66.87;AV/DTV/TouchPanel.lyt;89
+Синий;74;26;P_FONT_20x24;66.41;AV/DTV/TouchPanel.lyt;99
+Каналы;120;26;P_FONT_20x24;79.07;AV/DTV/VideoOpe.lyt;298
+Версия ПО;266;55;P_FONT_20x24;112.51;AV/DTV/VideoOpe.lyt;419
+Уведомления;266;55;P_FONT_20x24;148.54;AV/DTV/VideoOpe.lyt;432
+ОК;119;26;P_FONT_20x24;30.94;Prts/Menu/AvSearchVk.lyt;15
+Удал.;66;26;P_FONT_20x24;60.0;Prts/Menu/AvSearchVk.lyt;25
+с;74;26;P_FONT_20x24;11.19;Prts/Menu/AvSearchVk.lyt;40
+мин;74;26;P_FONT_20x24;41.96;Prts/Menu/AvSearchVk.lyt;60
+Далее;86;55;P_FONT_20x24;66.38;AV/DvdVideo/BaseOpe.lyt;288
+Проп.;86;55;P_FONT_20x24;58.49;AV/DvdVideo/BaseOpe.lyt;364
+Меню;86;55;P_FONT_20x24;61.67;AV/DvdVideo/BaseOpe.lyt;408
+Меню;86;55;P_FONT_20x24;61.67;AV/DvdVideo/BaseOpe.lyt;423
+Повтор;86;55;P_FONT_20x24;79.59;AV/DvdVideo/BaseOpe.lyt;438
+Назад;86;55;P_FONT_20x24;64.99;AV/DvdVideo/BaseOpe.lyt;460
+Закл.;86;55;P_FONT_20x24;55.78;AV/DvdVideo/BaseOpe.lyt;476
+Номер;86;55;P_FONT_20x24;69.52;AV/DvdVideo/BaseOpe.lyt;494
+Смена Л/П;120;26;P_FONT_20x24;112.61;AV/DvdVideo/BaseOpe.lyt;510
+Сп.;66;26;P_FONT_20x24;32.04;Prts/VK/VKCandidate.lyt;40
+ОК;86;52;P_FONT_20x24;30.94;AV/DvdVideo/TouchOpe1.lyt;79
+ОК;86;52;P_FONT_20x24;30.94;AV/DvdVideo/TouchOpe1.lyt;92
+Формат экрана;266;55;P_FONT_20x24;163.98;AV/HDMI/BaseOpe.lyt;94
+Меню;146;26;P_FONT_20x24;61.67;Prts/Btn/Cmd4_T1_M.lyt;67
+Альбом;528;26;P_FONT_20x24;83.97;AV/SdUsb/DelAlbumList.lyt;38
+Детали;104;42;P_FONT_22x26;88.77;Map/OverMap/MapDisableScale.lyt;203
+Обзор;104;42;P_FONT_22x26;73.81;Map/OverMap/MapDisableScale.lyt;219
+Эт. 25;76;22;P_FONT_16x20;50.06;Map/OverMap/MapDisableScale_R.lyt;98
+Детали;104;42;P_FONT_22x26;88.77;Map/OverMap/MapDisableScale_R.lyt;115
+Обзор;104;42;P_FONT_22x26;73.81;Map/OverMap/MapDisableScale_R.lyt;131
+Эт. 25;76;22;P_FONT_16x20;50.06;Map/OverMap/MapScaleImp_R.lyt;183
+Детали;104;42;P_FONT_22x26;88.77;Map/OverMap/MapScaleImp_R.lyt;200
+Обзор;104;42;P_FONT_22x26;73.81;Map/OverMap/MapScaleImp_R.lyt;216
+Детали;104;42;P_FONT_22x26;88.77;Map/OverMap/MapLimitScale.lyt;120
+Обзор;104;42;P_FONT_22x26;73.81;Map/OverMap/MapLimitScale.lyt;136
+Детали;104;42;P_FONT_22x26;88.77;Map/OverMap/MapGeneralScale.lyt;251
+Обзор;104;42;P_FONT_22x26;73.81;Map/OverMap/MapGeneralScale.lyt;273
+Эт. 25;86;24;P_FONT_18x22;56.32;Map/OverMap/MapGScale_Twin.lyt;250
+Детали;104;42;P_FONT_22x26;88.77;Map/OverMap/MapGScale_Twin.lyt;499
+Обзор;104;42;P_FONT_22x26;73.81;Map/OverMap/MapGScale_Twin.lyt;515
+Детали;104;42;P_FONT_22x26;88.77;Map/OverMap/MapGScale_Twin.lyt;713
+Обзор;104;42;P_FONT_22x26;73.81;Map/OverMap/MapGScale_Twin.lyt;729
+Эт. 25;86;24;P_FONT_18x22;56.32;Map/OverMap/MapGScale_Twin.lyt;838
+Эт. 25;86;24;P_FONT_18x22;56.32;Map/OverMap/MapNoCloseBtnScale.lyt;136
+Детали;104;42;P_FONT_22x26;88.77;Map/OverMap/MapNoCloseBtnScale.lyt;153
+Обзор;104;42;P_FONT_22x26;73.81;Map/OverMap/MapNoCloseBtnScale.lyt;169
+Детали;104;42;P_FONT_22x26;88.77;Map/OverMap/LogScale.lyt;165
+Обзор;104;42;P_FONT_22x26;73.81;Map/OverMap/LogScale.lyt;182
+Детали;104;42;P_FONT_22x26;88.77;Map/OverMap/LogScale.lyt;332
+Обзор;104;42;P_FONT_22x26;73.81;Map/OverMap/LogScale.lyt;348
+Счёт;66;24;M_FONT_18x22;46.66;Map/OverMap/GuideETA.lyt;467
+Счёт;66;24;M_FONT_18x22;46.66;Map/OverMap/GuideETA_PsideMap.lyt;466
+Вид;66;38;P_FONT_20x24;40.79;Map/OverMap/MapViewBtn.lyt;14
+Инфо;66;38;P_FONT_20x24;60.61;Map/OverMap/MapViewBtn_PSideMap.lyt;14
+Вид;104;38;P_FONT_20x24;40.79;Map/OverMap/MapViewDisBtn.lyt;14
+Вид;104;38;P_FONT_20x24;40.79;Map/OverMap/MapViewDisBtn_Other.lyt;14
+Точно;94;26;P_FONT_20x24;66.08;Map/OverMap/Map8AirHide.lyt;46
+Точно;94;26;P_FONT_20x24;66.08;Map/OverMap/Map8AirShow.lyt;67
+Задайте направление.;770;38;P_FONT_20x24;237.27;Settings/PointEdit/PointPosition.lyt;15
+Мал.;66;26;P_FONT_20x24;49.35;Settings/PointEdit/Point3DMarkDetail.lyt;57
+Задайте направление.;770;38;P_FONT_20x24;237.27;Settings/PointEdit/PointDir.lyt;18
+Далее;82;22;P_FONT_16x20;53.1;Prts/MenuBar/MenuBar3.lyt;185
+Назад;82;22;P_FONT_16x20;51.99;Prts/MenuBar/MenuBar3.lyt;201
+Цвет;82;54;P_FONT_20x24;54.27;Info/Route/ChoiceMap.lyt;58
+Выбор;102;26;P_FONT_20x24;67.5;Info/Route/ChoiceMap.lyt;70
+Цена;120;28;P_FONT_16x20;42.14;Info/Route/RouteInfo.lyt;164
+В пути;120;28;P_FONT_16x20;56.16;Info/Route/RouteInfo.lyt;179
+Сортировка;168;26;M_FONT_22x26;141.5;NAVI/Around/Searching.lyt;30
+Сортировка;168;26;M_FONT_22x26;141.5;NAVI/Around/SrchAroundResult.lyt;58
+Назад;82;22;P_FONT_16x20;51.99;Prts/ScrollBar/ScrollBar1.lyt;154
+Далее;82;22;P_FONT_16x20;53.1;Prts/ScrollBar/ScrollBar1.lyt;169
+Сортировка;168;26;M_FONT_22x26;141.5;NAVI/Name/SrchName50Result_En.lyt;50
+Сортировка;168;26;M_FONT_22x26;141.5;NAVI/Name/SrchName50Result.lyt;66
+Сортировка;168;26;M_FONT_22x26;141.5;NAVI/Name/SrchNameMatchResult.lyt;50
+Сортировка;168;26;M_FONT_22x26;141.5;NAVI/Name/SrchNameNearResult.lyt;67
+Сортировка;168;26;M_FONT_22x26;141.5;Info/Route/ViaAddPoint.lyt;149
+ОК;82;26;P_FONT_20x24;30.94;NAVI/Type/SrchMap.lyt;44
+Из сохранённых мест;671;26;P_FONT_20x24;229.85;NAVI/Type/SrchTypeList.lyt;89
+Найти рядом;671;26;P_FONT_20x24;142.4;NAVI/Type/SrchTypeList.lyt;114
+По категории;671;26;P_FONT_20x24;146.92;NAVI/Type/SrchTypeList.lyt;139
+По номеру телефона;671;26;P_FONT_20x24;227.27;NAVI/Type/SrchTypeList.lyt;164
+По адресу;671;26;P_FONT_20x24;109.42;NAVI/Type/SrchTypeList.lyt;189
+Общий поиск;671;26;P_FONT_20x24;142.43;NAVI/Type/SrchTypeList.lyt;214
+Съезды;132;26;P_FONT_20x24;85.84;Info/Route/DetailEdit.lyt;31
+Старт;132;26;P_FONT_20x24;65.14;Info/Route/DetailEdit.lyt;47
+Сброс;132;26;P_FONT_20x24;63.97;Info/Route/DetailEdit.lyt;63
+Дата/час;132;26;P_FONT_20x24;97.33;Info/Route/DetailEdit.lyt;79
+Заехать;132;26;P_FONT_20x24;86.72;Info/Route/DetailEdit.lyt;102
+Заехать;132;26;P_FONT_20x24;86.72;Prts/Btn/Popup8_T1M1_M.lyt;77
+Отменить;671;26;P_FONT_20x24;110.23;Info/Route/IcEdit.lyt;34
+Выезд с трассы;671;26;P_FONT_20x24;165.94;Info/Route/IcEdit.lyt;50
+Въезд на трассу;671;26;P_FONT_20x24;175.41;Info/Route/IcEdit.lyt;65
+ОК;82;26;P_FONT_20x24;30.94;Info/Route/ViaSort.lyt;272
+По расстоянию;372;28;P_FONT_22x26;179.58;Info/Route/ViaSortList.lyt;12
+По пути;372;28;P_FONT_22x26;94.52;Info/Route/ViaSortList.lyt;25
+Вручную;372;28;P_FONT_22x26;102.75;Info/Route/ViaSortList.lyt;38
+Старый;96;28;P_FONT_22x26;89.56;Info/Route/RouteAdviser.lyt;17
+Новый;96;28;P_FONT_22x26;77.46;Info/Route/RouteAdviser.lyt;34
+м;18;32;P_FONT_16x20;13.02;Interrupt/RouteAdviser/AnotherRouteInfo.lyt;24
+км;82;32;P_FONT_16x20;23.04;Interrupt/RouteAdviser/AnotherRouteInfo.lyt;100
+Дист.;64;28;P_FONT_16x20;48.16;Interrupt/RouteAdviser/AnotherRouteInfo.lyt;202
+Карта;102;26;P_FONT_20x24;62.9;Info/Route/Choice.lyt;28
+В путь;139;32;P_FONT_24x28;82.84;Info/Route/Choice.lyt;141
+План может изменить маршрут.;429;34;P_FONT_18x22;314.48;Map/SetAsDest/Result.lyt;139
+От;24;24;P_FONT_12x16;18.3;Menu/RakuRakuMenu/SwitchRouteInfo.lyt;532
+От;24;24;P_FONT_12x16;18.3;Menu/RakuRakuMenu/SwitchRouteInfo.lyt;614
+Назад;117;32;P_FONT_16x20;51.99;Prts/Btn/Cmd387_T1M1_M.lyt;61
+Быстро и Эко: 1 путь. Остальные режимы: 6.;594;58;P_FONT_16x20;382.37;Info/Route/Condition.lyt;10
+Найти путь;152;32;P_FONT_24x28;147.87;Info/Route/Condition.lyt;105
+Паромы;297;38;P_FONT_20x24;85.04;Info/Route/Condition.lyt;382
+Платные дороги;297;38;P_FONT_20x24;178.26;Info/Route/Condition.lyt;396
+Критерии;176;38;P_FONT_20x24;104.15;Info/Route/Condition.lyt;410
+Пропуск;128;26;P_FONT_20x24;90.18;Info/Route/Edit.lyt;51
+Стереть;128;26;P_FONT_20x24;90.21;Info/Route/Edit.lyt;64
+Место;99;26;P_FONT_20x24;69.47;Map/BackToMap/SUB_LockOnInfo.lyt;24
+Объект;99;26;P_FONT_20x24;84.42;Map/BackToMap/SUB_LockOnInfo.lyt;37
+Сп.;36;22;P_FONT_16x20;25.63;Map/BackToMap/SUB_LockOnInfo.lyt;269
+Детали;104;42;P_FONT_22x26;88.77;Map/OverMap/MapClipScale.lyt;126
+Обзор;104;42;P_FONT_22x26;73.81;Map/OverMap/MapClipScale.lyt;142
+"Одностор.
+100 м";126;48;P_FONT_16x20;90.73;View/ViewSet/MapModeChange.lyt;118
+Курс;89;26;P_FONT_20x24;50.77;View/ViewSet/MapModeChange.lyt;134
+Дороги;121;26;P_FONT_20x24;80.61;View/ViewSet/MapModeChange.lyt;149
+Крупно;121;26;P_FONT_20x24;77.74;View/ViewSet/MapModeChange.lyt;162
+Обычный вид;170;26;P_FONT_20x24;146.23;View/ViewSet/MapModeChange.lyt;175
+Обычный вид;178;26;P_FONT_20x24;146.23;View/ViewSet/MapModeChange.lyt;275
+Очистить поиск;190;26;P_FONT_20x24;173.41;View/ViewSet/MapModeChange.lyt;312
+Доб.;82;26;P_FONT_20x24;48.43;View/ViewSet/ScaleSet.lyt;21
+Объект;112;26;P_FONT_20x24;84.42;Map/Highway/HighwayInfoOver.lyt;778
+Объект;104;38;P_FONT_20x24;84.42;Map/Highway/HighwayInfoOver.lyt;807
+Пуск;104;34;P_FONT_18x22;46.82;Map/Highway/HighwayInfoOver.lyt;824
+Снг;44;26;P_FONT_20x24;38.14;Info/WeatherLive/Forecast.lyt;219
+Сн.;44;26;P_FONT_20x24;32.04;Info/WeatherLive/Forecast.lyt;233
+Лв;44;26;P_FONT_20x24;28.59;Info/WeatherLive/Forecast.lyt;247
+Дж;44;26;P_FONT_20x24;37.06;Info/WeatherLive/Forecast.lyt;261
+Об.;44;26;P_FONT_20x24;35.22;Info/WeatherLive/Forecast.lyt;275
+Ясн;44;26;P_FONT_20x24;37.51;Info/WeatherLive/Forecast.lyt;289
+Щётки;80;24;P_FONT_18x22;64.32;Info/WeatherLive/Forecast.lyt;459
+Уют;80;24;P_FONT_18x22;41.32;Info/WeatherLive/Forecast.lyt;476
+Темп.;80;24;P_FONT_18x22;55.49;Info/WeatherLive/Forecast.lyt;493
+Осадки;80;24;P_FONT_18x22;72.61;Info/WeatherLive/Forecast.lyt;510
+Тут;66;26;M_FONT_22x26;46.18;Info/WeatherLive/Forecast.lyt;630
+Прогноз погоды;330;26;P_FONT_20x24;176.45;Info/WeatherLive/Forecast.lyt;666
+Снег;60;24;P_FONT_18x22;45.4;Info/WeatherLive/MapAmedas.lyt;203
+(мин);66;26;P_FONT_20x24;61.96;Info/WeatherLive/MapAmedas.lyt;242
+Тут;66;26;M_FONT_22x26;46.18;Info/WeatherLive/MapAmedas.lyt;976
+Мин.;80;24;P_FONT_18x22;45.31;Info/WeatherLive/WeekForecast.lyt;45
+Макс.;80;24;P_FONT_18x22;53.96;Info/WeatherLive/WeekForecast.lyt;59
+Осадки;80;24;P_FONT_18x22;72.61;Info/WeatherLive/WeekForecast.lyt;127
+Снег;66;26;P_FONT_20x24;50.45;Info/WeatherLive/WeekForecast.lyt;166
+Дж;66;26;P_FONT_20x24;37.06;Info/WeatherLive/WeekForecast.lyt;180
+Об.;66;26;P_FONT_20x24;35.22;Info/WeatherLive/WeekForecast.lyt;194
+Ясно;66;26;P_FONT_20x24;50.73;Info/WeatherLive/WeekForecast.lyt;208
+Тут;66;26;M_FONT_22x26;46.18;Info/WeatherLive/WeekForecast.lyt;475
+Прогноз на неделю;330;26;P_FONT_20x24;206.76;Info/WeatherLive/WeekForecast.lyt;498
+Запад Японии;372;28;P_FONT_22x26;162.49;Info/WeatherLive/AreaSet.lyt;12
+Центр Японии;372;28;P_FONT_22x26;165.78;Info/WeatherLive/AreaSet.lyt;25
+Восток Японии;372;28;P_FONT_22x26;175.84;Info/WeatherLive/AreaSet.lyt;38
+Вся страна;372;28;P_FONT_22x26;126.63;Info/WeatherLive/AreaSet.lyt;51
+Данные AMeDAS;312;28;P_FONT_22x26;193.77;Info/WeatherLive/DataSet.lyt;12
+Прогноз на неделю;312;28;P_FONT_22x26;227.43;Info/WeatherLive/DataSet.lyt;24
+Прогноз погоды;312;28;P_FONT_22x26;194.09;Info/WeatherLive/DataSet.lyt;36
+Неделя;88;38;P_FONT_20x24;81.42;Info/WeatherLive/InfoGet.lyt;63
+Погода;88;38;P_FONT_20x24;79.52;Info/WeatherLive/InfoGet.lyt;106
+Загрузка данных прервана.;770;38;P_FONT_20x24;291.66;Info/WeatherLive/Menu.lyt;15
+Загрузить;182;26;P_FONT_20x24;112.17;Info/WeatherLive/Menu.lyt;72
+Звонок;110;38;P_FONT_20x24;76.94;Settings/VolumeSet/VolumeSet_Part.lyt;33
+Речь;110;38;P_FONT_20x24;48.67;Settings/VolumeSet/VolumeSet_Part.lyt;75
+Кнопки;110;38;P_FONT_20x24;77.76;Settings/VolumeSet/VolumeSet_Part.lyt;147
+Гид;110;38;P_FONT_20x24;39.94;Settings/VolumeSet/VolumeSet_Part.lyt;189
+Экстренное сообщение;260;38;P_FONT_20x24;250.81;Map/OverMap/FM_S.lyt;15
+Экстренное сообщение;260;38;P_FONT_20x24;250.81;Map/OverMap/FM_S.lyt;27
+Экстренное сообщение;260;38;P_FONT_20x24;250.81;Prts/Btn/MO125_M1_T2.lyt;81
+Экстренное сообщение;260;38;P_FONT_20x24;250.81;Prts/Btn/MO124_M1_T2.lyt;81
+К.;36;22;P_FONT_16x20;15.32;Map/OverMap/GuideHWYSignPost.lyt;81
+К.;36;22;P_FONT_16x20;15.32;Map/OverMap/GuideHWYSignPost.lyt;170
+Гид;109;26;M_FONT_22x26;43.94;Map/OverMap/GuideMagShowBtn.lyt;18
+Гид;100;26;M_FONT_22x26;43.94;Map/OverMap/GuideMagShowBtn.lyt;34
+Гид;100;26;M_FONT_22x26;43.94;Map/OverMap/GuideMagShowBtn.lyt;50
+До:;72;32;P_FONT_16x20;28.8;Settings/FuelCostSet/ElectParamCorrection.lyt;59
+Ср. расход;154;38;P_FONT_20x24;113.36;Settings/FuelCostSet/ElectParamCorrection.lyt;74
+Ср. расход;176;38;P_FONT_20x24;113.36;Settings/FuelCostSet/ParamCorrection.lyt;48
+До:;72;32;P_FONT_16x20;28.8;Settings/FuelCostSet/ParamCorrection.lyt;136
+Трасса;154;38;P_FONT_20x24;73.33;Settings/FuelCostSet/ParamCorrection.lyt;151
+До:;72;32;P_FONT_16x20;28.8;Settings/FuelCostSet/ParamCorrection.lyt;249
+Дорога;154;38;P_FONT_20x24;78.97;Settings/FuelCostSet/ParamCorrection.lyt;264
+Данные авто;198;26;P_FONT_20x24;138.14;Settings/FuelCostSet/ParamSetPresumeOff.lyt;28
+Данные авто;198;26;P_FONT_20x24;138.14;Settings/FuelCostSet/ParamSetPresumeOff.lyt;40
+Данные авто;198;26;P_FONT_20x24;138.14;Settings/FuelCostSet/ParamSetPresumeOff.lyt;52
+Пример > 200.010.001.100;770;38;P_FONT_20x24;266.32;Settings/BTSet/ProvDnsVK.lyt;22
+Параметры;154;38;P_FONT_20x24;121.58;Settings/BTSet/ProvPreChange.lyt;67
+Активные;154;38;P_FONT_20x24;109.13;Settings/BTSet/ProvPreChange.lyt;82
+Сброс провайдера;246;26;P_FONT_20x24;195.9;Settings/BTSet/ProvPreChange.lyt;134
+Удал.;90;32;P_FONT_20x24;60.0;Settings/BTSet/ProfileSelect.lyt;19
+Связь NaviCon;726;38;P_FONT_20x24;153.24;Settings/BTSet/ProfileSelect.lyt;51
+Громкая связь;726;38;P_FONT_20x24;156.82;Settings/BTSet/ProfileSelect.lyt;75
+Фильтр;90;32;P_FONT_20x24;82.71;Prts/Btn/Cmd396_T1_M.lyt;61
+Передача;363;26;P_FONT_20x24;102.2;Settings/MySetupSet/MySetupBTMenu.lyt;44
+Код;363;26;P_FONT_20x24;42.12;Settings/MySetupSet/MySetupBTMenu.lyt;56
+Имя устройства;363;26;P_FONT_20x24;175.09;Settings/MySetupSet/MySetupBTMenu.lyt;68
+Изменить настройки связи;693;26;P_FONT_20x24;291.61;Settings/MySetupSet/MySetupBTMenu.lyt;83
+Устройства;693;26;P_FONT_20x24;126.89;Settings/MySetupSet/MySetupBTMenu.lyt;94
+Добавить устр.;693;26;P_FONT_20x24;166.59;Settings/MySetupSet/MySetupBTMenu.lyt;105
+Передача;363;26;P_FONT_20x24;102.2;Settings/BTSet/Menu.lyt;58
+Код;363;26;P_FONT_20x24;42.12;Settings/BTSet/Menu.lyt;70
+Имя устройства;363;26;P_FONT_20x24;175.09;Settings/BTSet/Menu.lyt;82
+Изменить настройки связи;693;26;P_FONT_20x24;291.61;Settings/BTSet/Menu.lyt;97
+Устройства;693;26;P_FONT_20x24;126.89;Settings/BTSet/Menu.lyt;108
+Добавить устр.;693;26;P_FONT_20x24;166.59;Settings/BTSet/Menu.lyt;119
+Быстрый запуск;280;38;P_FONT_20x24;173.99;Settings/MySetupSet/MySetupOutLauncher.lyt;135
+Для функций 1 и 2 нажмите соответствующую кнопку нового пульта.;770;38;P_FONT_20x24;765.54;Settings/RemoconSet/DirectSet.lyt;14
+Быстрый доступ 2;242;26;P_FONT_20x24;197.52;Settings/RemoconSet/DirectSet.lyt;29
+Функция 1;242;26;P_FONT_20x24;114.42;Settings/RemoconSet/DirectSet.lyt;42
+Удерживайте нужную кнопку на руле не менее 2 секунд.;770;38;P_FONT_20x24;618.6;Settings/RemoconSet/Standby.lyt;14
+Назначьте действия кнопкам на руле для управления магнитолой.;770;38;P_FONT_20x24;724.01;Settings/RemoconSet/LearnMenu.lyt;14
+Сброс;372;28;P_FONT_22x26;70.37;Settings/RemoconSet/LearnMenu.lyt;24
+Назначение кнопок;372;28;P_FONT_22x26;226.96;Settings/RemoconSet/LearnMenu.lyt;37
+Завершить настройку;372;26;P_FONT_20x24;236.12;Settings/MySetupSet/MySetupEnd.lyt;25
+Добро пожаловать!;770;48;P_FONT_24x28;258.32;Settings/MySetupSet/MySetupEnd.lyt;52
+Начать настройку;372;26;P_FONT_20x24;194.45;Settings/MySetupSet/MySetupMenu.lyt;25
+Добро пожаловать!;770;48;P_FONT_24x28;258.32;Settings/MySetupSet/MySetupMenu.lyt;49
+Для этой модели недоступно. Нажмите «Далее» или «Выход».;770;76;P_FONT_20x24;672.99;Settings/MySetupSet/MySetupProbe.lyt;17
+Сбор и отправка данных о пробках для сервисов Smart Loop.;770;38;P_FONT_20x24;648.12;Settings/MySetupSet/MySetupProbe.lyt;53
+Для этой модели недоступно. Нажмите «Далее» или «Выход».;770;76;P_FONT_20x24;672.99;Settings/MySetupSet/MySetupRegister.lyt;18
+QR-код: пробки SmartLoop на 30 дней. Далее нужна регистрация.;770;38;P_FONT_20x24;698.96;Settings/MySetupSet/MySetupRegister.lyt;100
+Другой адаптер;372;28;P_FONT_22x26;192.32;Settings/BusinessSet/TerminalSet.lyt;12
+Связь 3;145;32;P_FONT_16x20;64.73;Info/System/InstallationStatus_StdCon3.lyt;139
+Подсветка;440;38;P_FONT_20x24;116.57;Info/System/InstallationStatus_StdCon1.lyt;94
+Меню;171;38;P_FONT_20x24;61.67;Prts/Btn/Cmd42_T1_M.lyt;62
+Меню;112;48;P_FONT_24x28;74.0;VIS/VISMessage/Detail.lyt;17
+Меню;112;48;P_FONT_24x28;74.0;VIS/VISMessage/Detail.lyt;29
+Меню;168;48;P_FONT_24x28;74.0;VIS/VISMessage/Detail.lyt;46
+Меню;112;48;P_FONT_24x28;74.0;Prts/Btn/Cmd328_T1_M.lyt;62
+Меню;112;48;P_FONT_24x28;74.0;Prts/Btn/Cmd327_T1_M.lyt;62
+Меню;168;48;P_FONT_24x28;74.0;Prts/Btn/Cmd326_T1_M.lyt;62
+История ETC;170;26;P_FONT_20x24;137.73;Menu/HomeMenu/InfoMenu.lyt;98
+Версия ПО;170;26;P_FONT_20x24;112.51;Menu/HomeMenu/InfoMenu.lyt;135
+Система;170;26;P_FONT_20x24;92.26;Menu/HomeMenu/InfoMenu.lyt;153
+Экоотчёт;170;26;P_FONT_20x24;104.21;Menu/HomeMenu/InfoMenu.lyt;172
+Погода;170;26;P_FONT_20x24;79.52;Menu/HomeMenu/InfoMenu.lyt;191
+Пробки;170;26;P_FONT_20x24;79.3;Menu/HomeMenu/InfoMenu.lyt;208
+Маршрут;170;26;P_FONT_20x24;99.44;Menu/HomeMenu/InfoMenu.lyt;227
+История ETC;170;38;P_FONT_20x24;137.73;Menu/HomeMenu/InfoMenu.lyt;353
+Версия ПО;170;38;P_FONT_20x24;112.51;Menu/HomeMenu/InfoMenu.lyt;398
+Система;170;38;P_FONT_20x24;92.26;Menu/HomeMenu/InfoMenu.lyt;420
+Экоотчёт;170;38;P_FONT_20x24;104.21;Menu/HomeMenu/InfoMenu.lyt;443
+Пробки;170;38;P_FONT_20x24;79.3;Menu/HomeMenu/InfoMenu.lyt;466
+Маршрут;170;38;P_FONT_20x24;99.44;Menu/HomeMenu/InfoMenu.lyt;489
+Изменение места возврата.;770;38;P_FONT_20x24;296.69;Settings/ReturnPlaceEdit/ReturnPlaceEdit.lyt;14
+Удалить;372;28;P_FONT_22x26;102.73;Settings/ReturnPlaceEdit/ReturnPlaceEdit.lyt;22
+Добавить;372;28;P_FONT_22x26;116.22;Settings/ReturnPlaceEdit/ReturnPlaceEdit.lyt;35
+Скрыть;372;28;P_FONT_22x26;89.31;Settings/DiscSet/DVDAngle.lyt;12
+Показать;372;28;P_FONT_22x26;111.02;Settings/DiscSet/DVDAngle.lyt;23
+Мин.;54;32;P_FONT_16x20;40.27;Settings/DiscSet/DVDLimitSet.lyt;195
+Макс.;54;32;P_FONT_16x20;47.97;Settings/DiscSet/DVDLimitSet.lyt;212
+Ограничения;363;26;P_FONT_20x24;141.49;Settings/DiscSet/DVDSet.lyt;121
+Формат ТВ;363;26;P_FONT_20x24;118.54;Settings/DiscSet/DVDSet.lyt;144
+Ракурсы;363;26;P_FONT_20x24;89.95;Settings/DiscSet/DVDSet.lyt;167
+Язык меню;363;26;P_FONT_20x24;118.23;Settings/DiscSet/DVDSet.lyt;190
+Язык звука;363;26;P_FONT_20x24;120.77;Settings/DiscSet/DVDSet.lyt;213
+Субтитры;363;26;P_FONT_20x24;109.34;Settings/DiscSet/DVDSet.lyt;236
+Панорама;372;28;P_FONT_22x26;114.65;Settings/DiscSet/TVAspect.lyt;12
+С полями;372;28;P_FONT_22x26;111.38;Settings/DiscSet/TVAspect.lyt;23
+Настройки для DVD-Video.;770;38;P_FONT_20x24;285.4;Settings/DiscSet/TVAspect.lyt;47
+Качество записи CD;297;26;P_FONT_20x24;213.68;Settings/SDSet/RecSet.lyt;133
+Автозапись;297;26;P_FONT_20x24;127.39;Settings/SDSet/RecSet.lyt;149
+Фикс. формат;372;28;P_FONT_22x26;168.25;Settings/DiscSet/VideoOutput.lyt;12
+Во весь экран;372;28;P_FONT_22x26;160.41;Settings/DiscSet/VideoOutput.lyt;23
+Задайте направление.;770;38;P_FONT_20x24;237.27;Settings/SwitchRoadSet/CarPosSet.lyt;15
+Уровень приглушения;297;38;P_FONT_20x24;239.25;Settings/VolumeSet/MuteSet.lyt;81
+Когда приглушать;297;38;P_FONT_20x24;200.32;Settings/VolumeSet/MuteSet.lyt;241
+Задайте направление.;770;38;P_FONT_20x24;237.27;Settings/SwitchRoadSet/CarDirSet.lyt;15
+Сортировка;168;26;M_FONT_22x26;141.5;Settings/AutoParking/ParkingSelect .lyt;65
+Сортировка;168;26;M_FONT_22x26;141.5;Settings/PointEdit/PointList.lyt;53
+Очистить ввод;233;26;P_FONT_20x24;163.54;Settings/NaviDataEdit/DataEditMenu.lyt;115
+Стереть поиск;233;26;P_FONT_20x24;158.15;Settings/NaviDataEdit/DataEditMenu.lyt;131
+Стереть цели;233;26;P_FONT_20x24;147.77;Settings/NaviDataEdit/DataEditMenu.lyt;147
+Набор;233;38;P_FONT_20x24;65.37;Settings/NaviDataEdit/DataEditMenu.lyt;263
+Набор;233;38;P_FONT_20x24;65.37;Settings/NaviDataEdit/DataEditMenu.lyt;282
+Набор;233;38;P_FONT_20x24;65.37;Settings/NaviDataEdit/DataEditMenu.lyt;301
+Набор;233;38;P_FONT_20x24;65.37;Settings/NaviDataEdit/DataEditMenu.lyt;320
+Набор;233;38;P_FONT_20x24;65.37;Settings/NaviDataEdit/DataEditMenu.lyt;339
+Набор;233;38;P_FONT_20x24;65.37;Settings/NaviDataEdit/DataEditMenu.lyt;358
+Эффект;220;26;P_FONT_20x24;92.49;Settings/AudioSet/Loudness.lyt;34
+Настройки;220;26;P_FONT_20x24;116.11;Settings/AudioSet/Loudness.lyt;48
+Остров;220;26;P_FONT_20x24;79.62;Settings/AudioSet/AudioSet.lyt;31
+Остров;220;26;P_FONT_20x24;79.62;Settings/AudioSet/AudioSet.lyt;42
+Остров;220;26;P_FONT_20x24;79.62;Settings/AudioSet/AudioSet.lyt;53
+Остров;220;26;P_FONT_20x24;79.62;Settings/AudioSet/AudioSet.lyt;64
+Остров;220;26;P_FONT_20x24;79.62;Settings/AudioSet/AudioSet.lyt;75
+Баланс;110;38;P_FONT_20x24;72.88;Settings/AudioSet/FB.lyt;94
+Фейдер;110;26;P_FONT_20x24;83.8;Settings/AudioSet/FB.lyt;148
+Запись на SD у дома или вручную через Smart Loop.;770;38;P_FONT_20x24;549.98;Settings/SmartLoopSet/SDStorageSet.lyt;17
+Вручную;372;28;P_FONT_22x26;102.75;Settings/SmartLoopSet/SDStorageSet.lyt;27
+Авто 500 м;372;28;P_FONT_22x26;130.58;Settings/SmartLoopSet/SDStorageSet.lyt;43
+Авто 1 км;372;28;P_FONT_22x26;117.62;Settings/SmartLoopSet/SDStorageSet.lyt;59
+Интервал;143;26;P_FONT_20x24;102.5;Settings/SmartLoopSet/TJInfoContinues.lyt;110
+Автообновление;297;26;P_FONT_20x24;182.76;Settings/SmartLoopSet/TJInfoContinues.lyt;172
+Получать данные о пробках при подключении телефона или модема.;770;38;P_FONT_20x24;750.3;Settings/SmartLoopSet/TJInfoStart.lyt;16
+Вручную;372;28;P_FONT_22x26;102.75;Settings/SmartLoopSet/TJInfoStart.lyt;26
+Авто;372;28;P_FONT_22x26;60.9;Settings/SmartLoopSet/TJInfoStart.lyt;42
+Отправлять данные Smart Loop по сети или с SD через Navi Studio.;770;38;P_FONT_20x24;707.57;Settings/SmartLoopSet/ProbeInfoSendingSet.lyt;16
+Параметры;154;38;P_FONT_20x24;121.58;Settings/ComModuleSet/ComModuleSetMenu.lyt;37
+Служба Willcom;693;26;P_FONT_20x24;171.67;Settings/ComModuleSet/ComModuleSetMenu.lyt;77
+Язык карты;374;26;P_FONT_20x24;126.09;Settings/LanguageSet/LangSet.lyt;12
+Язык меню и подсказок;374;26;P_FONT_20x24;255.36;Settings/LanguageSet/LangSet.lyt;24
+Корейский;372;28;P_FONT_22x26;126.75;Settings/LanguageSet/MapLangSet.lyt;24
+Китайский;372;28;P_FONT_22x26;127.0;Settings/LanguageSet/MapLangSet.lyt;37
+Английский;372;28;P_FONT_22x26;143.09;Settings/LanguageSet/MapLangSet.lyt;50
+Японский;372;28;P_FONT_22x26;112.4;Settings/LanguageSet/MapLangSet.lyt;63
+Выберите язык меню и голосовых подсказок.;770;38;P_FONT_20x24;492.92;Settings/LanguageSet/MenuLangSet.lyt;14
+Корейский;372;28;P_FONT_22x26;126.75;Settings/LanguageSet/MenuLangSet.lyt;24
+Английский;372;28;P_FONT_22x26;143.09;Settings/LanguageSet/MenuLangSet.lyt;50
+Японский;372;28;P_FONT_22x26;112.4;Settings/LanguageSet/MenuLangSet.lyt;63
+Кнопки пульта;372;28;P_FONT_22x26;174.87;Settings/RemoconSet/RemoconSet.lyt;12
+Кнопки руля;372;28;P_FONT_22x26;148.82;Settings/RemoconSet/RemoconSet.lyt;25
+Задние;374;26;P_FONT_20x24;77.89;Settings/EtcDsrcSet/Menu.lyt;14
+Задние;374;26;P_FONT_20x24;77.89;Settings/EtcDsrcSet/Menu.lyt;26
+Для электромобиля выберите Вкл.;770;38;P_FONT_20x24;379.87;Settings/EvSet/EvSet.lyt;14
+"Часовой
+пояс";366;76;P_FONT_20x24;88.32;Settings/SystemSet/OtherSetMenu.lyt;17
+Запрос регистрации SD для ПК отключится после привязки.;770;38;P_FONT_20x24;649.41;Settings/SDReg/SDRegMsgSet.lyt;14
+Навигация и AV;246;26;P_FONT_20x24;168.78;Settings/SystemSet/SystemSetMenu.lyt;22
+UTC+2  Калининград;372;28;P_FONT_22x26;241.24;Settings/TimeSet/VideoTimeDispSet.lyt;12
+UTC+3  Москва;372;28;P_FONT_22x26;174.89;Settings/TimeSet/VideoTimeDispSet.lyt;23
+UTC+4  Самара;372;28;P_FONT_22x26;172.3;Settings/TimeSet/VideoTimeDispSet.lyt;34
+UTC+5  Екатеринбург;372;28;P_FONT_22x26;251.62;Settings/TimeSet/VideoTimeDispSet.lyt;45
+UTC+6  Омск;372;28;P_FONT_22x26;149.54;Settings/TimeSet/VideoTimeDispSet.lyt;56
+UTC+7  Новосибирск;372;28;P_FONT_22x26;241.42;Settings/TimeSet/VideoTimeDispSet.lyt;67
+UTC+8  Иркутск;372;28;P_FONT_22x26;186.09;Settings/TimeSet/VideoTimeDispSet.lyt;78
+UTC+9  Якутск;372;28;P_FONT_22x26;171.21;Settings/TimeSet/VideoTimeDispSet.lyt;89
+UTC+10  Владивосток;372;28;P_FONT_22x26;255.57;Settings/TimeSet/VideoTimeDispSet.lyt;100
+UTC+11  Магадан;372;28;P_FONT_22x26;202.48;Settings/TimeSet/VideoTimeDispSet.lyt;111
+UTC+12  Камчатка;372;28;P_FONT_22x26;213.09;Settings/TimeSet/VideoTimeDispSet.lyt;122
+Система;178;26;P_FONT_20x24;92.26;Menu/HomeMenu/SetEditMenu.lyt;40
+Коррекция;178;26;P_FONT_20x24;117.06;Menu/HomeMenu/SetEditMenu.lyt;52
+Функции;233;38;P_FONT_20x24;96.8;Menu/HomeMenu/SetEditMenu.lyt;164
+Источники;233;38;P_FONT_20x24;116.04;Menu/HomeMenu/SetEditMenu.lyt;183
+Звук;233;38;P_FONT_20x24;51.3;Menu/HomeMenu/SetEditMenu.lyt;202
+Настройка;190;38;P_FONT_20x24;114.48;Menu/HomeMenu/SetEditMenu.lyt;260
+Функции;170;26;P_FONT_20x24;96.8;Menu/HomeMenu/SetEditMenu.lyt;338
+Источники;170;26;P_FONT_20x24;116.04;Menu/HomeMenu/SetEditMenu.lyt;368
+Звук;170;26;P_FONT_20x24;51.3;Menu/HomeMenu/SetEditMenu.lyt;383
+Настройка;190;26;P_FONT_20x24;114.48;Menu/HomeMenu/SetEditMenu.lyt;429
+Вызов;74;26;P_FONT_20x24;65.95;Mobile/MemoryDial/MemDialDetail.lyt;55
+Журнал звонков;234;26;P_FONT_20x24;175.62;Mobile/MemoryDial/TopMenu.lyt;40
+Контакты;234;26;P_FONT_20x24;106.94;Mobile/MemoryDial/TopMenu.lyt;56
+Набор номера;234;26;P_FONT_20x24;148.99;Mobile/MemoryDial/TopMenu.lyt;74
+Набор;233;38;P_FONT_20x24;65.37;Mobile/MemoryDial/TopMenu.lyt;97
+Набор;233;38;P_FONT_20x24;65.37;Mobile/MemoryDial/TopMenu.lyt;114
+Набор;233;38;P_FONT_20x24;65.37;Mobile/MemoryDial/TopMenu.lyt;131
+Ярк.;88;38;P_FONT_20x24;44.14;AV/ScrAdj/BackCamAdjust1.lyt;419
+Контр.;88;38;P_FONT_20x24;70.71;AV/ScrAdj/BackCamAdjust1.lyt;530
+Чёрный;88;38;P_FONT_20x24;80.55;AV/ScrAdj/BackCamAdjust1.lyt;652
+Ярк.;88;38;P_FONT_20x24;44.14;AV/ScrAdj/ScrnAdjust1.lyt;423
+Контр.;88;38;P_FONT_20x24;70.71;AV/ScrAdj/ScrnAdjust1.lyt;534
+Чёрный;88;38;P_FONT_20x24;80.55;AV/ScrAdj/ScrnAdjust1.lyt;656
+При эхо во время разговора убавьте громкость собеседника.;770;38;P_FONT_20x24;664.73;Interrupt/PhoneStatus/TalkingMenu.lyt;20
+Речь;110;38;P_FONT_20x24;48.67;Interrupt/PhoneStatus/TalkingMenu.lyt;322
+Завершить;168;26;P_FONT_20x24;117.45;Interrupt/PhoneStatus/TalkingMenu.lyt;370
+Извлечь;162;22;P_FONT_16x20;70.39;AV/DispAdj/FlapSet.lyt;26
+Извлечь SD;162;22;P_FONT_16x20;97.07;AV/DispAdj/FlapSet.lyt;37
+Вставить SD;162;22;P_FONT_16x20;106.4;AV/DispAdj/FlapSet.lyt;48
+Возврат к маршруту через XXX м.;550;38;P_FONT_20x24;359.38;Interrupt/RouteAdviser/RouteAdviser.lyt;22
+Старый;96;28;P_FONT_22x26;89.56;Interrupt/RouteAdviser/RouteAdviser.lyt;38
+Новый;96;28;P_FONT_22x26;77.46;Interrupt/RouteAdviser/RouteAdviser.lyt;53

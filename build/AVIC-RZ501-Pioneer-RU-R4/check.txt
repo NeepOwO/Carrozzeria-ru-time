@@ -1,0 +1,8 @@
+AVIC-RZ501 Pioneer RU R4
+0x04011004
+ef87cb0ea145f90bfcacf7fd44eb7ee677b8a9f76e5d3f505c8eb5aadc8bd968
+56 files, 10 changed vs factory
+All 21 APL files including image.iarc identical to original
+layoutCreators.dat and all executable code identical to original
+Only initDB.dat and TTC replaced in ROM, plus lengths, version and checksums
+Original time handling, no timezone menu

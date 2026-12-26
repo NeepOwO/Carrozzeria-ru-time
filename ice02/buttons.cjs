@@ -1,0 +1,3 @@
+const fs=require('fs'),{createCanvas,loadImage}=require('@napi-rs/canvas'),rows=Object.entries(require('./buttons.json')).filter(x=>x[1][0]!=null);let c=createCanvas(900,Math.ceil(rows.length/9)*61),g=c.getContext('2d');g.fillStyle='#192430';g.fillRect(0,0,c.width,c.height);g.font='12px Segoe UI'
+;(async()=>{let idx=0;for(let [n,ids] of rows){
+let i=ids[0],x=idx%9*100,y=Math.floor(idx/9)*61;idx++;if(!fs.existsSync('preview/old/'+i+'.png'))continue;let a=await loadImage('preview/old/'+i+'.png'),s=Math.min(98/a.width,44/a.height,1.3);g.drawImage(a,x,y,a.width*s,a.height*s);g.fillStyle='white';g.fillText(n,x,y+56)}fs.writeFileSync('buttons.png',c.toBuffer('image/png'))})()

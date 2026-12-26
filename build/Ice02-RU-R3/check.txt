@@ -1,0 +1,12 @@
+0b017e55f2540d1bf08c9fef9a249ebc29a742df524eb30bd5818034140e5005
+DayBtn2  UTC+2  Калининград   ID 21   7200 s
+DayBtn3  UTC+3  Москва   ID 19   10800 s
+DayBtn4  UTC+4  Самара   ID 17   14400 s
+DayBtn5  UTC+5  Екатеринбург   ID 15   18000 s
+DayBtn6  UTC+6  Омск   ID 13   21600 s
+DayBtn7  UTC+7  Новосибирск   ID 11   25200 s
+DayBtn8  UTC+8  Иркутск   ID 9   28800 s
+DayBtn9  UTC+9  Якутск   ID 7   32400 s
+DayBtn10  UTC+10  Владивосток   ID 5   36000 s
+DayBtn11  UTC+11  Магадан   ID 3   39600 s
+DayBtn12  UTC+12  Камчатка   ID 1   43200 s

@@ -1,0 +1,21 @@
+﻿City | UTC | R3 input | TimeSetting input | first constant in seconds (before region adjustment)
+Калининград | +2 | 21 | 24 | 7200
+Москва | +3 | 19 | 23 | 10800
+Самара | +4 | 17 | 21 | 14400
+Екатеринбург | +5 | 15 | 19 | 18000
+Омск | +6 | 13 | 16 | 21600
+Новосибирск | +7 | 11 | 14 | 25200
+Иркутск | +8 | 9 | 13 | 28800
+Якутск | +9 | 7 | 11 | 32400
+Владивосток | +10 | 5 | 9 | 36000
+Магадан | +11 | 3 | 7 | 39600
+Камчатка | +12 | 1 | 5 | 43200
+
+Offline R4 analysis. Not verified on device.
+53872254: low-level SetUserTimeOffset used from R3, no UI event here.
+53922092: update event type 2 goes to 53919252; request path 53853792 requires service at +116.
+53919418: previous user offset + new zone - previous zone.
+53919462 and 53919500: TimeZoneOffsetChanged and PRESENT_TIME_UPDATED_EVENT.
+53919488: update service field +28. Region 6 adds 10800, region 7 subtracts 25200 in converter.
+TimeSetting.dat: 20 bytes, inferred ASCII fields +23 & +28 & +32 & +40. 66 synthetic read tests.
+TIMEZONE_OFFSET.dat: flag handled by CreateFlagFile and DeleteFlagFile. No edits.

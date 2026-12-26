@@ -1,0 +1,180 @@
+ MapDataEvent
+$Id: NAVI_SRV_HUD_MapDataRequestInfo.cpp 52828 2011-12-23 10:08:28Z KwgEApVP $
+$Id: NAVI_SRV_HUD_MapDataThread.cpp$
+3fB\00\MAP\
+<$Id: NAVI_SRV_HUD_MapDataCancelRequestInfo.cpp 54239 2012-01-05 12:13:11Z KwgEApVP $
+??0EB_ApplicationInfo@@QAA@PBUEB_ScoMapData@@0PBUEB_LayoutMapData@@1ABVJString@@2PBUEB_HMIMatrixTable@@PBUEB_HMIConstTable@@@Z
+??0EB_MapDatabase@@QAA@PAI0HHH_N@Z
+??0EB_MapDatabase@@QAA@PBQB_WPB_W0H_N@Z
+??0NTelephoneMapDataEvent@@QAA@ABV0@@Z
+??0NTelephoneMapDataEvent@@QAA@PAEPAH@Z
+??0NTelephoneMapDataEvent@@QAA@XZ
+??0PCORE_HWY_MapData@@QAA@XZ
+??1NTelephoneMapDataEvent@@UAA@XZ
+??1PCORE_HWY_MapData@@UAA@XZ
+??4EB_LayoutMapData@@QAAAAU0@ABU0@@Z
+??4EB_ScoMapData@@QAAAAU0@ABU0@@Z
+??4NTelephoneMapDataEvent@@QAAAAV0@ABV0@@Z
+??_7NTelephoneMapDataEvent@@6B@
+??_7PCORE_HWY_MapData@@6B@
+?COREDATA_SIZE@PCORE_HWY_MapData@@2GB
+?CheckZoneBorder@PCORE_HWY_MapData@@AAA_NPBVPCORE_HWY_HwyDatRoadInfo@@GAAG@Z
+?Clone@NTelephoneMapDataEvent@@UAAPAVNHandlerEventBase@@XZ
+?CorrectIcNo@PCORE_HWY_MapData@@AAAGGGW4CorrectKind@1@G@Z
+?DoAction@NTelephoneMapDataEvent@@UAAXPAVNTelephoneEventCallback@@@Z
+?GetAttr@PCORE_HWY_MapData@@QBAGXZ
+?GetCorrIcNo@PCORE_HWY_MapData@@QBAPBUPCORE_HWY_CorrIcNo@@G@Z
+?GetCorrIcNum@PCORE_HWY_MapData@@QBAGXZ
+?GetDispClass@PCORE_HWY_MapData@@QBAGXZ
+?GetEndNodeNo@PCORE_HWY_MapData@@QBAGXZ
+?GetEventDataSize@NTelephoneMapDataEvent@@MAAKXZ
+?GetLayoutMapData@EB_ApplicationInfo@@QAAPBUEB_LayoutMapData@@XZ
+?GetLinkRowNo@PCORE_HWY_MapData@@QBAGXZ
+?GetLogData@NTelephoneMapDataEvent@@UAAJPAD@Z
+?GetMapData@PCORE_HighwayEntityIF@@QAAPBVPCORE_HWY_MapData@@KKGGGGGG@Z
+?GetMapDataVersion@IPI_NaviMapProgramLoadingInfo@@QBA?BVNString@@XZ
+?GetNewMapDataType@AL_AplInfo@@SA?AW4AL_AplInfo_NewMapDataType@@XZ
+?GetNewMapDataVersion@IPI_NaviMapProgramLoadingInfo@@QBA?BVNString@@XZ
+?GetPackedSize@NTelephoneMapDataEvent@@UAAKXZ
+?GetRoadAttrCode@PCORE_HWY_MapData@@QBAGXZ
+?GetRoadNo@PCORE_HWY_MapData@@QBAGXZ
+?GetRoadSectionWithZoneNo@PCORE_HWY_MapData@@AAAPBVPCORE_HWY_HwyDatRoadInfo@@GGAAGG@Z
+?GetScoMapData@EB_ApplicationInfo@@QAAPBUEB_ScoMapData@@XZ
+?GetSharedLayoutMapData@EB_ApplicationInfo@@QAAPBUEB_LayoutMapData@@XZ
+?GetSharedScoMapData@EB_ApplicationInfo@@QAAPBUEB_ScoMapData@@XZ
+?GetStartNodeNo@PCORE_HWY_MapData@@QBAGXZ
+?JudgeCityMapDataExistence@PCORE_ND_ParcelMap@@SA_NPBE@Z
+?Pack@NTelephoneMapDataEvent@@UAAHPAEHPAH@Z
+?SetCoreData@PCORE_HWY_MapData@@QAA_NPBE@Z
+?SetExtendData@PCORE_HWY_MapData@@QAA_NPBEG@Z
+?SetMapDataVersion@IPI_NaviMapProgramLoadingInfo@@QAAXVNString@@@Z
+?SetNewMapDataVersion@IPI_NaviMapProgramLoadingInfo@@QAAXVNString@@@Z
+?Update@PCORE_HWY_MapData@@QAA_NKKGGGGGG@Z
+?layoutMapData@EB_LayoutFactory@@0PBUEB_LayoutMapData@@B
+?scoMapData@EB_ScoFactory@@0PBUEB_ScoMapData@@B
+?setLayoutData@EB_LayoutFactory@@SAXPBUEB_LayoutMapData@@0@Z
+?setScoData@EB_ScoFactory@@SAXPBUEB_ScoMapData@@0@Z
+?sharedLayoutMapData@EB_LayoutFactory@@0PBUEB_LayoutMapData@@B
+?sharedScoMapData@EB_ScoFactory@@0PBUEB_ScoMapData@@B
+ALLUPDATE\NEWVER\RDATA.VER
+ALLUPDATE\OLDVER\RDATA.VER
+AL_AplInfo::GetNewMapDataType() = %d
+C:\build\nx498Apl\CE700 (SH4)release\Navi.pdb
+C:\build\nx498Apl\Navi\Navi_Entity\Navi_BizTelematicsEntity\ComManager\udpLocation.pb.cc
+Call FDB ---DL_DataUpdateService::GetMapDataRevision---
+Call FDB ---DL_DataUpdateService::GetMapDataVersion---
+Call FDB ---HMISystemService::GetNewMapDataType()--- TC:%d
+Call FDB ---Navi_DataUpdateService::GetMapDataRevision---
+Call FDB ---Navi_DataUpdateService::GetMapDataRevisionSA---
+Call FDB ---Navi_DataUpdateService::GetMapDataVersion---
+Comm\ConnMgr\Settings\Policies\Mappings
+Edamame\sco\NAVI\Around\SrchAroundResult.csc Return to Around List
+Edamame\sco\NAVI\Around\SrchAroundResult.csc Return to Genre List
+Edamame\sco\NAVI\Around\SrchAroundResult.csc Scrolled and update sidemap
+Edamame\sco\NAVI\Genre\SrchGenreDown.csc Open the Popup 
+Edamame\sco\NAVI\Genre\SrchGenreDown.csc POISrchFin has come
+Edamame\sco\NAVI\Genre\SrchGenreDown.csc PopupClosed and under normal screen
+Edamame\sco\NAVI\Genre\SrchGenreDown.csc Tree Down and wait POISrchFin
+Edamame\sco\NAVI\Genre\SrchGenreDown.csc return button clicked and waiting POISrchFin
+Edamame\sco\NAVI\Genre\SrchGenreDown.usc Close Popup and return normal status 
+Edamame\sco\NAVI\Genre\SrchGenreDown_Popup.csc Cancle Search
+Edamame\sco\NAVI\Genre\SrchGenreDown_Popup.csc Close Popup Clicked
+Edamame\sco\NAVI\Genre\SrchGenreDown_Popup.csc PoiSearchFin has come
+Edamame\sco\NAVI\Genre\SrchGenreDown_Popup.csc Search Area Clicked
+Edamame\sco\NAVI\Genre\SrchGenreDown_Popup.csc Search Around Clicked
+Edamame\sco\NAVI\Genre\SrchGenreDown_Popup.csc Search Cancled
+Edamame\sco\NAVI\Genre\SrchGenreDown_Popup.csc Search Line Clicked
+Edamame\sco\NAVI\Genre\SrchGenreDown_Popup.csc Transfer to Area List
+Edamame\sco\NAVI\Genre\SrchGenreDown_Popup.csc Transfer to Around List
+Edamame\sco\NAVI\Genre\SrchGenreDown_Popup.csc Transfer to Line List
+Edamame\sco\NAVI\Genre\SrchGenreDown_Popup.csc open Msg:
+FORMAT VERSION L-FORMAT01-00-00
+HMI_Opening - BOOTTYPE_NEWMAPDATA TC=%d
+MapData
+MapDataVersion
+NAVI_SRV_HUD_MAPDATA_THREAD
+NTelephoneHandler::PostMapDataEvent MapDataEvent Create Err
+NTelephoneMapDevice::OnOpen can't create MapDataRcvTimer
+PC\NAVIINFO.DAT
+Rtn FDB ---HMISystemService::GetNewMapDataType()->%d--- TC:%d
+S-1-5-112-7000-201\SHARED\MAPIMessageIntercept_
+SRV: DL_DataUpdateService::GetMapDataVersion
+SRV: Navi_DataUpdateService::GetMapDataRevisionSA()
+SRV: Navi_DataUpdateService::GetMapDataVersion()
+SYSTEM\MAPCHRG\
+SYSTEM\MAPDIFF\
+SYSTEM\MAPDIFF\DS_MRG_STATE.DAT
+SYSTEM\MAPDIFF\DS_MRG_STATE_BACKUP.DAT
+SYSTEM\MAPDIFF\DS_PARCEL\
+SYSTEM\MAPDIFF\DS_PARCEL\%04X\ARCH.DAT
+SYSTEM\MAPDIFF\DS_PARCEL\%04X\G_%1d_%08X_%08X_%1d%1d%s
+SYSTEM\MAPDIFF\DS_PARCEL\%04X\M_%1d_%08X_%08X_%1d%1d%s
+SYSTEM\MAPDIFF\DS_REGION\
+SYSTEM\MAPDIFF\DS_REGION\%04X\ARCH.DAT
+SYSTEM\MAPDIFF\DS_REGION\%04X\R_%1d_%04X%s
+SYSTEM\MAPDIFF\DS_UPD_STATE.DAT
+SYSTEM\MAPDIFF\DS_UPD_STATE_BACKUP.DAT
+Software\Microsoft\ActiveSync\Address
+T\NAVIDATA
+T\RW\POINT
+T\RW\POINT\DETAIL
+XSRV: DL_DataUpdateService::GetMapDataRevision
+XSRV: Navi_DataUpdateService::GetMapDataRevision()
+[NAVI_SRV_HUD_MapDataThread::Start()]Request Size=%d,%d
+[NAVI_SRV_HUD_MapDataThread::Start()]StopThread Time=%d
+[RSS] Create NewMapData Objs
+[TM_NTelephoneHandler] [ME] MapDataEvent
+\BIZ\POINT\
+\BIZ\POIUPDATE
+\INITDATA\RDATA\RW\
+\INITDATA\RDATA\SYSTEM\
+\MAPPOINT
+\NAND
+\NAND2
+\NAND2\BROADCAST\
+\NAND3
+\NAND3\NAVI
+\NAND4
+\NAND4\RW
+\NAND\SYSTEM\PLTLOG
+\NAVI
+\NAVIDATA\IMG\OPENING\
+\NAVIDATA\POINT\DETAIL
+\NAVIDATA\POINT\GROUPREC.D05
+\NAVIDATA\POINT\IMG
+\NAVIDATA\POINT\POINTREC.D05
+\NAVIEventTest.dll
+\NAVIRECDATA2
+\NAVIRECDATA2\CDDBCU
+\Navi.exe
+\POINT
+\POINT\3DIMG\%d.BMP
+\POINT\3DMARK.P3D
+\POINT\DETAIL\
+\POINT\EFECTLST.DAT
+\POINT\IMG\
+\PRODUCT\VALIDMAP.dat
+\ROUTEERR.DAT
+\RW\CONTENTS\SPOT\POINTREC.D05
+\RW\POINT
+\RW\POINT\
+\RW\POINT\DETAIL
+\RW\POINT\IMG
+\RW\POINT\TMP\DETAIL
+\RW\POINT\TMP\IMG
+\Routes\
+\SDCARD\NAVIRECDATA2\CDDBCU\
+\SETUP\ROUTERESULT.DAT
+\SETUP\ROUTESTG.DAT
+\SYSTEM\LANGUAGE\MAPLANG.dat
+\WEBDMDATA\POINT\POINTREC.D05
+\WEBDMDATA\ROUTE\ROUTEINF.V01
+decimal-format
+not MapDatabase: %s
+{#S,{@i,'Edamame\sco\Map\OverMap\MapInfoWindow.usc'}}
+{#S,{@i,'Edamame\sco\MultiChart\AV\NaviStandby.usc'}}
+{#S,{@i,'Edamame\sco\MultiChart\Interrupt\RouteAdviser.usc'}}
+{#S,{@i,'Edamame\sco\MultiChart\NAVI\Genre.usc'}}
+{#S,{@i,'Edamame\sco\MultiChart\NAVI\Search.usc'}}
+{#S,{@i,'Edamame\sco\MultiChart\NAVI\SrchMapCode.usc'}}
+{#S,{@i,'Edmame\MultiChart\Map\HighWay.usc'}}

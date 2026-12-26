@@ -1,0 +1,9 @@
+Late mount, unavailable storage, manual retry and oversized file OK
+7744 interrupted writes OK
+30976 single-bit faults OK
+11 fresh reader processes OK
+260 changes including sequence wrap OK
+19 SH4 file call traces with mocked NFile OK
+Default mount \NAND
+528 restored hours checked, 11 cities and two clocks
+Host storage and simulated UI. No target startup/shutdown or flash test. No package.

@@ -1,0 +1,59 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Лёд 02 · Bluetooth Audio</title>
+<style>
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at 70% 0,#10263e,transparent 58%),#070d16;color:#edf6ff;font:16px "Segoe UI",sans-serif;max-width:1850px;margin:auto;padding:3.6vw}nav,header,.switch,aside,.demo{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}a{color:#a1dfff;text-decoration:none}a:hover{text-decoration:underline}nav{margin-bottom:30px;font-size:15px}nav b{letter-spacing:.14em;font-size:13px;color:#99b6d2}h1{font-size:clamp(28px,3.2vw,56px);font-weight:550;letter-spacing:-.045em;margin:0}button,select,input{font:inherit;border:1px solid #28415c;background:#12243a;color:white;padding:10px 16px;border-radius:9px;cursor:pointer}button.on{color:#042443;background:#9bdcff}main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2vw}main.solo{display:block;max-width:1050px;margin:auto}figure{margin:0}figcaption{margin:24px 0 12px;color:#a6bdd1}figcaption strong{color:white;margin-right:10px}article{aspect-ratio:832/483;position:relative;container-type:inline-size;overflow:hidden;font-weight:500;box-shadow:0 12px 30px #0005;background-color:#080f16;background-size:cover;background-position:center}
+article>*{position:absolute}article.old{background:linear-gradient(140deg,#4d5361,#111218 70%);font-family:"Yu Gothic UI","Segoe UI",sans-serif;text-shadow:1px 2px 2px #000}
+article.after{background-image:url('preview/after/P24_MN_0001.png')}
+.top{width:100%;height:17.81%;background-size:100% 100%}
+.clock{left:3.5%;top:2%;font-size:3.7cqw;letter-spacing:.01em}.source{left:14.9%;top:1.55%;height:10%;display:flex}.source img{height:100%}
+.phone{left:7.2%;top:11.85%;font-size:2.22cqw}.old .phone{color:#111;text-shadow:none}.link{left:46%;top:12%;color:#96dcff;font-size:2cqw}.old .link{color:#15252d;text-shadow:none}
+.meta{inset:20.29% 36.54% 36.23% 2.88%;background-size:100% 100%}.meta>div{height:33.333%;display:flex;align-items:center;gap:2cqw;padding:0 2.4cqw;font-size:3cqw}.meta>div:first-child{font-size:3.7cqw;font-weight:600}.after .meta>div:not(:first-child){color:#c3ddf2}.meta img{width:3.6cqw;height:3.6cqw}.old .meta{border:1px solid #555}
+.pad{inset:17.6% 0 16.15% 63.58%;padding:1.56cqw 3.125cqw 1.8cqw 1.32cqw;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,1fr);gap:.5cqw;background-size:cover}
+.pad button{min-width:0;min-height:0;border-radius:1.4cqw;background:linear-gradient(#2c537a,#16324e);font-size:2.45cqw;border:1px solid #5689b4a1;padding:0;display:grid;place-items:center;box-shadow:inset 0 1px #ffffff18}.pad button:hover{outline:2px solid #a2dcff}.pad img{height:6cqw}.old .pad button{background:url('preview/before/P08_MN_2040__8x1.png') center/100% 100%;border:0;border-radius:.5cqw}.after .pad button.active{background:linear-gradient(130deg,#d9f4ff,#79caff);color:#082241}
+.after .pad button.active img{filter:brightness(.18)}.after .pad button:last-child img{height:5.7cqw}
+.num{top:65.3%;left:4%;font-size:2.4cqw;letter-spacing:.035em}.progress{left:3.85%;top:72%;width:48.7%;height:1.8%;border-radius:1cqw;background:#60748b;cursor:pointer}.progress div{background:#84deff;border-radius:inherit;height:100%;position:relative}.progress div:after{content:'';position:absolute;right:-.7cqw;top:-.4cqw;height:1.8cqw;width:1.8cqw;border-radius:50%;background:white;box-shadow:0 0 1.6cqw #76ddff}
+.old .progress div{background:#ecaa30}.old .progress{border-radius:0;background:#555}.time{display:flex;justify-content:space-between;left:5%;top:75%;width:46%;font:2.4cqw "Segoe UI";font-variant-numeric:tabular-nums}
+.status{bottom:0;height:14%;left:0;right:0;display:flex;align-items:center;gap:2cqw;padding:0 4cqw;background:#030a13d1;border-top:1px solid #57728b80;font-size:2.25cqw;color:#b9daef}.status b{margin-left:auto;color:white;font-weight:500}.old .status{color:#fff;background:#131313}.eq{height:3cqw;display:flex;align-items:center;gap:.32cqw}.eq i{background:#8ad9ff;width:.42cqw;border-radius:1cqw}
+p{font-size:15px;line-height:1.6;color:#a8bfd3;max-width:980px}.demo{justify-content:flex-start;margin:22px 0;font-size:14px}.demo span{color:#a5c1dc}details{border-top:1px solid #28415c;padding-top:20px;margin-top:27px}summary{cursor:pointer;font-size:21px}aside{justify-content:flex-start;margin:20px 0}select{max-width:100%}#gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(305px,1fr));gap:10px}section{padding:14px;background:#102033;border-radius:10px;overflow-wrap:anywhere;font-size:13px}section div{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}section a{height:115px;display:grid;place-items:center;background:#263a50}section img{max-width:100%;max-height:110px}
+@media(max-width:980px){main{grid-template-columns:1fr}.switch{gap:4px}button{padding:9px 13px}}
+</style>
+<nav><b>AVIC-RZ501　/　ЛЁД 02</b><div><a href="../analysis/ice.html">Главное меню</a>　 <a href="#catalog" onclick="catalog.open=true">Все разделы ↓</a></div></nav>
+<header><h1>Bluetooth Audio</h1><div class="switch"><button class="on">Рядом</button><button>До</button><button>После</button></div></header>
+<main><figure><figcaption><strong>До</strong> Штатная тема · реконструкция</figcaption><article class="old"></article></figure><figure><figcaption><strong>После</strong> Лёд 02 · макет</figcaption><article class="after"></article></figure></main>
+<div class="demo"><button id="restart">С начала</button><span>Проверить макет можно кнопками плеера. Звук не воспроизводится.</span></div>
+<p>Расположение элементов взято из BaseOpe.lyt. На обоих экранах показаны вымышленные треки. Фоновые слои, надписи, цвет активной кнопки и строка состояния смоделированы. Точные изменения файлов видны в каталоге ниже.</p>
+<details id="catalog"><summary>Ресурсы всех разделов · до и после</summary><p>Выберите раздел и макет. Слева в каждой паре показан оригинал, справа — ресурс из собранного архива. Нажмите на изображение, чтобы открыть его в полном размере. Связи определены по статическим ссылкам и вложенным шаблонам.</p><aside><select id="group"></select><select id="screen"></select><button id="everything">Все изменения</button></aside><p id="stat"></p><div id="gallery"></div><button id="more">Показать ещё</button></details>
+<script src="coverage.js"></script><script src="index.js"></script><script>
+const tracks=[['Северный свет','Линия берега','Полярный круг',254],['Время прилива','Ночной причал','Дальние огни',198],['Белый горизонт','Линия берега','Полярный круг',281]]
+let index=0,sec=83,play=true,repeat=false,shuffle=false,online=true,listing=false
+const pages=[...document.querySelectorAll('article')],format=n=>Math.floor(n/60)+':'+String(n%60).padStart(2,'0')
+function skip(d){index=(index+d+tracks.length)%tracks.length;sec=0;listing=false}
+function act(i){if(i===0)listing=!listing;if(i===1){online=!online;play=online}if(!online){update();return}if(i===2)repeat=!repeat;if(i===3)shuffle=!shuffle;if(i===4)skip(-1);if(i===5)skip(shuffle?2:1);if(i===6)play=true;if(i===7)play=false;update()}
+pages.forEach((el,k)=>{
+const src=x=>'preview/'+(k?'after':'before')+'/'+x+'.png',pic=x=>'<img alt="" src="'+src(x)+'">',bg=x=>'style="background-image:url('+src(x)+')"'
+el.innerHTML='<div class="top" '+bg('P16_AV_0001')+'></div><div class="clock">14:32</div><div class="source">'+pic('P32_AV_0011')+pic('P32_AV_0038')+'</div><div class="phone">Neep · Phone</div><div class="link"></div><div class="meta" '+bg('P16_AV_0260__8x1')+'>'+[25,26,27].map(n=>'<div>'+pic('P08_AV_00'+n)+'<span></span></div>').join('')+'</div><div class="num"></div><div class="progress"><div></div></div><div class="time"></div><div class="pad" '+bg('P16_AV_0250')+'>'+(k?['Список','Связь','Повтор','Случайно']:['リスト','接続','リピート','ランダム']).concat([376,375,366,373].map(n=>pic('P08_AV_0'+n+'A'))).map((t,i)=>'<button aria-label="'+['Список','Связь','Повтор','Случайно','Назад','Вперёд','Пуск','Пауза'][i]+'">'+t+'</button>').join('')+'</div><div class="status"><div class="eq">'+[22,57,98,61,83,40,18].map(h=>'<i style="height:'+h+'%"></i>').join('')+'</div><span></span><b>Bluetooth Audio</b></div>'
+el.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>act(i))
+el.querySelector('.progress').onclick=e=>{let r=e.currentTarget.getBoundingClientRect();sec=Math.floor((e.clientX-r.left)/r.width*tracks[index][3]);update()}
+})
+function update(){let t=tracks[index];pages.forEach((el,k)=>{
+let q=s=>el.querySelector(s)
+q('.link').textContent=online?(k?'Подключено':'接続済み'):(k?'Нет связи':'未接続')
+el.querySelectorAll('.meta span').forEach((e,i)=>{e.textContent=!online?'—':listing?tracks[i][0]:t[i];e.parentNode.style.cursor=listing?'pointer':'default';e.parentNode.onclick=()=>{if(listing){index=i;sec=0;listing=false;update()}}})
+q('.num').textContent=(k?'Трек  ':'Track  ')+('0'+(index+1))+' / 03'
+q('.progress div').style.width=100*sec/t[3]+'%'
+q('.time').innerHTML='<span>'+format(sec)+'</span><span>−'+format(t[3]-sec)+'</span>'
+q('.status span').textContent=online?(play?(k?'Воспроизведение':'再生中'):(k?'Пауза':'一時停止')):(k?'Отключено':'未接続')
+el.querySelectorAll('button').forEach((b,i)=>{const a=[listing,!online,repeat,shuffle,false,false,play,!play][i];b.classList.toggle('active',a);b.style.outline=(!k&&a)?'1px solid orange':''})
+})}
+restart.onclick=()=>{sec=0;update()};update();setInterval(()=>{if(play){if(++sec>=tracks[index][3]){if(repeat)sec=0;else skip(shuffle?2:1)}update()}},1000)
+document.querySelectorAll('.switch button').forEach((b,i)=>b.onclick=()=>{document.querySelectorAll('.switch button').forEach(x=>x.classList.toggle('on',x===b));document.querySelector('main').classList.toggle('solo',i>0);pages.forEach((p,j)=>p.parentElement.hidden=!!i&&j!==i-1)})
+let items=[],pos=0
+function next(){for(let path of items.slice(pos,pos+40)){let i=files[path],s=document.createElement('section');s.textContent=path;let d=document.createElement('div');for(let f of ['old','new']){let a=document.createElement('a'),img=new Image();a.target='_blank';a.href=img.src='preview/'+f+'/'+i+'.png';img.loading='lazy';a.append(img);d.append(a)}s.append(d);gallery.append(s)}pos+=40;more.hidden=pos>=items.length}
+function display(paths){items=paths;gallery.replaceChildren();pos=0;stat.textContent=items.length?'Изменённых ресурсов: '+items.length:'Статические ссылки на изменённую графику не найдены. Этот шаблон не проверен визуально.';next()}
+for(let g of [...new Set(screenData.map(r=>r[0].split('/')[0]))].sort())group.add(new Option(g,g))
+const choose=document.querySelector('#screen')
+group.onchange=()=>{choose.replaceChildren();screenData.forEach(([n,x,y],i)=>{if(n.startsWith(group.value+'/'))choose.add(new Option(n+' · '+y,i))});choose.onchange()}
+choose.onchange=()=>display(screenData[choose.value][3]);group.value='AV';group.onchange();choose.value=screenData.findIndex(r=>r[0]==='AV/BTAudio/BaseOpe.lyt');choose.onchange()
+more.onclick=next;everything.onclick=()=>display(Object.keys(files).sort())
+if(location.hash==='#catalog')catalog.open=true
+</script></html>
+

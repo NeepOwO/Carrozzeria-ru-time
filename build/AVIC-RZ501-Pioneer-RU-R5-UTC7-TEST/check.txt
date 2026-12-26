@@ -1,0 +1,4 @@
+AVIC-RZ501 R5 UTC+7 TEST. MenuClock and MenuClock1 only. No device test. System clock and date unchanged.
+6960 simulated cases passed with mocked UI and modulo calls.
+56 files checked. R4 graphics and layout unchanged.
+3475048f8d5e859885ec6dee0b6272bb78ed64b98b8ca0d6bb4bae6f14c6c63a

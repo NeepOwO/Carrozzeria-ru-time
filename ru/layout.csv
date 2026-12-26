@@ -1,0 +1,965 @@
+﻿JP;Полный перевод;На кнопке;Ширина;Высота;Шрифт;Было, px;Стало, px;Экран;Шаблон;Ключ;Статус
+閉じる;Закрыть;Закр.;88;38;P_FONT_22x26;100.94;60.65;AV/AVAUX/BaseOpe.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_08_RES_00;По ширине проходит
+閉じる;Закрыть;Закр.;88;38;P_FONT_22x26;100.94;60.65;AV/DTV/VideoOpe.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_08_RES_00;По ширине проходит
+閉じる;Закрыть;Закр.;88;38;P_FONT_22x26;100.94;60.65;AV/DvdVr/BaseOpe.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_08_RES_00;По ширине проходит
+閉じる;Закрыть;Закр.;88;38;P_FONT_22x26;100.94;60.65;AV/DriveRecorder/BaseOpe.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_08_RES_00;По ширине проходит
+閉じる;Закрыть;Закр.;88;38;P_FONT_22x26;100.94;60.65;AV/DvdVideo/BaseOpe.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_08_RES_00;По ширине проходит
+閉じる;Закрыть;Закр.;88;38;P_FONT_22x26;100.94;60.65;AV/HDMI/BaseOpe.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_08_RES_00;По ширине проходит
+閉じる;Закрыть;Закр.;88;38;P_FONT_22x26;100.94;60.65;AV/IPod/CtrlMode.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_08_RES_00;По ширине проходит
+閉じる;Закрыть;Закр.;88;38;P_FONT_22x26;100.94;60.65;AV/IPod/VideoOpe.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_08_RES_00;По ширине проходит
+閉じる;Закрыть;Закр.;88;38;P_FONT_22x26;100.94;60.65;AV/OneSeg/VideoOpe.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_08_RES_00;По ширине проходит
+閉じる;Закрыть;Закр.;88;38;P_FONT_22x26;100.94;60.65;AV/SdUsb/VideoOpe.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_08_RES_00;По ширине проходит
+閉じる;Закрыть;Закр.;70;38;P_FONT_22x26;100.94;60.65;Prts/Menu/PopupBackBtn.lyt;Prts/Menu/PopupBackBtn.lyt;STR_MM_01_03_08_RES_00;По ширине проходит
+閉じる;Закрыть;Закр.;70;26;P_FONT_22x26;100.94;60.65;Map/Operation/DemoSet.lyt;Prts/Btn/Cmd261.lyt;STR_MM_01_03_08_RES_00;По ширине проходит
+閉じる;Закрыть;Закр.;70;26;P_FONT_22x26;100.94;60.65;Interrupt/PhoneStatus/TalkingMenu.lyt;Prts/Btn/Cmd216.lyt;STR_MM_01_03_08_RES_00;По ширине проходит
+ワイドモード;Формат экрана;Формат экрана;266;55;P_FONT_22x26;180.38;180.38;AV/AVAUX/BaseOpe.lyt;Prts/Btn/Cmd41_T1_M.lyt;STR_MM_10_01_03_RES_01;По ширине проходит
+カスタム;Свой вариант;Свой;87;32;P_FONT_18x22;130.73;47.66;CommonMenu/Gesture/Gesture.lyt;Prts/Btn/MO114_T1M1_M.lyt;STR_MM_01_12_01_RES_16;По ширине проходит
+自宅;Дом;Дом;87;32;P_FONT_18x22;41.91;41.91;CommonMenu/Gesture/Gesture.lyt;Prts/Btn/MO110_T1M1_M.lyt;STR_MM_01_12_01_RES_14;По ширине проходит
+渋滞;Пробки;Пробки;87;32;P_FONT_18x22;71.37;71.37;CommonMenu/Gesture/Gesture.lyt;Prts/Btn/MO109_T1M1_M.lyt;STR_MM_01_12_01_RES_13;По ширине проходит
+周辺;Рядом;Рядом;87;32;P_FONT_18x22;63.33;63.33;CommonMenu/Gesture/Gesture.lyt;Prts/Btn/MO108_T1M1_M.lyt;STR_MM_01_12_01_RES_12;По ширине проходит
+充電ｽﾎﾟｯﾄ;Зарядка;Зарядка;87;32;P_FONT_18x22;80.88;80.88;CommonMenu/Gesture/Gesture.lyt;Prts/Btn/MO108_T1M1_M.lyt;STR_MM_01_12_01_RES_19;По ширине проходит
+よく行く;Частые места;Часто;87;32;P_FONT_18x22;133.79;56.73;CommonMenu/Gesture/Gesture.lyt;Prts/Btn/MO107_T1M1_M.lyt;STR_MM_01_12_01_RES_11;По ширине проходит
+カスタム;Свой вариант;Свой;89;32;P_FONT_18x22;130.73;47.66;CommonMenu/Gesture/Gesture.lyt;Prts/Btn/MO118_T1M1_L.lyt;STR_MM_01_12_01_RES_17;По ширине проходит
+渋滞;Пробки;Зат.;54;32;P_FONT_18x22;71.37;39.2;CommonMenu/Gesture/Gesture.lyt;Prts/Btn/MO115_T1_M.lyt;STR_MM_01_12_01_RES_18;По ширине проходит
+計算中;Расчёт;…;66;24;M_FONT_18x22;65.52;18.0;CommonMenu/Gesture/GuideETA.lyt;CommonMenu/Gesture/GuideETA.lyt;STR_MM_02_00_22_RES_21;По ширине проходит
+計算中;Расчёт;…;66;24;M_FONT_18x22;65.52;18.0;Map/OverMap/GuideETA.lyt;Map/OverMap/GuideETA.lyt;STR_MM_02_00_22_RES_21;По ширине проходит
+計算中;Расчёт;…;66;24;M_FONT_18x22;65.52;18.0;Map/OverMap/GuideETA_PsideMap.lyt;Map/OverMap/GuideETA_PsideMap.lyt;STR_MM_02_00_22_RES_21;По ширине проходит
+戻る;Назад;Назад;88;38;P_FONT_22x26;71.49;71.49;Prts/Menu/TitleBar.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_05_RES_00;По ширине проходит
+戻る;Назад;Назад;86;52;P_FONT_22x26;71.49;71.49;AV/DTV/TouchPanel.lyt;Prts/Btn/Cmd76_T1_M.lyt;STR_MM_01_03_05_RES_00;По ширине проходит
+戻る;Назад;Назад;88;38;P_FONT_22x26;71.49;71.49;AV/DvdVr/Search.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_05_RES_00;По ширине проходит
+戻る;Назад;Назад;88;38;P_FONT_22x26;71.49;71.49;AV/DvdVideo/ParentalUnlock.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_05_RES_00;По ширине проходит
+戻る;Назад;Назад;88;38;P_FONT_22x26;71.49;71.49;AV/DvdVideo/Search.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_05_RES_00;По ширине проходит
+戻る;Назад;Назад;88;38;P_FONT_22x26;71.49;71.49;AV/DvdVideo/TouchOpe1.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_05_RES_00;По ширине проходит
+戻る;Назад;Назад;88;38;P_FONT_22x26;71.49;71.49;Map/Highway/FacilAround.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_05_RES_00;По ширине проходит
+戻る;Назад;Назад;88;38;P_FONT_22x26;71.49;71.49;NAVI/CloudVR/Record.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_05_RES_00;По ширине проходит
+戻る;Назад;Назад;88;38;P_FONT_22x26;71.49;71.49;AV/ScrAdj/BackCamAdjust1.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_05_RES_00;По ширине проходит
+戻る;Назад;Назад;88;38;P_FONT_22x26;71.49;71.49;AV/ScrAdj/ScrnAdjust1.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_05_RES_00;По ширине проходит
+戻る;Назад;Назад;88;38;P_FONT_22x26;71.49;71.49;AV/DispAdj/FlapSet.lyt;Prts/Btn/Title0_Back.lyt;STR_MM_01_03_05_RES_00;По ширине проходит
+終了;Выход;×;48;26;M_FONT_22x26;76.74;22.0;Prts/Menu/TitleBar.lyt;Prts/Btn/Title1_T1M1_M.lyt;STR_MM_01_01_02_RES_00;По ширине проходит
+終了;Выход;×;48;26;M_FONT_22x26;76.74;22.0;Map/Highway/ExitFacil.lyt;Prts/Btn/Cmd273_T1M1_M.lyt;STR_MM_01_01_02_RES_00;По ширине проходит
+終了;Выход;×;48;26;M_FONT_22x26;76.74;22.0;Map/Highway/HwyCursorMode.lyt;Prts/Btn/Cmd273_T1M1_M.lyt;STR_MM_01_01_02_RES_00;По ширине проходит
+決定;ОК;ОК;82;26;P_FONT_22x26;34.03;34.03;Prts/Menu/TitleBar.lyt;Prts/Btn/Cmd175_T1_M.lyt;STR_MM_01_01_02_RES_01;По ширине проходит
+決定;ОК;ОК;82;26;P_FONT_22x26;34.03;34.03;NAVI/Type/SrchMap.lyt;Prts/Btn/Cmd175_T1_M.lyt;STR_MM_01_01_02_RES_01;По ширине проходит
+その他;Прочее;Ещё;82;26;P_FONT_22x26;84.91;46.59;Prts/Menu/TitleBar.lyt;Prts/Btn/Cmd258_T1_M.lyt;STR_MM_07_09_04_RES_13;По ширине проходит
+消去;Удалить;Удалить;372;28;P_FONT_24x28;112.07;112.07;AV/DTV/Booking.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_10_14_24_RES_02;По ширине проходит
+確認／編集;Просмотр и правка;Просмотр и правка;372;28;P_FONT_24x28;244.78;244.78;AV/DTV/Booking.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_10_14_24_RES_01;По ширине проходит
+中止;Отмена;Отмена;108;28;P_FONT_24x28;99.76;99.76;AV/DTV/CHGet.lyt;Prts/Btn/Cmd65_T1_M.lyt;STR_MM_10_14_19_RES_03;По ширине проходит
+番組情報取得中;Загрузка телепрограммы…;Загрузка телепрограммы…;770;26;M_FONT_22x26;331.47;331.47;AV/DTV/CHGet.lyt;AV/DTV/CHGet.lyt;STR_MM_10_14_19_RES_00;По ширине проходит
+"※スケジュール実行時の自車位置によっては、
+指定した放送局を受信できない場合があります。";Приём станции зависит от места нахождения автомобиля в назначенное время.;Приём зависит от места и времени.;770;38;P_FONT_22x26;957.79;421.72;AV/DTV/EditMenu.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_10_14_23_RES_11;По ширине проходит
+中止;Отмена;Отмена;108;28;P_FONT_24x28;99.76;99.76;AV/DTV/Scan.lyt;Prts/Btn/Cmd65_T1_M.lyt;STR_MM_10_14_18_RES_03;По ширине проходит
+受信可能な放送局を探しています。;Идёт поиск станций…;Идёт поиск станций…;770;26;M_FONT_22x26;271.75;271.75;AV/DTV/Scan.lyt;AV/DTV/Scan.lyt;STR_MM_10_14_18_RES_00;По ширине проходит
+ボタン消し;Скрыть кнопки;Спрят.;86;52;P_FONT_22x26;179.23;78.43;AV/DTV/TouchPanel.lyt;Prts/Btn/Cmd76_T1_M.lyt;STR_MM_10_14_22_RES_22;По ширине проходит
+数字;Цифры;123;86;52;P_FONT_22x26;86.3;40.12;AV/DTV/TouchPanel.lyt;Prts/Btn/Cmd76_T1_M.lyt;STR_MM_10_14_22_RES_00;По ширине проходит
+黄;Жёлтый;Жёл.;74;26;P_FONT_22x26;97.35;55.77;AV/DTV/TouchPanel.lyt;Prts/Btn/Cmd80_T1_M.lyt;STR_MM_10_14_22_RES_03;По ширине проходит
+緑;Зелёный;Зел.;74;26;P_FONT_22x26;102.44;48.36;AV/DTV/TouchPanel.lyt;Prts/Btn/Cmd79_T1_M.lyt;STR_MM_10_14_22_RES_04;По ширине проходит
+赤;Красный;Кр.;74;26;P_FONT_22x26;100.38;34.77;AV/DTV/TouchPanel.lyt;Prts/Btn/Cmd78_T1_M.lyt;STR_MM_10_14_22_RES_05;По ширине проходит
+青;Синий;Син.;74;26;P_FONT_22x26;73.05;49.79;AV/DTV/TouchPanel.lyt;Prts/Btn/Cmd77_T1_M.lyt;STR_MM_10_14_22_RES_06;По ширине проходит
+決定;ОК;ОК;86;52;P_FONT_22x26;34.03;34.03;AV/DTV/TouchPanel.lyt;Prts/Btn/Cmd76_T1_M.lyt;STR_MM_10_14_22_RES_02;По ширине проходит
+音声多重;Каналы звука;Каналы;120;26;P_FONT_22x26;160.06;86.98;AV/DTV/VideoOpe.lyt;Prts/Btn/Cmd63_T2_MM.lyt;STR_MM_10_14_04_RES_36;По ширине проходит
+バージョン情報;Версия ПО;Версия ПО;266;55;P_FONT_22x26;123.76;123.76;AV/DTV/VideoOpe.lyt;Prts/Btn/Cmd41_T1_M.lyt;STR_MM_10_14_04_RES_44;По ширине проходит
+お知らせメッセージ;Уведомления;Уведомления;266;55;P_FONT_22x26;163.39;163.39;AV/DTV/VideoOpe.lyt;Prts/Btn/Cmd41_T1_M.lyt;STR_MM_10_14_04_RES_43;По ширине проходит
+次ﾍﾟｰｼﾞ;След. страница;Далее;86;55;P_FONT_22x26;181.38;73.01;AV/DvdVr/BaseOpe.lyt;Prts/Btn/Cmd62_T1_M.lyt;STR_MM_10_07_03_RES_22;По ширине проходит
+サーチ;Поиск;Поиск;86;55;P_FONT_22x26;71.71;71.71;AV/DvdVr/BaseOpe.lyt;Prts/Btn/Cmd62_T1_M.lyt;STR_MM_10_07_03_RES_19;По ширине проходит
+前ﾍﾟｰｼﾞ;Пред. страница;Назад;86;55;P_FONT_22x26;181.51;71.49;AV/DvdVr/BaseOpe.lyt;Prts/Btn/Cmd62_T1_M.lyt;STR_MM_10_07_03_RES_29;По ширине проходит
+音声多重;Каналы звука;Каналы;120;26;P_FONT_22x26;160.06;86.98;AV/DvdVr/BaseOpe.lyt;Prts/Btn/Cmd63_T2_MM.lyt;STR_MM_10_07_03_RES_28;По ширине проходит
+決定;ОК;ОК;119;26;P_FONT_22x26;34.03;34.03;Prts/Menu/AvSearchVk.lyt;Prts/Btn/Cmd156_T1_M.lyt;STR_MM_10_08_07_RES_21;По ширине проходит
+削除;Удалить;Уд.;66;26;P_FONT_22x26;102.73;38.83;Prts/Menu/AvSearchVk.lyt;Prts/Btn/Cmd113_T1M1_M.lyt;STR_MM_10_08_07_RES_22;По ширине проходит
+秒;с;с;74;26;P_FONT_22x26;12.31;12.31;Prts/Menu/AvSearchVk.lyt;Prts/Btn/Cmd155_T1_M.lyt;STR_MM_10_08_07_RES_29;По ширине проходит
+分;мин;мин;74;26;P_FONT_22x26;46.16;46.16;Prts/Menu/AvSearchVk.lyt;Prts/Btn/Cmd155_T1_M.lyt;STR_MM_10_08_07_RES_28;По ширине проходит
+次ﾍﾟｰｼﾞ;След. страница;Далее;86;55;P_FONT_22x26;181.38;73.01;AV/DvdVideo/BaseOpe.lyt;Prts/Btn/Cmd62_T1_M.lyt;STR_MM_10_08_03_RES_16;По ширине проходит
+前ﾍﾟｰｼﾞ;Пред. страница;Назад;86;55;P_FONT_22x26;181.51;71.49;AV/DvdVideo/BaseOpe.lyt;Prts/Btn/Cmd62_T1_M.lyt;STR_MM_10_08_03_RES_30;По ширине проходит
+"ブック
+マーク";Метка;Метка;86;55;P_FONT_22x26;76.1;76.1;AV/DvdVideo/BaseOpe.lyt;Prts/Btn/Cmd62_T1_M.lyt;STR_MM_10_08_03_RES_29;По ширине проходит
+"10キー
+サーチ";Поиск;Поиск;86;55;P_FONT_22x26;71.71;71.71;AV/DvdVideo/BaseOpe.lyt;Prts/Btn/Cmd62_T1_M.lyt;STR_MM_10_08_03_RES_28;По ширине проходит
+L/R切換;Смена Л/П;Л/П;120;26;P_FONT_22x26;123.87;44.44;AV/DvdVideo/BaseOpe.lyt;Prts/Btn/Cmd63_T2_MM.lyt;STR_MM_10_08_03_RES_24;По ширине проходит
+決定;ОК;ОК;86;52;P_FONT_22x26;34.03;34.03;AV/DvdVideo/TouchOpe1.lyt;Prts/Btn/Cmd76_T1_M.lyt;STR_MM_10_08_05_RES_02;По ширине проходит
+閉じる;Закрыть;Закр.;86;52;P_FONT_22x26;100.94;60.65;AV/DvdVideo/TouchOpe1.lyt;Prts/Btn/Cmd76_T1_M.lyt;STR_MM_10_08_05_RES_05;По ширине проходит
+ワイドモード;Формат экрана;Формат экрана;266;55;P_FONT_22x26;180.38;180.38;AV/HDMI/BaseOpe.lyt;Prts/Btn/Cmd41_T1_M.lyt;STR_MM_10_24_03_RES_00;По ширине проходит
+中止;Отмена;Отмена;108;28;P_FONT_24x28;99.76;99.76;AV/OneSeg/Scan.lyt;Prts/Btn/Cmd65_T1_M.lyt;STR_MM_10_25_06_RES_04;По ширине проходит
+受信可能な放送局を探しています。;Идёт поиск станций…;Идёт поиск станций…;770;26;P_FONT_22x26;261.41;261.41;AV/OneSeg/Scan.lyt;AV/OneSeg/Scan.lyt;STR_MM_10_25_06_RES_00;По ширине проходит
+アーティスト;Исполнитель;Исполн.;154;38;P_FONT_22x26;155.62;90.94;AV/SdUsb/AlbumEdit.lyt;Prts/Btn/ListAll31_T2_LL.lyt;STR_MM_10_20_25_RES_03;По ширине проходит
+タイトル;Название;Название;154;38;P_FONT_22x26;110.2;110.2;AV/SdUsb/AlbumEdit.lyt;Prts/Btn/ListAll31_T2_LL.lyt;STR_MM_10_20_25_RES_02;По ширине проходит
+CD録音した楽曲の情報を変更できます。;Можно изменить данные записанных с CD треков.;Можно изменить данные записанных с CD треков.;770;38;P_FONT_22x26;597.54;597.54;AV/SdUsb/AlbumEdit.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_10_20_25_RES_01;По ширине проходит
+"アルバムのみ変更するか、アルバム内の全トラックのアーティストも
+変更するかどうか選択してください。";Изменить исполнителя только у альбома или у всех его треков?;Сменить исполнителя альбома или всех треков?;770;38;P_FONT_22x26;771.35;579.54;AV/SdUsb/AlbumSelect.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_10_20_28_RES_01;По ширине проходит
+アルバム;Альбом;Альбом;528;26;P_FONT_22x26;92.37;92.37;AV/SdUsb/DelAlbumList.lyt;AV/SdUsb/DelAlbumList.lyt;STR_MM_10_20_24_RES_01;По ширине проходит
+マイミックスから消去;Удалить из моего микса;Удалить из моего микса;693;26;P_FONT_22x26;291.77;291.77;AV/SdUsb/DelTop.lyt;Prts/Btn/ListAll0_T3M2_MLL.lyt;STR_MM_10_20_21_RES_03;По ширине проходит
+アルバム消去;Удалить альбом;Удалить альбом;693;26;P_FONT_22x26;195.55;195.55;AV/SdUsb/DelTop.lyt;Prts/Btn/ListAll0_T3M2_MLL.lyt;STR_MM_10_20_21_RES_02;По ширине проходит
+トラック消去;Удалить трек;Удалить трек;693;26;P_FONT_22x26;164.33;164.33;AV/SdUsb/DelTop.lyt;Prts/Btn/ListAll0_T3M2_MLL.lyt;STR_MM_10_20_21_RES_01;По ширине проходит
+"アルバム／トラックはナビゲーションで録音した楽曲のみ消去可能です。
+マイミックスは登録曲がある場合のみ消去可能です。";Удалять можно только треки и альбомы, записанные на этом устройстве. В «Моём миксе» должны быть треки.;Удалять можно только записи этой магнитолы.;770;38;P_FONT_22x26;1334.3;577.42;AV/SdUsb/DelTop.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_10_20_21_RES_05;По ширине проходит
+消去;Удалить;Удалить;233;76;P_FONT_22x26;102.73;102.73;AV/SdUsb/EditMenuTop.lyt;Prts/Btn/Cmd374_T1M1_M.lyt;STR_MM_10_20_16_RES_02;По ширине проходит
+"トラックの
+詳細情報／編集";О треке;О треке;233;76;P_FONT_22x26;93.94;93.94;AV/SdUsb/EditMenuTop.lyt;Prts/Btn/Cmd374_T1M1_M.lyt;STR_MM_10_20_16_RES_05;По ширине проходит
+"アルバムの
+詳細情報／編集";Об альбоме;Об альбоме;233;76;P_FONT_22x26;139.27;139.27;AV/SdUsb/EditMenuTop.lyt;Prts/Btn/Cmd374_T1M1_M.lyt;STR_MM_10_20_16_RES_04;По ширине проходит
+候補を選択して決定してください。;Выберите вариант и подтвердите.;Выберите вариант и подтвердите.;770;38;P_FONT_22x26;409.3;409.3;AV/SdUsb/InfoShow.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_10_20_19_RES_03;По ширине проходит
+マイミックス;Мой микс;Мой микс;671;26;P_FONT_22x26;114.74;114.74;AV/SdUsb/MusicList.lyt;Prts/Btn/ListAll0_T3M2_MLL.lyt;STR_MM_10_20_05_RES_01;По ширине проходит
+オリジナル;Оригинал;Оригинал;671;26;P_FONT_22x26;115.03;115.03;AV/SdUsb/MusicList.lyt;Prts/Btn/ListAll0_T3M2_MLL.lyt;STR_MM_10_20_05_RES_02;По ширине проходит
+アーティスト;Исполнитель;Исполн.;154;38;P_FONT_22x26;155.62;90.94;AV/SdUsb/TrackEdit.lyt;Prts/Btn/ListAll35_T2_LL.lyt;STR_MM_10_20_26_RES_04;По ширине проходит
+タイトル;Название;Название;154;38;P_FONT_22x26;110.2;110.2;AV/SdUsb/TrackEdit.lyt;Prts/Btn/ListAll35_T2_LL.lyt;STR_MM_10_20_26_RES_03;По ширине проходит
+CD録音した楽曲の情報を変更できます。;Можно изменить данные записанных с CD треков.;Можно изменить данные записанных с CD треков.;770;38;P_FONT_22x26;597.54;597.54;AV/SdUsb/TrackEdit.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_10_20_26_RES_02;По ширине проходит
+中止;Отмена;Отмена;108;28;P_FONT_24x28;99.76;99.76;AV/Tuner/BSM.lyt;Prts/Btn/Cmd65_T1_M.lyt;STR_MM_10_02_05_RES_01;По ширине проходит
+詳細;Подробнее;Детали;104;42;P_FONT_24x28;142.68;96.84;Map/OverMap/MapDisableScale.lyt;Prts/Btn/MO20_T1_M.lyt;STR_MM_02_00_23_RES_01;По ширине проходит
+詳細;Подробнее;Детали;104;42;P_FONT_24x28;142.68;96.84;Map/OverMap/MapDisableScale_R.lyt;Prts/Btn/MO76_T1_L.lyt;STR_MM_02_00_23_RES_01;По ширине проходит
+詳細;Подробнее;Детали;104;42;P_FONT_24x28;142.68;96.84;Map/OverMap/MapScaleImp_R.lyt;Prts/Btn/MO76_T1_L.lyt;STR_MM_02_00_23_RES_01;По ширине проходит
+詳細;Подробнее;Детали;104;42;P_FONT_24x28;142.68;96.84;Map/OverMap/MapLimitScale.lyt;Prts/Btn/MO76_T1_L.lyt;STR_MM_02_00_23_RES_01;По ширине проходит
+詳細;Подробнее;Детали;104;42;P_FONT_24x28;142.68;96.84;Map/OverMap/MapGeneralScale.lyt;Prts/Btn/MO20_T1_M.lyt;STR_MM_02_00_23_RES_01;По ширине проходит
+詳細;Подробнее;Детали;104;42;P_FONT_24x28;142.68;96.84;Map/OverMap/MapGScale_Twin.lyt;Prts/Btn/MO20_T1_M.lyt;STR_MM_02_00_23_RES_01;По ширине проходит
+詳細;Подробнее;Детали;104;42;P_FONT_24x28;142.68;96.84;Map/OverMap/MapGScale_Twin.lyt;Prts/Btn/MO20_T1_M.lyt;STR_MM_02_00_23_RES_01;По ширине проходит
+詳細;Подробнее;Детали;104;42;P_FONT_24x28;142.68;96.84;Map/OverMap/MapNoCloseBtnScale.lyt;Prts/Btn/MO20_T1_M.lyt;STR_MM_02_00_23_RES_01;По ширине проходит
+詳細;Подробнее;Детали;104;42;P_FONT_24x28;142.68;96.84;Map/OverMap/LogScale.lyt;Prts/Btn/MO20_T1_M.lyt;STR_MM_02_00_23_RES_01;По ширине проходит
+詳細;Подробнее;Детали;104;42;P_FONT_24x28;142.68;96.84;Map/OverMap/LogScale.lyt;Prts/Btn/MO20_T1_M.lyt;STR_MM_02_00_23_RES_01;По ширине проходит
+詳細;Подробнее;Детали;104;42;P_FONT_24x28;142.68;96.84;Map/OverMap/MapClipScale.lyt;Prts/Btn/MO76_T1_L.lyt;STR_MM_02_00_23_RES_01;По ширине проходит
+広域;Обзор;Обзор;104;42;P_FONT_24x28;80.52;80.52;Map/OverMap/MapDisableScale.lyt;Prts/Btn/MO19_T1_M.lyt;STR_MM_02_00_23_RES_00;По ширине проходит
+広域;Обзор;Обзор;104;42;P_FONT_24x28;80.52;80.52;Map/OverMap/MapDisableScale_R.lyt;Prts/Btn/MO75_T1_L.lyt;STR_MM_02_00_23_RES_00;По ширине проходит
+広域;Обзор;Обзор;104;42;P_FONT_24x28;80.52;80.52;Map/OverMap/MapScaleImp_R.lyt;Prts/Btn/MO75_T1_L.lyt;STR_MM_02_00_23_RES_00;По ширине проходит
+広域;Обзор;Обзор;104;42;P_FONT_24x28;80.52;80.52;Map/OverMap/MapLimitScale.lyt;Prts/Btn/MO75_T1_L.lyt;STR_MM_02_00_23_RES_00;По ширине проходит
+広域;Обзор;Обзор;104;42;P_FONT_24x28;80.52;80.52;Map/OverMap/MapGeneralScale.lyt;Prts/Btn/MO19_T1_M.lyt;STR_MM_02_00_23_RES_00;По ширине проходит
+広域;Обзор;Обзор;104;42;P_FONT_24x28;80.52;80.52;Map/OverMap/MapGScale_Twin.lyt;Prts/Btn/MO19_T1_M.lyt;STR_MM_02_00_23_RES_00;По ширине проходит
+広域;Обзор;Обзор;104;42;P_FONT_24x28;80.52;80.52;Map/OverMap/MapGScale_Twin.lyt;Prts/Btn/MO19_T1_M.lyt;STR_MM_02_00_23_RES_00;По ширине проходит
+広域;Обзор;Обзор;104;42;P_FONT_24x28;80.52;80.52;Map/OverMap/MapNoCloseBtnScale.lyt;Prts/Btn/MO19_T1_M.lyt;STR_MM_02_00_23_RES_00;По ширине проходит
+広域;Обзор;Обзор;104;42;P_FONT_24x28;80.52;80.52;Map/OverMap/LogScale.lyt;Prts/Btn/MO19_T1_M.lyt;STR_MM_02_00_23_RES_00;По ширине проходит
+広域;Обзор;Обзор;104;42;P_FONT_24x28;80.52;80.52;Map/OverMap/LogScale.lyt;Prts/Btn/MO19_T1_M.lyt;STR_MM_02_00_23_RES_00;По ширине проходит
+広域;Обзор;Обзор;104;42;P_FONT_24x28;80.52;80.52;Map/OverMap/MapClipScale.lyt;Prts/Btn/MO75_T1_L.lyt;STR_MM_02_00_23_RES_00;По ширине проходит
+ビュー;Вид;Вид;66;38;P_FONT_22x26;44.87;44.87;Map/OverMap/MapViewBtn.lyt;Prts/Btn/MO14_T1M1_M.lyt;STR_MM_02_00_13_RES_00;По ширине проходит
+ビュー;Вид;Вид;104;38;P_FONT_22x26;44.87;44.87;Map/OverMap/MapViewDisBtn.lyt;Prts/Btn/MO33_T1_L.lyt;STR_MM_02_00_13_RES_00;По ширине проходит
+ビュー;Вид;Вид;104;38;P_FONT_22x26;44.87;44.87;Map/OverMap/MapViewDisBtn_Other.lyt;Prts/Btn/MO81_T1_L.lyt;STR_MM_02_00_13_RES_00;По ширине проходит
+ビュー;Вид;Вид;66;38;P_FONT_22x26;44.87;44.87;Map/OverMap/MapViewBtn_PSideMap.lyt;Prts/Btn/MO119_T1M1_M.lyt;STR_MM_02_00_13_RES_01;По ширине проходит
+"HUDにデータを転送しています。
+エンジンを切らずにお待ちください。";Передача данных на HUD. Не выключайте двигатель.;Передача данных на HUD. Не выключайте двигатель.;770;38;P_FONT_22x26;632.8;632.8;DataUpdate/RenewalHUD/Updating.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_16_08_02_RES_00;По ширине проходит
+微調整;Точная настройка;Точно;90;26;P_FONT_22x26;214.32;72.69;Map/OverMap/Map8AirHide.lyt;Prts/Btn/MO92_T1_M.lyt;STR_MM_02_00_06_RES_00;По ширине проходит
+微調整;Точная настройка;Точно;94;26;P_FONT_22x26;214.32;72.69;Map/OverMap/Map8AirHide.lyt;Prts/Btn/MO73_T1_M.lyt;STR_MM_02_00_06_RES_00;По ширине проходит
+微調整;Точная настройка;Точно;90;26;P_FONT_22x26;214.32;72.69;Map/OverMap/Map8AirShow.lyt;Prts/Btn/MO92_T1_M.lyt;STR_MM_02_00_06_RES_00;По ширине проходит
+微調整;Точная настройка;Точно;94;26;P_FONT_22x26;214.32;72.69;Map/OverMap/Map8AirShow.lyt;Prts/Btn/MO73_T1_M.lyt;STR_MM_02_00_06_RES_00;По ширине проходит
+位置を合わせてください。;Уточните положение.;Уточните положение.;770;38;P_FONT_22x26;261.55;261.55;Settings/PointEdit/PointPosition.lyt;Settings/PointEdit/PointPosition.lyt;STR_MM_07_06_05_RES_01;По ширине проходит
+位置を合わせてください。;Уточните положение.;Уточните положение.;770;38;P_FONT_22x26;261.55;261.55;Settings/SwitchRoadSet/CarPosSet.lyt;Settings/SwitchRoadSet/CarPosSet.lyt;STR_MM_07_06_05_RES_01;По ширине проходит
+右回転;Вправо;Впр.;66;26;P_FONT_22x26;81.96;47.03;Settings/PointEdit/Point3DMarkDetail.lyt;Prts/Btn/MO11_T1M1_M.lyt;STR_MM_07_07_11_RES_05;По ширине проходит
+左回転;Влево;Влев.;66;26;P_FONT_22x26;69.74;61.03;Settings/PointEdit/Point3DMarkDetail.lyt;Prts/Btn/MO10_T1M1_M.lyt;STR_MM_07_07_11_RES_04;По ширине проходит
+縮小;Уменьшить;-;66;26;P_FONT_22x26;136.02;8.25;Settings/PointEdit/Point3DMarkDetail.lyt;Prts/Btn/MO11_T1M1_M.lyt;STR_MM_07_07_11_RES_03;По ширине проходит
+拡大;Увеличить;＋;66;26;P_FONT_22x26;128.03;22.0;Settings/PointEdit/Point3DMarkDetail.lyt;Prts/Btn/MO10_T1M1_M.lyt;STR_MM_07_07_11_RES_02;По ширине проходит
+方位を設定してください。;Задайте направление.;Задайте направление.;770;38;P_FONT_22x26;260.99;260.99;Settings/PointEdit/PointDir.lyt;Settings/PointEdit/PointDir.lyt;STR_MM_07_07_12_RES_01;По ширине проходит
+コメント;Комментарий;Текст;78;32;P_FONT_18x22;133.46;58.26;Map/DetailInfo/PointInfo.lyt;Map/DetailInfo/PointInfo.lyt;STR_MM_02_07_04_RES_11;По ширине проходит
+グループ;Группа;Группа;78;32;P_FONT_18x22;66.54;66.54;Map/DetailInfo/PointInfo.lyt;Map/DetailInfo/PointInfo.lyt;STR_MM_02_07_04_RES_10;По ширине проходит
+方向指定;Направление;Курс;78;32;P_FONT_18x22;125.13;45.69;Map/DetailInfo/PointInfo.lyt;Map/DetailInfo/PointInfo.lyt;STR_MM_02_07_04_RES_09;По ширине проходит
+効果音;Звуки;Звуки;78;32;P_FONT_18x22;58.07;58.07;Map/DetailInfo/PointInfo.lyt;Map/DetailInfo/PointInfo.lyt;STR_MM_02_07_04_RES_08;По ширине проходит
+画像;Картинка;Фото;78;32;P_FONT_18x22;91.01;52.48;Map/DetailInfo/PointInfo.lyt;Map/DetailInfo/PointInfo.lyt;STR_MM_02_07_04_RES_07;По ширине проходит
+3Dマーク;Значок 3D;3D;84;32;P_FONT_18x22;97.63;25.42;Map/DetailInfo/PointInfo.lyt;Map/DetailInfo/PointInfo.lyt;STR_MM_02_07_04_RES_06;По ширине проходит
+2Dマーク;Значок 2D;2D;84;32;P_FONT_18x22;97.63;25.42;Map/DetailInfo/PointInfo.lyt;Map/DetailInfo/PointInfo.lyt;STR_MM_02_07_04_RES_05;По ширине проходит
+電話番号;Номер;Номер;78;32;P_FONT_18x22;62.57;62.57;Map/DetailInfo/PointInfo.lyt;Map/DetailInfo/PointInfo.lyt;STR_MM_02_07_04_RES_04;По ширине проходит
+ヨミ;Чтение;Чтение;78;32;P_FONT_18x22;69.6;69.6;Map/DetailInfo/PointInfo.lyt;Map/DetailInfo/PointInfo.lyt;STR_MM_02_07_04_RES_03;По ширине проходит
+名称;Название;Им;78;32;P_FONT_18x22;90.17;28.06;Map/DetailInfo/PointInfo.lyt;Map/DetailInfo/PointInfo.lyt;STR_MM_02_07_04_RES_02;По ширине проходит
+発信;Позвонить;Зв.;44;26;P_FONT_22x26;128.01;33.88;CommonMenu/SideMap.lyt;Prts/Btn/MO64_T1M1_M.lyt;STR_MM_02_07_03_RES_09;По ширине проходит
+情報;Инфо;i;44;26;P_FONT_22x26;66.67;6.91;CommonMenu/SideMap.lyt;Prts/Btn/MO2_T1M1_M.lyt;STR_MM_01_03_09_RES_02;По ширине проходит
+P入口;Въезд на парковку;→P;66;26;P_FONT_22x26;222.88;36.23;CommonMenu/Navi_PEntrance.lyt;Prts/Btn/MO3_T1_M.lyt;STR_MM_04_03_02_RES_02;По ширине проходит
+道塗り切換;Цвет;Цвет;82;54;P_FONT_22x26;59.69;59.69;Info/Route/ChoiceMap.lyt;Prts/Btn/MO9_T2_MM.lyt;STR_MM_06_01_06_RES_50;По ширине проходит
+候補切換;Варианты;Выбор;102;26;P_FONT_22x26;114.1;74.25;Info/Route/ChoiceMap.lyt;Prts/Btn/MO65_T1_M.lyt;STR_MM_06_01_06_RES_49;По ширине проходит
+料金;Цена;Цена;120;28;P_FONT_16x20;42.14;42.14;Info/Route/RouteInfo.lyt;Info/Route/RouteInfo.lyt;STR_MM_02_06_02_RES_03;По ширине проходит
+所要時間;В пути;В пути;120;28;P_FONT_16x20;56.16;56.16;Info/Route/RouteInfo.lyt;Info/Route/RouteInfo.lyt;STR_MM_02_06_02_RES_02;По ширине проходит
+<< 前 月;<< Месяц;<< Мес.;82;22;P_FONT_18x22;89.53;69.99;NAVI/DrivePlan/DepartureDateSet.lyt;Prts/Btn/Cmd188_T1M1_M.lyt;STR_MM_04_07_03_RES_03;По ширине проходит
+キーワード;Ключевое слово;Слово;110;38;M_FONT_22x26;197.38;72.67;NAVI/Around/SrchAround.lyt;Prts/Btn/Cmd318_T1_M.lyt;STR_MM_04_03_01_RES_04;По ширине проходит
+結果消去;Очистить;Сброс;88;26;M_FONT_22x26;116.02;70.37;NAVI/Around/SrchAround.lyt;Prts/Btn/Cmd134_T1_M.lyt;STR_MM_04_03_01_RES_01;По ширине проходит
+ジャンルから探す;По категории;По категории;372;26;P_FONT_22x26;161.62;161.62;NAVI/Around/SrchAround.lyt;Prts/Btn/Tab14_T1M1_M.lyt;STR_MM_04_03_01_RES_03;По ширине проходит
+やりたいことから探す;По занятию;По занятию;372;26;P_FONT_22x26;139.35;139.35;NAVI/Around/SrchAround.lyt;Prts/Btn/Tab14_T1M1_M.lyt;STR_MM_04_03_01_RES_02;По ширине проходит
+結果消去;Очистить;Сброс;88;26;M_FONT_22x26;116.02;70.37;NAVI/Around/SrchAroundDetail.lyt;Prts/Btn/Cmd134_T1_M.lyt;STR_MM_04_03_03_RES_00;По ширине проходит
+キーワード;Ключевое слово;Слово;121;38;M_FONT_22x26;197.38;72.67;NAVI/Genre/SrchGenre.lyt;Prts/Btn/Cmd325_T1_M.lyt;STR_MM_04_01_01_RES_10;По ширине проходит
+並べ替え;Сортировка;Сортировка;168;26;M_FONT_22x26;141.5;141.5;NAVI/Name/SrchName50Result_En.lyt;Prts/Btn/Cmd110_T2M1_MM.lyt;STR_MM_04_11_04_RES_01;По ширине проходит
+並べ替え;Сортировка;Сортировка;168;26;M_FONT_22x26;141.5;141.5;NAVI/Name/SrchName50Result.lyt;Prts/Btn/Cmd110_T2M1_MM.lyt;STR_MM_04_11_04_RES_01;По ширине проходит
+並べ替え;Сортировка;Сортировка;168;26;M_FONT_22x26;141.5;141.5;NAVI/Name/SrchNameMatchResult.lyt;Prts/Btn/Cmd110_T2M1_MM.lyt;STR_MM_04_11_04_RES_01;По ширине проходит
+並べ替え;Сортировка;Сортировка;168;26;M_FONT_22x26;141.5;141.5;NAVI/Name/SrchNameNearResult.lyt;Prts/Btn/Cmd110_T2M1_MM.lyt;STR_MM_04_11_04_RES_01;По ширине проходит
+キーワード;Ключевое слово;Слово;121;38;M_FONT_22x26;197.38;72.67;NAVI/Name/SrchNameGenreList.lyt;Prts/Btn/Cmd325_T1_M.lyt;STR_MM_04_11_02_RES_03;По ширине проходит
+並べ替え;Сортировка;Сортировка;168;26;M_FONT_22x26;141.5;141.5;NAVI/PointHistory/SrchPoint.lyt;Prts/Btn/Cmd110_T2M1_MM.lyt;STR_MM_04_05_01_RES_06;По ширине проходит
+検索履歴;История поиска;Истор.;88;26;P_FONT_22x26;188.47;77.55;NAVI/PointHistory/SrchPoint.lyt;Prts/Btn/Tab11_T1M1_M.lyt;STR_MM_04_05_01_RES_05;По ширине проходит
+登録地;Мои места;Места;88;26;P_FONT_22x26;127.45;74.63;NAVI/PointHistory/SrchPoint.lyt;Prts/Btn/Tab13_T1M1_M.lyt;STR_MM_04_05_01_RES_04;По ширине проходит
+検索履歴;История поиска;Истор.;88;26;P_FONT_22x26;188.47;77.55;Info/Route/ViaAddPoint.lyt;Prts/Btn/Tab11_T1M1_M.lyt;STR_MM_06_01_11_RES_04;По ширине проходит
+登録地;Мои места;Места;88;26;P_FONT_22x26;127.45;74.63;Info/Route/ViaAddPoint.lyt;Prts/Btn/Tab13_T1M1_M.lyt;STR_MM_06_01_11_RES_03;По ширине проходит
+並べ替え;Сортировка;Сортировка;168;26;M_FONT_22x26;141.5;141.5;Info/Route/ViaAddPoint.lyt;Prts/Btn/Cmd110_T2M1_MM.lyt;STR_MM_06_01_11_RES_05;По ширине проходит
+P入口;Въезд на парковку;→P;66;26;P_FONT_22x26;222.88;36.23;NAVI/Type/SrchMap.lyt;Prts/Btn/MO3_T1_M.lyt;STR_MM_02_01_03_RES_08;По ширине проходит
+駐車場混雑予測情報;Загрузка стоянок;Парковки;162;22;P_FONT_18x22;173.1;92.55;Map/DetailInfo/DetailInfo.lyt;Map/DetailInfo/DetailInfo.lyt;STR_MM_02_07_03_RES_03;По ширине проходит
+電話番号;Номер;Номер;72;32;P_FONT_18x22;62.57;62.57;Map/DetailInfo/DetailInfo.lyt;Map/DetailInfo/DetailInfo.lyt;STR_MM_02_07_03_RES_02;По ширине проходит
+住所;Адрес;ад.;36;32;P_FONT_18x22;60.74;28.75;Map/DetailInfo/DetailInfo.lyt;Map/DetailInfo/DetailInfo.lyt;STR_MM_02_07_03_RES_01;По ширине проходит
+名称;Название;Им;36;32;P_FONT_18x22;90.17;28.06;Map/DetailInfo/DetailInfo.lyt;Map/DetailInfo/DetailInfo.lyt;STR_MM_02_07_03_RES_00;По ширине проходит
+乗降IC指定;Съезды;Съезды;132;26;P_FONT_22x26;94.42;94.42;Info/Route/DetailEdit.lyt;Prts/Btn/Cmd232_T1M1_M.lyt;STR_MM_06_01_08_RES_09;По ширине проходит
+出発地指定;Задать старт;Старт;132;26;P_FONT_22x26;158.75;71.65;Info/Route/DetailEdit.lyt;Prts/Btn/Cmd232_T1M1_M.lyt;STR_MM_06_01_08_RES_06;По ширине проходит
+出発地解除;Убрать старт;Отмена;132;26;P_FONT_22x26;159.13;91.45;Info/Route/DetailEdit.lyt;Prts/Btn/Cmd232_T1M1_M.lyt;STR_MM_06_01_08_RES_07;По ширине проходит
+日時指定;Дата и время;Когда;132;26;P_FONT_22x26;158.58;71.63;Info/Route/DetailEdit.lyt;Prts/Btn/Cmd231_T1M1_M.lyt;STR_MM_06_01_08_RES_08;По ширине проходит
+立寄地指定;Через точку;Через;132;26;P_FONT_22x26;144.97;68.41;Info/Route/DetailEdit.lyt;Prts/Btn/Popup8_T1M1_M.lyt;STR_MM_06_01_08_RES_05;По ширине проходит
+目的地追加;Добавить цель;＋ Цель;132;26;P_FONT_22x26;178.26;86.99;Info/Route/DetailEdit.lyt;Prts/Btn/Popup8_T1M1_M.lyt;STR_MM_06_01_08_RES_21;По ширине проходит
+指定解除;Отменить;Отменить;671;26;P_FONT_22x26;121.26;121.26;Info/Route/IcEdit.lyt;Prts/Btn/ListAll0_T3M2_MLL.lyt;STR_MM_06_01_13_RES_04;По ширине проходит
+出口IC指定;Выезд с трассы;Выезд с трассы;671;26;P_FONT_22x26;182.53;182.53;Info/Route/IcEdit.lyt;Prts/Btn/ListAll0_T3M2_MLL.lyt;STR_MM_06_01_13_RES_03;По ширине проходит
+入口IC指定;Въезд на трассу;Въезд на трассу;671;26;P_FONT_22x26;192.95;192.95;Info/Route/IcEdit.lyt;Prts/Btn/ListAll0_T3M2_MLL.lyt;STR_MM_06_01_13_RES_02;По ширине проходит
+決定;ОК;ОК;82;26;P_FONT_22x26;34.03;34.03;Info/Route/ViaSort.lyt;Prts/Btn/Cmd175_T1_M.lyt;STR_MM_06_01_10_RES_05;По ширине проходит
+距離順（すべて）;По расстоянию;По расстоянию;372;28;P_FONT_24x28;195.9;195.9;Info/Route/ViaSortList.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_06_01_12_RES_04;По ширине проходит
+距離順（立寄地のみ）;По пути;По пути;372;28;P_FONT_24x28;103.11;103.11;Info/Route/ViaSortList.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_06_01_12_RES_03;По ширине проходит
+マニュアル;Вручную;Вручную;372;28;P_FONT_24x28;112.09;112.09;Info/Route/ViaSortList.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_06_01_12_RES_05;По ширине проходит
+元ルート;Прежний маршрут;Исход.;96;28;P_FONT_24x28;240.45;86.62;Info/Route/RouteAdviser.lyt;Prts/Btn/Msg1_T1M1.lyt;STR_MM_06_01_16_RES_20;По ширине проходит
+新ルート;Новый маршрут;Новый;96;28;P_FONT_24x28;206.51;84.5;Info/Route/RouteAdviser.lyt;Prts/Btn/Msg1_T1M1.lyt;STR_MM_06_01_16_RES_19;По ширине проходит
+分;мин;';18;32;P_FONT_18x22;37.77;4.05;Interrupt/RouteAdviser/AnotherRouteInfo.lyt;Interrupt/RouteAdviser/AnotherRouteInfo.lyt;STR_MM_12_03_01_RES_04;По ширине проходит
+km先分岐;км до развилки;км →;82;32;P_FONT_18x22;150.79;48.69;Interrupt/RouteAdviser/AnotherRouteInfo.lyt;Interrupt/RouteAdviser/AnotherRouteInfo.lyt;STR_MM_12_03_01_RES_00;По ширине проходит
+所要時間;В пути;В пути;64;28;P_FONT_16x20;56.16;56.16;Interrupt/RouteAdviser/AnotherRouteInfo.lyt;Interrupt/RouteAdviser/AnotherRouteInfo.lyt;STR_MM_12_03_01_RES_22;По ширине проходит
+距離;Расстояние;Дл.;64;28;P_FONT_16x20;99.55;28.38;Interrupt/RouteAdviser/AnotherRouteInfo.lyt;Interrupt/RouteAdviser/AnotherRouteInfo.lyt;STR_MM_12_03_01_RES_21;По ширине проходит
+料金;Цена;Цена;64;28;P_FONT_16x20;42.14;42.14;Interrupt/RouteAdviser/AnotherRouteInfo.lyt;Interrupt/RouteAdviser/AnotherRouteInfo.lyt;STR_MM_12_03_01_RES_23;По ширине проходит
+地図操作;Карта;Карта;102;26;P_FONT_22x26;69.19;69.19;Info/Route/Choice.lyt;Prts/Btn/MO65_T1_M.lyt;STR_MM_06_01_05_RES_39;По ширине проходит
+案内開始;В путь;В путь;139;32;P_FONT_28x32;96.65;96.65;Info/Route/Choice.lyt;Prts/Btn/MO66_T1_M.lyt;STR_MM_06_01_05_RES_41;По ширине проходит
+料金;Цена;¥;40;20;P_FONT_16x20;42.14;9.73;Info/Route/ChoiceList.lyt;Info/Route/ChoiceList.lyt;STR_MM_06_01_07_RES_03;По ширине проходит
+所要時間;В пути;В пути;72;20;P_FONT_16x20;56.16;56.16;Info/Route/ChoiceList.lyt;Info/Route/ChoiceList.lyt;STR_MM_06_01_07_RES_02;По ширине проходит
+距離;Расстояние;Дл.;40;20;P_FONT_16x20;99.55;28.38;Info/Route/ChoiceList.lyt;Info/Route/ChoiceList.lyt;STR_MM_06_01_07_RES_01;По ширине проходит
+終了;Выход;×;48;26;M_FONT_22x26;76.74;22.0;Map/SetAsDest/Result.lyt;Prts/Btn/Title1_T1M1_M.lyt;STR_MM_07_04_02_RES_10;По ширине проходит
+終了;Выход;×;48;26;M_FONT_22x26;76.74;22.0;Prts/MenuBar/MenuBar4.lyt;Prts/Btn/Title1_T1M1_M.lyt;STR_MM_07_04_02_RES_10;По ширине проходит
+エコ;Эко;Eco;44;38;P_FONT_22x26;44.0;39.2;Map/SetAsDest/Result.lyt;Map/SetAsDest/Result.lyt;STR_MM_02_06_02_RES_64;По ширине проходит
+ﾌﾟﾗﾝ実行時にはﾙｰﾄが変わる場合があります。;При запуске плана маршрут может измениться.;Маршрут может измениться.;429;34;P_FONT_20x24;519.21;319.58;Map/SetAsDest/Result.lyt;Map/SetAsDest/Result.lyt;STR_MM_02_06_02_RES_53;По ширине проходит
+新ルート;Новый маршрут;Новый;130;34;P_FONT_20x24;172.09;70.42;Menu/RakuRakuMenu/SwitchRouteInfo.lyt;Menu/RakuRakuMenu/SwitchRouteInfo.lyt;STR_MM_03_02_04_RES_01;По ширине проходит
+元ルート;Прежний маршрут;Исход.;130;34;P_FONT_20x24;200.37;72.19;Menu/RakuRakuMenu/SwitchRouteInfo.lyt;Menu/RakuRakuMenu/SwitchRouteInfo.lyt;STR_MM_03_02_04_RES_00;По ширине проходит
+料金;Цена;Цена;104;28;P_FONT_16x20;42.14;42.14;Menu/RakuRakuMenu/SwitchRouteInfo.lyt;Menu/RakuRakuMenu/SwitchRouteInfo.lyt;STR_MM_03_02_04_RES_10;По ширине проходит
+距離;Расстояние;Расстояние;104;28;P_FONT_16x20;99.55;99.55;Menu/RakuRakuMenu/SwitchRouteInfo.lyt;Menu/RakuRakuMenu/SwitchRouteInfo.lyt;STR_MM_03_02_04_RES_05;По ширине проходит
+到着予想時刻;Ожидаемое прибытие;Прибытие;104;28;P_FONT_16x20;194.19;87.16;Menu/RakuRakuMenu/SwitchRouteInfo.lyt;Menu/RakuRakuMenu/SwitchRouteInfo.lyt;STR_MM_03_02_04_RES_02;По ширине проходит
+"現在の
+ルートで案内";По маршруту;По пути;117;59;P_FONT_18x22;128.87;77.33;Prts/Btn/Cmd394_T2_M.lyt;Prts/Btn/Cmd394_T2_M.lyt;STR_MM_03_02_04_RES_30;По ширине проходит
+"現在の
+ルートで案内";По маршруту;По пути;117;59;P_FONT_18x22;128.87;77.33;Prts/Btn/Cmd393_T2M1_M.lyt;Prts/Btn/Cmd393_T2M1_M.lyt;STR_MM_03_02_04_RES_30;По ширине проходит
+戻る;Назад;Назад;117;32;P_FONT_18x22;58.49;58.49;Prts/Btn/Cmd387_T1M1_M.lyt;Prts/Btn/Cmd387_T1M1_M.lyt;STR_MM_03_02_04_RES_27;По ширине проходит
+決定;ОК;ОК;82;26;P_FONT_22x26;34.03;34.03;NAVI/DrivePlan/TimeSelect.lyt;Prts/Btn/Cmd175_T1_M.lyt;STR_MM_04_07_06_RES_11;По ширине проходит
+:指定時刻遅着;: опоздание;: опоздание;143;38;P_FONT_22x26;138.66;138.66;NAVI/DrivePlan/TimeSelect.lyt;NAVI/DrivePlan/TimeSelect.lyt;STR_MM_04_07_06_RES_21;По ширине проходит
+:営業時間外;: закрыто;: закрыто;121;38;P_FONT_22x26;112.4;112.4;NAVI/DrivePlan/TimeSelect.lyt;NAVI/DrivePlan/TimeSelect.lyt;STR_MM_04_07_06_RES_20;По ширине проходит
+:営業開始前着;: до открытия;: рано;143;38;P_FONT_22x26;167.95;66.83;NAVI/DrivePlan/TimeSelect.lyt;NAVI/DrivePlan/TimeSelect.lyt;STR_MM_04_07_06_RES_19;По ширине проходит
+"タイムブースト､エコブーストを選択した場合はルートを1本探索します｡
+その他の設定の場合はルートを6本探索します｡";Быстрый и экономичный режимы строят один маршрут, остальные дают шесть вариантов.;Быстрый и экомаршрут: 1 вариант, иначе 6.;594;58;P_FONT_18x22;891.41;418.5;Info/Route/Condition.lyt;Info/Route/Condition.lyt;STR_MM_06_01_04_RES_01;По ширине проходит
+探索開始;Найти путь;Найти;152;32;P_FONT_28x32;172.51;93.39;Info/Route/Condition.lyt;Prts/Btn/Cmd225_T1_M.lyt;STR_MM_06_01_04_RES_14;По ширине проходит
+エコブースト;Экономия;Экономия;126;22;P_FONT_18x22;97.72;97.72;Info/Route/Condition.lyt;Prts/Btn/Tab34_T1M1.lyt;STR_MM_06_01_04_RES_18;По ширине проходит
+タイムブースト;Быстрее;Быстрее;126;22;P_FONT_18x22;81.96;81.96;Info/Route/Condition.lyt;Prts/Btn/Tab33_T1M1.lyt;STR_MM_06_01_04_RES_17;По ширине проходит
+フェリー航路使用条件;Паромы;Паромы;297;38;P_FONT_22x26;93.54;93.54;Info/Route/Condition.lyt;Info/Route/Condition.lyt;STR_MM_06_01_04_RES_04;По ширине проходит
+有料道路使用条件;Платные дороги;Платные дороги;297;38;P_FONT_22x26;196.09;196.09;Info/Route/Condition.lyt;Info/Route/Condition.lyt;STR_MM_06_01_04_RES_03;По ширине проходит
+ルート探索基準;Критерии поиска;Критерии;176;38;P_FONT_22x26;202.05;114.57;Info/Route/Condition.lyt;Info/Route/Condition.lyt;STR_MM_06_01_04_RES_02;По ширине проходит
+立寄地送り;Пропуск точки;Пропуск;128;26;P_FONT_22x26;175.7;99.19;Info/Route/Edit.lyt;Prts/Btn/Popup6_T1M1_L.lyt;STR_MM_06_01_01_RES_37;По ширине проходит
+ルート消去;Удалить маршрут;Удалить;128;26;P_FONT_22x26;214.56;102.73;Info/Route/Edit.lyt;Prts/Btn/Cmd218_T1_L.lyt;STR_MM_06_01_01_RES_36;По ширине проходит
+渋滞;Пробки;Зат.;54;32;P_FONT_18x22;71.37;39.2;Map/OverMap/MapVicsJamBtn.lyt;Prts/Btn/MO115_T1_M.lyt;STR_MM_02_00_14_RES_00;По ширине проходит
+渋滞;Пробки;Зат.;54;32;P_FONT_18x22;71.37;39.2;Map/OverMap/MapVicsJamBtn_Other.lyt;Prts/Btn/MO115_T1_M.lyt;STR_MM_02_00_14_RES_00;По ширине проходит
+渋滞;Пробки;Зат.;54;32;P_FONT_18x22;71.37;39.2;Map/OverMap/MapVicsPJamBtn.lyt;Prts/Btn/MO115_T1_M.lyt;STR_MM_02_00_14_RES_00;По ширине проходит
+の場所;Место;Место;99;26;P_FONT_22x26;76.42;76.42;Map/BackToMap/SUB_LockOnInfo.lyt;Prts/Btn/Tab30_T1M1_M.lyt;STR_MM_02_09_01_RES_11;По ширине проходит
+の施設;Объект;Объект;99;26;P_FONT_22x26;92.87;92.87;Map/BackToMap/SUB_LockOnInfo.lyt;Prts/Btn/Tab29_T1M1_M.lyt;STR_MM_02_09_01_RES_10;По ширине проходит
+次の施設;Следующий объект;Далее;97;24;P_FONT_20x24;215.98;66.38;Map/BackToMap/SUB_LockOnInfo.lyt;Prts/Btn/Cmd129_T1_M.lyt;STR_MM_02_09_01_RES_20;По ширине проходит
+前の施設;Предыдущий объект;Назад;97;24;P_FONT_20x24;230.06;64.99;Map/BackToMap/SUB_LockOnInfo.lyt;Prts/Btn/Cmd127_T1_M.lyt;STR_MM_02_09_01_RES_19;По ширине проходит
+一覧;Список;≡;36;22;P_FONT_18x22;69.21;18.0;Map/BackToMap/SUB_LockOnInfo.lyt;Prts/Btn/Cmd199_T1M1_L.lyt;STR_MM_02_09_01_RES_05;По ширине проходит
+"選択地点の地図を携帯電話に転送できます。
+2つ選択すると、徒歩ルートも表示されます。";Передайте карту на телефон. Выберите две точки для пешего маршрута.;Передайте карту на телефон. Две точки - пеший путь.;770;38;P_FONT_22x26;877.39;646.3;Info/MapClip/MapClip .lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_06_03_01_RES_01;По ширине проходит
+ロゴマーク表示設定;Логотипы на карте;Логотипы на карте;374;26;P_FONT_22x26;227.4;227.4;View/ViewSet/MapModeChange.lyt;Prts/Btn/Cmd233_T1_M.lyt;STR_MM_09_01_01_RES_11;По ширине проходит
+"100mスケール
+一方通行表示";Одностороннее движение, 100 м;100 м: ход;126;48;P_FONT_18x22;320.09;98.85;View/ViewSet/MapModeChange.lyt;Prts/Btn/Cmd189_T2M2_LM.lyt;STR_MM_09_01_01_RES_08;По ширине проходит
+地図方位;Ориентация;Курс;89;26;P_FONT_22x26;146.06;55.85;View/ViewSet/MapModeChange.lyt;Prts/Btn/Cmd146_T2M1_LM.lyt;STR_MM_09_01_01_RES_05;По ширине проходит
+道路重視;Дороги;Дороги;121;26;P_FONT_22x26;88.67;88.67;View/ViewSet/MapModeChange.lyt;Prts/Btn/Cmd145_T1M1_M.lyt;STR_MM_09_01_01_RES_04;По ширине проходит
+文字拡大;Крупный текст;Шрифт ＋;121;26;P_FONT_22x26;178.59;113.94;View/ViewSet/MapModeChange.lyt;Prts/Btn/Cmd144_T1M1_M.lyt;STR_MM_09_01_01_RES_03;По ширине проходит
+通常表示;Обычный вид;Обычный;170;26;P_FONT_22x26;160.85;110.45;View/ViewSet/MapModeChange.lyt;Prts/Btn/Cmd143_T1_M.lyt;STR_MM_09_01_01_RES_02;По ширине проходит
+ハイウェイモード;Трасса;Трасса;178;26;P_FONT_22x26;80.66;80.66;View/ViewSet/MapModeChange.lyt;Prts/Btn/Cmd138_T1M1_M.lyt;STR_MM_09_01_01_RES_20;По ширине проходит
+AVサイドビュー;AV сбоку;AV сбоку;178;26;P_FONT_22x26;107.52;107.52;View/ViewSet/MapModeChange.lyt;Prts/Btn/Cmd138_T1M1_M.lyt;STR_MM_09_01_01_RES_19;По ширине проходит
+ツインビュー;Два окна;Два окна;178;26;P_FONT_22x26;105.63;105.63;View/ViewSet/MapModeChange.lyt;Prts/Btn/Cmd138_T1M1_M.lyt;STR_MM_09_01_01_RES_18;По ширине проходит
+スカイビュー;Вид сверху;Вид сверху;178;26;P_FONT_22x26;132.09;132.09;View/ViewSet/MapModeChange.lyt;Prts/Btn/Cmd137_T1M1_M.lyt;STR_MM_09_01_01_RES_16;По ширине проходит
+ノーマルビュー;Обычный вид;Обычный вид;178;26;P_FONT_22x26;160.85;160.85;View/ViewSet/MapModeChange.lyt;Prts/Btn/Cmd137_T1M1_M.lyt;STR_MM_09_01_01_RES_15;По ширине проходит
+周辺検索結果消去;Очистить поиск;Сброс поиска;190;26;P_FONT_22x26;190.75;157.86;View/ViewSet/MapModeChange.lyt;Prts/Btn/Cmd136_T1M1_M.lyt;STR_MM_09_01_01_RES_21;По ширине проходит
+登録;Добавить;Доб.;82;26;P_FONT_22x26;116.22;53.27;View/ViewSet/ScaleSet.lyt;Prts/Btn/Cmd175_T1_M.lyt;STR_MM_09_01_02_RES_03;По ширине проходит
+ハイウェイモードスケール登録;Масштаб трассы;Масштаб;144;46;P_FONT_18x22;160.63;87.18;View/ViewSet/ScaleSet.lyt;Prts/Btn/MO101_T1_M.lyt;STR_MM_09_01_02_RES_04;По ширине проходит
+次の施設;Следующий объект;Далее;112;26;P_FONT_22x26;237.57;73.01;Map/Highway/HighwayInfoOver.lyt;Prts/Btn/Cmd186_T2_LL.lyt;STR_MM_02_02_02_RES_02;По ширине проходит
+次の施設;Следующий объект;Далее;104;38;P_FONT_22x26;237.57;73.01;Map/Highway/HighwayInfoOver.lyt;Prts/Btn/MO36_T2_LL.lyt;STR_MM_02_02_02_RES_02;По ширине проходит
+送り;Далее;Далее;104;34;P_FONT_20x24;66.38;66.38;Map/Highway/HighwayInfoOver.lyt;Prts/Btn/MO35_T2_MM.lyt;STR_MM_02_02_01_RES_01;По ширине проходит
+時点;На;На;45;22;P_FONT_18x22;24.17;24.17;Map/CruiseArea/Result.lyt;Map/CruiseArea/Result.lyt;STR_MM_02_10_02_RES_02;По ширине проходит
+推定航続エリア計算地点;Расчёт запаса хода;Запас хода;115;44;P_FONT_16x20;164.57;94.22;Map/CruiseArea/Result.lyt;Map/CruiseArea/Result.lyt;STR_MM_02_10_02_RES_03;По ширине проходит
+周辺充電スポット;Зарядки;ЭЗС;72;46;P_FONT_18x22;82.34;37.59;Map/CruiseArea/Result.lyt;Prts/Btn/Cmd268_T2M1_M.lyt;STR_MM_02_10_02_RES_06;По ширине проходит
+累積平均;Среднее;Сред.;81;32;P_FONT_18x22;82.05;53.45;Info/EcoSafety/EcoStatus.lyt;Info/EcoSafety/EcoStatus.lyt;STR_MM_06_06_01_RES_12;По ширине проходит
+一定速度率;Ровный ход;Ровный ход;176;38;P_FONT_22x26;138.77;138.77;Info/EcoSafety/EcoStatus.lyt;Info/EcoSafety/EcoStatus.lyt;STR_MM_06_06_01_RES_06;По ширине проходит
+eスタート率;Эко-старт;Эко-старт;176;38;P_FONT_22x26;120.52;120.52;Info/EcoSafety/EcoStatus.lyt;Info/EcoSafety/EcoStatus.lyt;STR_MM_06_06_01_RES_03;По ширине проходит
+今回;Сейчас;Т.;36;32;P_FONT_18x22;67.0;18.54;Info/EcoSafety/EcoStatus.lyt;Info/EcoSafety/EcoStatus.lyt;STR_MM_06_06_01_RES_02;По ширине проходит
+前回;Ранее;Пр.;36;32;P_FONT_18x22;55.0;29.51;Info/EcoSafety/EcoStatus.lyt;Info/EcoSafety/EcoStatus.lyt;STR_MM_06_06_01_RES_01;По ширине проходит
+3D学習度;Калибровка 3D;3D-калибр.;157;26;P_FONT_22x26;176.21;128.47;Info/System/SenserStudyStatus.lyt;Info/System/SenserStudyStatus.lyt;STR_MM_06_04_02_RES_15;По ширине проходит
+方位学習度(左);Поворот влево;Влево;157;26;P_FONT_22x26;177.36;69.74;Info/System/SenserStudyStatus.lyt;Info/System/SenserStudyStatus.lyt;STR_MM_06_04_02_RES_14;По ширине проходит
+速度;Скорость;Ск.;44;26;P_FONT_22x26;112.6;35.31;Info/System/SenserStudyStatus.lyt;Info/System/SenserStudyStatus.lyt;STR_MM_06_04_02_RES_10;По ширине проходит
+パルス数;Импульсы;Импульсы;220;26;P_FONT_22x26;120.72;120.72;Info/System/SenserStudyStatus.lyt;Prts/Btn/Cmd214_T2_LR.lyt;STR_MM_06_04_02_RES_17;По ширине проходит
+トリップ;Поездка;Поездка;220;26;P_FONT_22x26;100.34;100.34;Info/System/SenserStudyStatus.lyt;Prts/Btn/Cmd214_T2_LR.lyt;STR_MM_06_04_02_RES_16;По ширине проходит
+センサー学習;Калибровка;Калибровка;220;26;P_FONT_22x26;139.32;139.32;Info/System/SenserStudyStatus.lyt;Prts/Btn/Cmd214_T2_LR.lyt;STR_MM_06_04_02_RES_18;По ширине проходит
+データの受信待ちです。;Ожидание данных…;Ожидание данных…;388;26;P_FONT_22x26;242.88;242.88;Info/VICS/ImgInfo.lyt;Info/VICS/ImgInfo.lyt;STR_MM_06_02_05_RES_13;По ширине проходит
+データの受信待ちです。;Ожидание данных…;Ожидание данных…;388;26;P_FONT_22x26;242.88;242.88;Info/VICS/TxtInfo.lyt;Info/VICS/TxtInfo.lyt;STR_MM_06_02_05_RES_13;По ширине проходит
+データの受信待ちです。;Ожидание данных…;Ожидание данных…;388;26;P_FONT_22x26;242.88;242.88;Info/VICS/TxtInfoIndex.lyt;Info/VICS/TxtInfoIndex.lyt;STR_MM_06_02_05_RES_13;По ширине проходит
+データの受信待ちです。;Ожидание данных…;Ожидание данных…;388;26;P_FONT_22x26;242.88;242.88;Info/VICS/SenserInfo.lyt;Info/VICS/SenserInfo.lyt;STR_MM_06_02_05_RES_13;По ширине проходит
+データの受信待ちです。;Ожидание данных…;Ожидание данных…;388;26;P_FONT_22x26;242.88;242.88;Info/VICS/ImgInfoIndex.lyt;Info/VICS/ImgInfoIndex.lyt;STR_MM_06_02_03_RES_19;По ширине проходит
+受信感度;Уровень сигнала;Приём;88;26;P_FONT_22x26;197.56;76.22;Info/VICS/MenuSelect.lyt;Info/VICS/MenuSelect.lyt;STR_MM_06_02_08_RES_04;По ширине проходит
+周波数;Частота;Частота;132;26;P_FONT_22x26;96.84;96.84;Info/VICS/MenuSelect.lyt;Info/VICS/MenuSelect.lyt;STR_MM_06_02_08_RES_03;По ширине проходит
+放送局名;Станция;Станция;132;26;P_FONT_22x26;101.17;101.17;Info/VICS/MenuSelect.lyt;Info/VICS/MenuSelect.lyt;STR_MM_06_02_08_RES_02;По ширине проходит
+FM多重;FM-данные;FM-дан.;132;26;P_FONT_22x26;131.77;92.24;Info/VICS/MenuSelect.lyt;Info/VICS/MenuSelect.lyt;STR_MM_06_02_08_RES_01;По ширине проходит
+大雪;Снегопад;Сн!;44;26;P_FONT_22x26;113.06;38.48;Info/WeatherLive/Forecast.lyt;Info/WeatherLive/Forecast.lyt;STR_MM_06_08_03_RES_23;По ширине проходит
+雪;Снег;Сн.;44;26;P_FONT_22x26;55.49;35.25;Info/WeatherLive/Forecast.lyt;Info/WeatherLive/Forecast.lyt;STR_MM_06_08_03_RES_22;По ширине проходит
+大雨;Ливень;Д!;44;26;P_FONT_22x26;86.52;27.84;Info/WeatherLive/Forecast.lyt;Info/WeatherLive/Forecast.lyt;STR_MM_06_08_03_RES_21;По ширине проходит
+雨;Дождь;Д.;44;26;P_FONT_22x26;85.13;24.61;Info/WeatherLive/Forecast.lyt;Info/WeatherLive/Forecast.lyt;STR_MM_06_08_03_RES_20;По ширине проходит
+曇;Облачно;Об.;44;26;P_FONT_22x26;101.4;38.75;Info/WeatherLive/Forecast.lyt;Info/WeatherLive/Forecast.lyt;STR_MM_06_08_03_RES_19;По ширине проходит
+晴;Ясно;Яс.;44;26;P_FONT_22x26;55.81;33.38;Info/WeatherLive/Forecast.lyt;Info/WeatherLive/Forecast.lyt;STR_MM_06_08_03_RES_18;По ширине проходит
+ワイパー;Дворники;Щётки;80;24;P_FONT_20x24;106.45;71.46;Info/WeatherLive/Forecast.lyt;Info/WeatherLive/Forecast.lyt;STR_MM_06_08_03_RES_03;По ширине проходит
+快適度;Комфорт;Удоб.;80;24;P_FONT_20x24;102.43;61.36;Info/WeatherLive/Forecast.lyt;Info/WeatherLive/Forecast.lyt;STR_MM_06_08_03_RES_02;По ширине проходит
+気温;Температура;t °C;80;24;P_FONT_20x24;143.44;47.06;Info/WeatherLive/Forecast.lyt;Info/WeatherLive/Forecast.lyt;STR_MM_06_08_03_RES_01;По ширине проходит
+降水確率;Вероятность осадков;Осад.;80;24;P_FONT_20x24;234.01;60.22;Info/WeatherLive/Forecast.lyt;Info/WeatherLive/Forecast.lyt;STR_MM_06_08_03_RES_00;По ширине проходит
+現在地;Моё положение;Тут;66;26;M_FONT_22x26;194.91;46.18;Info/WeatherLive/Forecast.lyt;Prts/Btn/MO57_T1M1_L.lyt;STR_MM_06_08_03_RES_29;По ширине проходит
+現在地;Моё положение;Тут;66;26;M_FONT_22x26;194.91;46.18;Info/WeatherLive/MapAmedas.lyt;Prts/Btn/MO57_T1M1_L.lyt;STR_MM_06_08_03_RES_29;По ширине проходит
+現在地;Моё положение;Тут;66;26;M_FONT_22x26;194.91;46.18;Info/WeatherLive/WeekForecast.lyt;Prts/Btn/MO57_T1M1_L.lyt;STR_MM_06_08_03_RES_29;По ширине проходит
+天気予報;Прогноз погоды;Прогноз погоды;330;26;P_FONT_22x26;194.09;194.09;Info/WeatherLive/Forecast.lyt;Info/WeatherLive/Forecast.lyt;STR_MM_06_08_03_RES_27;По ширине проходит
+日照時間;Солнце;Солн.;80;24;P_FONT_20x24;78.99;58.37;Info/WeatherLive/MapAmedas.lyt;Info/WeatherLive/MapAmedas.lyt;STR_MM_06_08_06_RES_09;По ширине проходит
+気温;Температура;t °C;60;24;P_FONT_20x24;143.44;47.06;Info/WeatherLive/MapAmedas.lyt;Info/WeatherLive/MapAmedas.lyt;STR_MM_06_08_06_RES_08;По ширине проходит
+風速;Скорость ветра;м/с;60;24;P_FONT_20x24;169.68;36.48;Info/WeatherLive/MapAmedas.lyt;Info/WeatherLive/MapAmedas.lyt;STR_MM_06_08_06_RES_07;По ширине проходит
+風向;Ветер;Курс;60;24;P_FONT_20x24;63.0;50.77;Info/WeatherLive/MapAmedas.lyt;Info/WeatherLive/MapAmedas.lyt;STR_MM_06_08_06_RES_06;По ширине проходит
+降水量;Осадки;мм;60;24;P_FONT_20x24;80.67;32.54;Info/WeatherLive/MapAmedas.lyt;Info/WeatherLive/MapAmedas.lyt;STR_MM_06_08_06_RES_05;По ширине проходит
+降雪量;Количество снега;Снег;60;24;P_FONT_20x24;191.9;50.45;Info/WeatherLive/MapAmedas.lyt;Info/WeatherLive/MapAmedas.lyt;STR_MM_06_08_06_RES_10;По ширине проходит
+(分);(мин);мин;66;26;P_FONT_22x26;68.16;46.16;Info/WeatherLive/MapAmedas.lyt;Info/WeatherLive/MapAmedas.lyt;STR_MM_06_08_06_RES_76;По ширине проходит
+最低気温;Мин. температура;Мин. t;80;24;P_FONT_20x24;197.19;63.28;Info/WeatherLive/WeekForecast.lyt;Info/WeatherLive/WeekForecast.lyt;STR_MM_06_08_04_RES_02;По ширине проходит
+最高気温;Макс. температура;Макс. t;80;24;P_FONT_20x24;206.81;72.9;Info/WeatherLive/WeekForecast.lyt;Info/WeatherLive/WeekForecast.lyt;STR_MM_06_08_04_RES_01;По ширине проходит
+降水確率;Вероятность осадков;Осад.;80;24;P_FONT_20x24;234.01;60.22;Info/WeatherLive/WeekForecast.lyt;Info/WeatherLive/WeekForecast.lyt;STR_MM_06_08_04_RES_00;По ширине проходит
+雪傾向;Снег;Снег;66;26;P_FONT_22x26;55.49;55.49;Info/WeatherLive/WeekForecast.lyt;Info/WeatherLive/WeekForecast.lyt;STR_MM_06_08_04_RES_10;По ширине проходит
+雨傾向;Дождь;Д.;66;26;P_FONT_22x26;85.13;24.61;Info/WeatherLive/WeekForecast.lyt;Info/WeatherLive/WeekForecast.lyt;STR_MM_06_08_04_RES_09;По ширине проходит
+曇傾向;Облачно;Обл.;66;26;P_FONT_22x26;101.4;53.16;Info/WeatherLive/WeekForecast.lyt;Info/WeatherLive/WeekForecast.lyt;STR_MM_06_08_04_RES_08;По ширине проходит
+晴傾向;Ясно;Ясно;66;26;P_FONT_22x26;55.81;55.81;Info/WeatherLive/WeekForecast.lyt;Info/WeatherLive/WeekForecast.lyt;STR_MM_06_08_04_RES_07;По ширине проходит
+週間天気予報;Прогноз на неделю;Прогноз на неделю;330;26;P_FONT_22x26;227.43;227.43;Info/WeatherLive/WeekForecast.lyt;Info/WeatherLive/WeekForecast.lyt;STR_MM_06_08_04_RES_14;По ширине проходит
+西日本;Запад Японии;Запад Японии;372;28;P_FONT_24x28;177.26;177.26;Info/WeatherLive/AreaSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_06_08_09_RES_04;По ширине проходит
+中日本;Центр Японии;Центр Японии;372;28;P_FONT_24x28;180.86;180.86;Info/WeatherLive/AreaSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_06_08_09_RES_03;По ширине проходит
+東日本;Восток Японии;Восток Японии;372;28;P_FONT_24x28;191.82;191.82;Info/WeatherLive/AreaSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_06_08_09_RES_02;По ширине проходит
+全国;Вся страна;Вся страна;372;28;P_FONT_24x28;138.14;138.14;Info/WeatherLive/AreaSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_06_08_09_RES_01;По ширине проходит
+アメダス情報;Данные AMeDAS;Данные AMeDAS;312;28;P_FONT_24x28;211.38;211.38;Info/WeatherLive/DataSet.lyt;Prts/Btn/Cmd71_T1M1_M.lyt;STR_MM_06_08_08_RES_03;По ширине проходит
+週間天気予報;Прогноз на неделю;Прогноз на неделю;312;28;P_FONT_24x28;248.11;248.11;Info/WeatherLive/DataSet.lyt;Prts/Btn/Cmd71_T1M1_M.lyt;STR_MM_06_08_08_RES_02;По ширине проходит
+天気予報;Прогноз погоды;Прогноз погоды;312;28;P_FONT_24x28;211.73;211.73;Info/WeatherLive/DataSet.lyt;Prts/Btn/Cmd71_T1M1_M.lyt;STR_MM_06_08_08_RES_01;По ширине проходит
+アメダス;AMeDAS;Метео;88;38;P_FONT_22x26;97.32;77.64;Info/WeatherLive/InfoGet.lyt;Info/WeatherLive/InfoGet.lyt;STR_MM_06_08_07_RES_02;По ширине проходит
+週間天気;На неделю;7 дней;88;38;P_FONT_22x26;126.44;77.56;Info/WeatherLive/InfoGet.lyt;Info/WeatherLive/InfoGet.lyt;STR_MM_06_08_07_RES_01;По ширине проходит
+天気;Погода;Метео;88;38;P_FONT_22x26;87.47;77.64;Info/WeatherLive/InfoGet.lyt;Info/WeatherLive/InfoGet.lyt;STR_MM_06_08_07_RES_00;По ширине проходит
+前回の情報取得は中断されました。;Загрузка данных прервана.;Загрузка данных прервана.;770;38;P_FONT_22x26;320.83;320.83;Info/WeatherLive/Menu.lyt;Info/WeatherLive/Menu.lyt;MSG_MM_06_08_01_RES_00;По ширине проходит
+情報取得;Получить данные;Обновить;182;26;P_FONT_22x26;209.92;117.21;Info/WeatherLive/Menu.lyt;Prts/Btn/Cmd73_T1_M.lyt;STR_MM_06_08_01_RES_09;По ширине проходит
+取得データ設定;Выбор данных;Выбор данных;286;26;P_FONT_22x26;168.7;168.7;Info/WeatherLive/Menu.lyt;Prts/Btn/ListPara5_T2_LL.lyt;STR_MM_06_08_01_RES_11;По ширине проходит
+取得エリア設定;Выбор региона;Выбор региона;286;26;P_FONT_22x26;175.43;175.43;Info/WeatherLive/Menu.lyt;Prts/Btn/ListPara5_T2_LL.lyt;STR_MM_06_08_01_RES_10;По ширине проходит
+着信音量;Громкость звонка;Звонок;110;38;P_FONT_22x26;214.38;84.64;Settings/VolumeSet/VolumeSet_Part.lyt;Settings/VolumeSet/VolumeSet_Part.lyt;STR_MM_07_06_02_RES_03;По ширине проходит
+受話音量;Громкость речи;Речь;110;38;P_FONT_22x26;188.31;53.54;Settings/VolumeSet/VolumeSet_Part.lyt;Settings/VolumeSet/VolumeSet_Part.lyt;STR_MM_07_06_02_RES_02;По ширине проходит
+操作音;Звук клавиш;Щелчки;110;38;P_FONT_22x26;149.82;91.33;Settings/VolumeSet/VolumeSet_Part.lyt;Settings/VolumeSet/VolumeSet_Part.lyt;STR_MM_07_06_02_RES_04;По ширине проходит
+案内音量;Громкость подсказок;Гид;110;38;P_FONT_22x26;258.1;43.94;Settings/VolumeSet/VolumeSet_Part.lyt;Settings/VolumeSet/VolumeSet_Part.lyt;STR_MM_07_06_02_RES_01;По ширине проходит
+円以上;От ¥;От ¥;48;20;P_FONT_16x20;38.37;38.37;Map/OverMap/GuideToll.lyt;Map/OverMap/GuideToll.lyt;STR_MM_02_00_20_RES_02;По ширине проходит
+料金;Цена;¥;36;22;P_FONT_18x22;47.41;10.94;Map/OverMap/GuideToll.lyt;Map/OverMap/GuideToll.lyt;STR_MM_02_00_20_RES_00;По ширине проходит
+料金;Цена;¥;36;22;P_FONT_18x22;47.41;10.94;Map/OverMap/GuideToll.lyt;Map/OverMap/GuideToll.lyt;STR_MM_02_00_20_RES_00;По ширине проходит
+円;иен;¥;18;22;P_FONT_18x22;34.2;10.94;Map/OverMap/GuideToll.lyt;Map/OverMap/GuideToll.lyt;STR_MM_02_00_20_RES_01;По ширине проходит
+緊急情報発令中;Экстренное сообщение;Срочное сообщение;260;38;P_FONT_22x26;275.89;235.42;Map/OverMap/FM_S.lyt;Prts/Btn/MO125_M1_T2.lyt;STR_MM_02_00_24_RES_36;По ширине проходит
+緊急情報発令中;Экстренное сообщение;Срочное сообщение;260;38;P_FONT_22x26;275.89;235.42;Map/OverMap/FM_S.lyt;Prts/Btn/MO124_M1_T2.lyt;STR_MM_02_00_24_RES_36;По ширине проходит
+デモ中;Демо;Дем.;54;22;P_FONT_18x22;52.98;45.85;Map/OverMap/MapDemoMap.lyt;Map/OverMap/MapDemoMap.lyt;STR_MM_02_00_12_RES_01;По ширине проходит
+デモ中;Демо;Дем.;54;22;P_FONT_18x22;52.98;45.85;Map/OverMap/MapDemoMap.lyt;Prts/Btn/MO63_T1_L.lyt;STR_MM_02_00_12_RES_01;По ширине проходит
+デモ中;Демо;Дем.;54;22;P_FONT_18x22;52.98;45.85;Map/OverMap/MapDemoMenu.lyt;Map/OverMap/MapDemoMenu.lyt;STR_MM_02_00_12_RES_01;По ширине проходит
+デモ中;Демо;Дем.;54;22;P_FONT_18x22;52.98;45.85;Map/OverMap/MapDemoMenu.lyt;Prts/Btn/MO82_T1_L.lyt;STR_MM_02_00_12_RES_01;По ширине проходит
+方面;Курс;→;36;22;P_FONT_18x22;45.69;18.0;Map/OverMap/GuideHWYSignPost.lyt;Map/OverMap/GuideHWYSignPost.lyt;STR_MM_02_00_21_RES_00;По ширине проходит
+方面;Курс;→;36;22;P_FONT_18x22;45.69;18.0;Map/OverMap/GuideHWYSignPost.lyt;Map/OverMap/GuideHWYSignPost.lyt;STR_MM_02_00_21_RES_00;По ширине проходит
+案内表示解除;Скрыть;Скрыть;100;54;P_FONT_22x26;89.31;89.31;Map/OverMap/GuideMag2D.lyt;Prts/Btn/MO31_T1_M.lyt;STR_MM_02_00_18_RES_05;По ширине проходит
+案内表示解除;Скрыть;Скрыть;100;54;P_FONT_22x26;89.31;89.31;Map/OverMap/GuideMagArrow.lyt;Prts/Btn/MO31_T1_M.lyt;STR_MM_02_00_18_RES_05;По ширине проходит
+案内表示解除;Скрыть;Скрыть;100;54;P_FONT_22x26;89.31;89.31;Map/OverMap/GuideMagDRV.lyt;Prts/Btn/MO31_T1_M.lyt;STR_MM_02_00_18_RES_05;По ширине проходит
+案内表示解除;Скрыть;Скрыть;100;54;P_FONT_22x26;89.31;89.31;Map/OverMap/GuideMagHwyEntrance.lyt;Prts/Btn/MO31_T1_M.lyt;STR_MM_02_00_18_RES_05;По ширине проходит
+案内表示解除;Скрыть;Скрыть;100;54;P_FONT_22x26;89.31;89.31;Map/OverMap/GuideMagHwyExitJCT.lyt;Prts/Btn/MO31_T1_M.lyt;STR_MM_02_00_18_RES_05;По ширине проходит
+案内表示解除;Скрыть;Скрыть;100;54;P_FONT_22x26;89.31;89.31;Map/OverMap/GuideMagHwyJCT.lyt;Prts/Btn/MO31_T1_M.lyt;STR_MM_02_00_18_RES_05;По ширине проходит
+案内表示解除;Скрыть;Скрыть;100;54;P_FONT_22x26;89.31;89.31;Map/OverMap/GuideMagHwyRealJCT.lyt;Prts/Btn/MO31_T1_M.lyt;STR_MM_02_00_18_RES_05;По ширине проходит
+案内表示解除;Скрыть;Скрыть;100;54;P_FONT_22x26;89.31;89.31;Map/OverMap/GuideMagNmlJCT.lyt;Prts/Btn/MO31_T1_M.lyt;STR_MM_02_00_18_RES_05;По ширине проходит
+案内表示解除;Скрыть;Скрыть;100;54;P_FONT_22x26;89.31;89.31;Map/OverMap/GuideMagNmlRealJCT.lyt;Prts/Btn/MO31_T1_M.lyt;STR_MM_02_00_18_RES_05;По ширине проходит
+方面;Курс;→;36;22;P_FONT_18x22;45.69;18.0;Map/OverMap/GuideMagHwyJCT.lyt;Map/OverMap/GuideMagHwyJCT.lyt;STR_MM_02_00_18_RES_07;По ширине проходит
+案内表示;Подсказки;Гид;109;26;M_FONT_22x26;127.45;43.94;Map/OverMap/GuideMagShowBtn.lyt;Prts/Btn/MO96_T1_M.lyt;STR_MM_02_00_18_RES_06;По ширине проходит
+案内表示;Подсказки;Гид;100;26;M_FONT_22x26;127.45;43.94;Map/OverMap/GuideMagShowBtn.lyt;Prts/Btn/MO32_T1_M.lyt;STR_MM_02_00_18_RES_06;По ширине проходит
+案内表示;Подсказки;Гид;100;26;M_FONT_22x26;127.45;43.94;Map/OverMap/GuideMagShowBtn.lyt;Prts/Btn/MO32_T1_M.lyt;STR_MM_02_00_18_RES_06;По ширине проходит
+"空調の使用を考慮した電力消費率推定の補正を行う事ができます。
+[オート]を選択すると自動で補正します。
+[マニュアル]を選択するとパラメーター補正画面の設定で補正します。
+[OFF]を選択すると空調の補正を行いません。";Поправка расхода энергии на климат: автоматически, вручную по параметрам или без коррекции.;Поправка расхода на климат: авто, вручную или выкл.;770;38;P_FONT_22x26;1168.62;642.26;Settings/FuelCostSet/AirConditionSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_02_14_RES_01;По ширине проходит
+マニュアル;Вручную;Вручную;372;28;P_FONT_24x28;112.09;112.09;Settings/FuelCostSet/AirConditionSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_02_14_RES_03;По ширине проходит
+オート;Авто;Авто;372;28;P_FONT_24x28;66.43;66.43;Settings/FuelCostSet/AirConditionSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_02_14_RES_02;По ширине проходит
+補正後：;После:;После:;96;38;P_FONT_22x26;77.61;77.61;Settings/FuelCostSet/ElectParamCorrection.lyt;Settings/FuelCostSet/ElectParamCorrection.lyt;STR_MM_07_02_19_RES_17;По ширине проходит
+補正前：;До:;До:;72;32;P_FONT_18x22;32.4;32.4;Settings/FuelCostSet/ElectParamCorrection.lyt;Settings/FuelCostSet/ElectParamCorrection.lyt;STR_MM_07_02_19_RES_10;По ширине проходит
+総合電力消費率：;Расход энергии:;Расход:;154;38;P_FONT_22x26;192.2;89.88;Settings/FuelCostSet/ElectParamCorrection.lyt;Settings/FuelCostSet/ElectParamCorrection.lyt;STR_MM_07_02_19_RES_20;По ширине проходит
+巡航補正;Равномерный ход;На трассе;154;38;P_FONT_22x26;210.38;114.74;Settings/FuelCostSet/ElectParamCorrection.lyt;Settings/FuelCostSet/ElectParamCorrection.lyt;STR_MM_07_02_19_RES_04;По ширине проходит
+加減速補正;Разгон;Разгон;154;38;P_FONT_22x26;79.89;79.89;Settings/FuelCostSet/ElectParamCorrection.lyt;Settings/FuelCostSet/ElectParamCorrection.lyt;STR_MM_07_02_19_RES_03;По ширине проходит
+空調補正;Климат;Климат;154;38;P_FONT_22x26;89.59;89.59;Settings/FuelCostSet/ElectParamCorrection.lyt;Settings/FuelCostSet/ElectParamCorrection.lyt;STR_MM_07_02_19_RES_02;По ширине проходит
+"空調補正：暖房時は「＋」、冷房時は「－」の値にしてください。
+加減速補正：一般道走行状況に応じて補正してください。
+巡航補正：有料道走行状況に応じて補正してください。";Для отопления задайте плюс, для охлаждения минус. Разгон корректируйте для обычных дорог, равномерный ход для платных.;Для отопления задайте плюс, для охлаждения минус.;770;38;P_FONT_22x26;1551.7;649.67;Settings/FuelCostSet/ElectParamCorrection.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_02_19_RES_01;По ширине проходит
+駐車制限（車両寸法）;Габариты для парковки;Габариты для парковки;286;26;P_FONT_22x26;281.23;281.23;Settings/FuelCostSet/OtherVehicleInfoSet.lyt;Prts/Btn/ListPara5_T2_LL.lyt;STR_MM_07_02_11_RES_18;По ширине проходит
+駐車制限（車種）;Парковка по типу авто;Парковка по типу авто;286;26;P_FONT_22x26;270.21;270.21;Settings/FuelCostSet/OtherVehicleInfoSet.lyt;Prts/Btn/ListPara5_T2_LL.lyt;STR_MM_07_02_11_RES_17;По ширине проходит
+有料道路料金区分;Тариф проезда;Тариф проезда;286;26;P_FONT_22x26;183.12;183.12;Settings/FuelCostSet/OtherVehicleInfoSet.lyt;Prts/Btn/ListPara5_T2_LL.lyt;STR_MM_07_02_11_RES_16;По ширине проходит
+"車両の燃費計などの平均燃費表示と本機の平均燃費表示に
+差異が生じた場合に補正を行う事ができます。
+一般道用もしくは高速・有料道用のパラメーターを変更して、
+「総合燃費」が所望の値になるように調整してください。";При расхождении с бортовым компьютером скорректируйте расход на трассе и обычных дорогах до совпадения среднего расхода.;Сверьте расход с бортовым компьютером.;770;38;P_FONT_22x26;1581.89;511.15;Settings/FuelCostSet/ParamCorrection.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_02_08_RES_10;По ширине проходит
+総合燃費;Средний расход;Расход;176;38;P_FONT_22x26;191.76;83.61;Settings/FuelCostSet/ParamCorrection.lyt;Settings/FuelCostSet/ParamCorrection.lyt;STR_MM_07_02_08_RES_13;По ширине проходит
+補正前：;До:;До:;72;32;P_FONT_18x22;32.4;32.4;Settings/FuelCostSet/ParamCorrection.lyt;Settings/FuelCostSet/ParamCorrection.lyt;STR_MM_07_02_08_RES_05;По ширине проходит
+補正前：;До:;До:;72;32;P_FONT_18x22;32.4;32.4;Settings/FuelCostSet/ParamCorrection.lyt;Settings/FuelCostSet/ParamCorrection.lyt;STR_MM_07_02_08_RES_05;По ширине проходит
+高速・有料道用;Трасса;Трасса;154;38;P_FONT_22x26;80.66;80.66;Settings/FuelCostSet/ParamCorrection.lyt;Settings/FuelCostSet/ParamCorrection.lyt;STR_MM_07_02_08_RES_09;По ширине проходит
+一般道用;Обычная дорога;Вне трассы;154;38;P_FONT_22x26;195.75;130.8;Settings/FuelCostSet/ParamCorrection.lyt;Settings/FuelCostSet/ParamCorrection.lyt;STR_MM_07_02_08_RES_04;По ширине проходит
+"入力された燃費を考慮してエコ･ルート探索を行います。
+一般道燃費、高速・有料道燃費が入力されていない場合は、
+本機にあらかじめ設定されている値を用いて
+エコ･ルート探索や推定CO2排出量表示を行います。";Расчёт экомаршрута учитывает введённый расход. Если расход не задан, маршрут и выбросы CO2 рассчитываются по стандартным значениям.;Экомаршрут учитывает расход топлива.;770;38;P_FONT_22x26;1716.49;484.72;Settings/FuelCostSet/ParamSetPresumeOff.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_02_04_RES_04;По ширине проходит
+燃料単価;Цена топлива;Цена топлива;198;26;P_FONT_22x26;161.97;161.97;Settings/FuelCostSet/ParamSetPresumeOff.lyt;Prts/Btn/ListPara4_T2_LL.lyt;STR_MM_07_02_04_RES_07;По ширине проходит
+高速･有料道燃費;Расход на трассе;На трассе;198;26;P_FONT_22x26;201.1;114.74;Settings/FuelCostSet/ParamSetPresumeOff.lyt;Prts/Btn/ListPara4_T2_LL.lyt;STR_MM_07_02_04_RES_06;По ширине проходит
+一般道燃費;Расход вне трассы;Вне трассы;198;26;P_FONT_22x26;219.94;130.8;Settings/FuelCostSet/ParamSetPresumeOff.lyt;Prts/Btn/ListPara4_T2_LL.lyt;STR_MM_07_02_04_RES_05;По ширине проходит
+ミニバン・1BOX;Минивэн;Минивэн;312;28;P_FONT_24x28;114.73;114.73;Settings/FuelCostSet/ParkingLimitSet.lyt;Prts/Btn/Cmd71_T1M1_M.lyt;STR_MM_07_02_13_RES_03;По ширине проходит
+3ナンバー;Класс 3;Класс 3;312;28;P_FONT_24x28;94.07;94.07;Settings/FuelCostSet/ParkingLimitSet.lyt;Prts/Btn/Cmd71_T1M1_M.lyt;STR_MM_07_02_13_RES_01;По ширине проходит
+"『燃費推定を使わない』にすると、エコ関連機能が使用できません。
+この場合、本機にあらかじめ設定されている値を用いて
+エコ･ルート探索や推定燃料費／推定CO2排出量表示を行います。";Без расчёта расхода функции эковождения недоступны. Для экомаршрутов, оценки затрат и выбросов CO2 используются стандартные значения.;Без расчёта расхода действуют стандартные значения.;770;38;P_FONT_22x26;1757.02;663.79;Settings/FuelCostSet/PresumeSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_02_02_RES_01;По ширине проходит
+燃費推定を使わない;Не считать расход;Не считать расход;372;28;P_FONT_24x28;241.14;241.14;Settings/FuelCostSet/PresumeSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_02_02_RES_03;По ширине проходит
+燃費推定を使う;Считать расход;Считать расход;372;28;P_FONT_24x28;205.38;205.38;Settings/FuelCostSet/PresumeSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_02_02_RES_02;По ширине проходит
+周辺充電スポット検索で検索対象とする充電スポットの種別を設定します。;Выберите тип зарядных станций для поиска рядом.;Выберите тип зарядных станций для поиска рядом.;770;38;P_FONT_22x26;618.27;618.27;Settings/FuelCostSet/SearchSpotSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_02_17_RES_04;По ширине проходит
+普通;Обычная;Обычная;372;28;P_FONT_24x28;114.84;114.84;Settings/FuelCostSet/SearchSpotSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_02_17_RES_03;По ширине проходит
+急速;Быстрая;Быстрая;372;28;P_FONT_24x28;109.72;109.72;Settings/FuelCostSet/SearchSpotSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_02_17_RES_02;По ширине проходит
+急速・普通;Оба режима;Оба режима;372;28;P_FONT_24x28;159.19;159.19;Settings/FuelCostSet/SearchSpotSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_02_17_RES_01;По ширине проходит
+"電力消費率の単位を設定します。
+Wh/kmは1km走行する際に必要な充電電力量、
+km/kWhはバッテリー1kWhで走れる距離を表示します。";Вт·ч/км показывает расход на километр, км/кВт·ч — пробег на единицу заряда.;Вт·ч/км - расход, км/кВт·ч - запас хода на 1 кВт·ч.;770;38;P_FONT_22x26;945.38;578.91;Settings/FuelCostSet/UnitTypeSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_02_16_RES_01;По ширине проходит
+軽自動車;Малолитражка;Малолитражка;372;28;P_FONT_24x28;198.2;198.2;Settings/FuelCostSet/VehicleTypeSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_02_12_RES_05;По ширине проходит
+普通車;Легковая;Легковая;372;28;P_FONT_24x28;123.64;123.64;Settings/FuelCostSet/VehicleTypeSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_02_12_RES_04;По ширине проходит
+中型車;Средний класс;Средний класс;372;28;P_FONT_24x28;189.49;189.49;Settings/FuelCostSet/VehicleTypeSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_02_12_RES_03;По ширине проходит
+通信接続設定初期化;Сброс сети;Сброс сети;246;26;P_FONT_22x26;131.34;131.34;Settings/BTSet/NetShareProvSet.lyt;Prts/Btn/Cmd174_T1_M.lyt;STR_MM_07_05_104_RES_04;По ширине проходит
+ポート番号;Порт;Порт;693;26;P_FONT_22x26;59.53;59.53;Settings/BTSet/NetShareProvSet.lyt;Prts/Btn/ListAll0_T3M2_MLL.lyt;STR_MM_07_05_104_RES_03;По ширине проходит
+Proxyサーバー名;Имя прокси;Имя прокси;693;26;P_FONT_22x26;137.47;137.47;Settings/BTSet/NetShareProvSet.lyt;Prts/Btn/ListAll0_T3M2_MLL.lyt;STR_MM_07_05_104_RES_02;По ширине проходит
+Proxyサーバー;Прокси;Прокси;693;26;P_FONT_22x26;85.42;85.42;Settings/BTSet/NetShareProvSet.lyt;Prts/Btn/ListAll0_T3M2_MLL.lyt;STR_MM_07_05_104_RES_01;По ширине проходит
+"Proxyサーバーを[使う]に設定すると、
+[Proxyサーバー名][ポート番号]が設定できます。";Включите прокси, чтобы задать имя сервера и порт.;Включите прокси, чтобы задать имя сервера и порт.;770;38;P_FONT_22x26;621.0;621.0;Settings/BTSet/ProvServerSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_05_82_RES_01;По ширине проходит
+使わない;Не использовать;Не использовать;372;28;P_FONT_24x28;218.6;218.6;Settings/BTSet/ProvServerSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_82_RES_03;По ширине проходит
+使う;Использовать;Использовать;372;28;P_FONT_24x28;181.18;181.18;Settings/BTSet/ProvServerSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_82_RES_02;По ширине проходит
+例 > 200.010.001.100;Пример > 200.010.001.100;Пример > 200.010.001.100;770;38;P_FONT_22x26;292.95;292.95;Settings/BTSet/ProvDnsVK.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_05_81_RES_02;По ширине проходит
+現在の設定;Текущие параметры;Текущие;154;38;P_FONT_22x26;243.53;106.77;Settings/BTSet/ProvPreChange.lyt;Settings/BTSet/ProvPreChange.lyt;STR_MM_07_05_66_RES_02;По ширине проходит
+接続中の機器;Подключённые;На связи;154;38;P_FONT_22x26;180.8;103.07;Settings/BTSet/ProvPreChange.lyt;Settings/BTSet/ProvPreChange.lyt;STR_MM_07_05_66_RES_01;По ширине проходит
+プロバイダ設定初期化;Сброс провайдера;Сброс провайдера;246;26;P_FONT_22x26;215.49;215.49;Settings/BTSet/ProvPreChange.lyt;Prts/Btn/Cmd174_T1_M.lyt;STR_MM_07_05_66_RES_04;По ширине проходит
+機器削除;Удалить устройство;Удал.;90;32;P_FONT_22x26;248.09;66.0;Settings/BTSet/ProfileSelect.lyt;Prts/Btn/Cmd396_T1_M.lyt;STR_MM_07_05_121_RES_04;По ширине проходит
+NaviCon連携;Связь с NaviCon;Связь с NaviCon;726;38;P_FONT_22x26;186.71;186.71;Settings/BTSet/ProfileSelect.lyt;Prts/Btn/ListAll36_T1M1_L.lyt;STR_MM_07_05_121_RES_03;По ширине проходит
+ハンズフリー;Громкая связь;Громкая связь;726;38;P_FONT_22x26;172.5;172.5;Settings/BTSet/ProfileSelect.lyt;Prts/Btn/ListAll36_T1M1_L.lyt;STR_MM_07_05_121_RES_01;По ширине проходит
+Bluetooth設定;Bluetooth;Bluetooth;264;38;P_FONT_22x26;107.37;107.37;Settings/MySetupSet/MySetupBTMenu.lyt;Prts/MenuBar/MenuBar4.lyt;STR_MM_07_04_06_RES_00;По ширине проходит
+ｴｱｰｼﾞｪｽﾁｬｰ初期設定;Настройка жестов;Настройка жестов;264;38;P_FONT_22x26;222.36;222.36;Settings/MySetupSet/MySetupAirGesture.lyt;Prts/MenuBar/MenuBar4.lyt;STR_MM_07_04_17_RES_00;По ширине проходит
+チェックウィンドウ;Проверка;Проверка;280;38;P_FONT_22x26;112.03;112.03;Settings/MySetupSet/MySetupCheckWindow.lyt;Prts/Btn/Cmd330_T1M1_M.lyt;STR_MM_07_04_19_RES_02;По ширине проходит
+お出かけランチャー;Быстрый запуск;Быстрый запуск;280;38;P_FONT_22x26;191.39;191.39;Settings/MySetupSet/MySetupOutLauncher.lyt;Prts/Btn/Cmd330_T1M1_M.lyt;STR_MM_07_04_18_RES_02;По ширине проходит
+スマートコマンダーの１と２を押したときに動作する機能を設定します。;Назначьте действия кнопкам 1 и 2 пульта Smart Commander.;Назначьте действия кнопкам 1 и 2 пульта Smart Commander.;770;38;P_FONT_22x26;713.6;713.6;Settings/RemoconSet/DirectSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_05_99_RES_01;По ширине проходит
+カスタムダイレクト２;Быстрый доступ 2;Быстрый доступ 2;242;26;P_FONT_22x26;217.27;217.27;Settings/RemoconSet/DirectSet.lyt;Prts/Btn/ListPara6_T2_LL.lyt;STR_MM_07_05_99_RES_04;По ширине проходит
+カスタムダイレクト１;Быстрый доступ 1;Быстрый доступ 1;242;26;P_FONT_22x26;217.27;217.27;Settings/RemoconSet/DirectSet.lyt;Prts/Btn/ListPara6_T2_LL.lyt;STR_MM_07_05_99_RES_03;По ширине проходит
+機能を登録する車両のステアリングリモコンキーを2秒以上押してください。;Удерживайте нужную кнопку на руле не менее 2 секунд.;Удерживайте нужную кнопку на руле не менее 2 секунд.;770;38;P_FONT_22x26;680.46;680.46;Settings/RemoconSet/Standby.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_05_96_RES_01;По ширине проходит
+"車両のステアリングリモコンキーに特定の機能を登録すると、
+車両のステアリングリモコンキーを使って
+本機を操作する事ができます。";Назначьте функции кнопкам руля для управления магнитолой.;Назначьте функции кнопкам руля для управления магнитолой.;770;38;P_FONT_22x26;759.04;759.04;Settings/RemoconSet/LearnMenu.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_05_93_RES_01;По ширине проходит
+初期化;Сброс;Сброс;372;28;P_FONT_24x28;76.77;76.77;Settings/RemoconSet/LearnMenu.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_93_RES_03;По ширине проходит
+機能登録;Назначить функцию;Назначить функцию;372;28;P_FONT_24x28;265.12;265.12;Settings/RemoconSet/LearnMenu.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_93_RES_02;По ширине проходит
+車に取り付けていない;Не установлено в авто;Не установлено в авто;372;28;P_FONT_24x28;293.64;293.64;Settings/MySetupSet/MySetupETC.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_04_05_RES_05;По ширине проходит
+車に取り付けている;Установлено в авто;Установлено в авто;372;28;P_FONT_24x28;256.21;256.21;Settings/MySetupSet/MySetupETC.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_04_05_RES_04;По ширине проходит
+ETC/ETC2.0取付状態設定;Установка ETC/ETC 2.0;Монтаж ETC;264;38;P_FONT_22x26;268.07;149.55;Settings/MySetupSet/MySetupETC.lyt;Prts/MenuBar/MenuBar4.lyt;STR_MM_07_04_05_RES_00;По ширине проходит
+マイセットアップを終了する;Завершить настройку;Завершить настройку;372;26;P_FONT_22x26;259.74;259.74;Settings/MySetupSet/MySetupEnd.lyt;Prts/Btn/Cmd190_T1_M.lyt;STR_MM_07_04_09_RES_03;По ширине проходит
+"設定を終了される場合は､
+[マイセットアップを終了する]をタッチしてください｡
+設定した内容は､メニューからいつでも変更することができます｡";Нажмите «Завершить настройку». Все параметры можно изменить позже в меню.;"Нажмите «Завершить настройку».
+Параметры можно изменить позже в меню.";770;114;P_FONT_22x26;974.38;520.68;Settings/MySetupSet/MySetupEnd.lyt;Settings/MySetupSet/MySetupEnd.lyt;STR_MM_07_04_09_RES_01;По ширине проходит
+設定お疲れ様でした。;Настройка завершена.;Настройка завершена.;770;48;P_FONT_28x32;333.84;333.84;Settings/MySetupSet/MySetupEnd.lyt;Settings/MySetupSet/MySetupEnd.lyt;STR_MM_07_04_09_RES_00;По ширине проходит
+設定終了;Завершить настройку;Завершить настройку;264;38;P_FONT_22x26;259.74;259.74;Settings/MySetupSet/MySetupEnd.lyt;Prts/MenuBar/MenuBar4.lyt;STR_MM_07_04_09_RES_05;По ширине проходит
+登録変更;Изменить;Изменить;185;26;P_FONT_22x26;116.76;116.76;Settings/MySetupSet/MySetupHome.lyt;Prts/Btn/MO102_T1_M.lyt;STR_MM_07_04_03_RES_05;По ширине проходит
+自宅登録;Запомнить дом;Задать дом;185;26;P_FONT_22x26;184.59;139.48;Settings/MySetupSet/MySetupHome.lyt;Prts/Btn/MO102_T1_M.lyt;STR_MM_07_04_03_RES_04;По ширине проходит
+自宅設定;Адрес дома;Адрес дома;264;38;P_FONT_22x26;141.82;141.82;Settings/MySetupSet/MySetupHome.lyt;Prts/MenuBar/MenuBar4.lyt;STR_MM_07_04_03_RES_00;По ширине проходит
+マイセットアップをはじめる;Начать настройку;Начать настройку;372;26;P_FONT_22x26;213.9;213.9;Settings/MySetupSet/MySetupMenu.lyt;Prts/Btn/Cmd190_T1_M.lyt;STR_MM_07_04_01_RES_04;По ширине проходит
+ようこそ！マイセットアップへ;Добро пожаловать!;Добро пожаловать!;770;48;P_FONT_28x32;301.37;301.37;Settings/MySetupSet/MySetupMenu.lyt;Settings/MySetupSet/MySetupMenu.lyt;STR_MM_07_04_01_RES_00;По ширине проходит
+"法人向けモデルのため、この機能は利用できません。
+[次へ]または[終了]をタッチしてください。";Функция недоступна на корпоративной модели. Нажмите «Далее» или «Выход».;"Функция недоступна на корпоративной модели.
+Нажмите «Далее» или «Выход».";770;76;P_FONT_22x26;954.13;576.31;Settings/MySetupSet/MySetupProbe.lyt;Settings/MySetupSet/MySetupProbe.lyt;STR_MM_07_04_08_RES_09;По ширине проходит
+"ONにするとプローブ情報がサーバーにアップロードされ、
+スマートループの各種サービスを受けることができます。
+アップロードは通信による渋滞情報取得時および
+SDカードを使ってナビスタジオ経由で行うことができます。";При включении данные поездок отправляются на сервер SmartLoop при загрузке пробок или через SD и NaviStudio.;SmartLoop отправляет данные поездок на сервер.;770;38;P_FONT_22x26;1363.11;589.2;Settings/MySetupSet/MySetupProbe.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_04_08_RES_01;По ширине проходит
+プローブ情報送信設定;Отправка данных о поездке;Отправка данных;264;38;P_FONT_22x26;332.7;208.17;Settings/MySetupSet/MySetupProbe.lyt;Prts/MenuBar/MenuBar4.lyt;STR_MM_07_04_08_RES_00;По ширине проходит
+"法人向けモデルのため、この機能は利用できません。
+[次へ]または[終了]をタッチしてください。";Функция недоступна на корпоративной модели. Нажмите «Далее» или «Выход».;"Функция недоступна на корпоративной модели.
+Нажмите «Далее» или «Выход».";770;76;P_FONT_22x26;954.13;576.31;Settings/MySetupSet/MySetupRegister.lyt;Settings/MySetupSet/MySetupRegister.lyt;STR_MM_07_04_13_RES_11;По ширине проходит
+"QRコード対応携帯電話でコードを読み取り、表示されるアドレスに
+アクセスすると30日間のスマートループお試し登録が可能です。
+お試し期間中はスマートループ渋滞情報が取得できます。
+サービスを継続してご利用になるには、お客様登録(無料)が必要です。
+※お試し期間は予告なく変更する場合があります。";Считайте QR-код телефоном для пробного доступа к пробкам SmartLoop на 30 дней. Срок может измениться. Для продолжения нужна бесплатная регистрация.;Пробный доступ SmartLoop по QR-коду на 30 дней.;770;38;P_FONT_22x26;1931.46;599.21;Settings/MySetupSet/MySetupRegister.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_04_13_RES_01;По ширине проходит
+スマートループお試し登録;Пробный SmartLoop;Пробный SmartLoop;264;38;P_FONT_22x26;230.5;230.5;Settings/MySetupSet/MySetupRegister.lyt;Prts/MenuBar/MenuBar4.lyt;STR_MM_07_04_13_RES_00;По ширине проходит
+カスタムダイレクト設定;Быстрый доступ;Быстрый доступ;372;28;P_FONT_24x28;216.07;216.07;Settings/MySetupSet/MySetupRemoconSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_04_16_RES_07;По ширине проходит
+ステアリングリモコン設定;Кнопки руля;Кнопки руля;372;28;P_FONT_24x28;162.35;162.35;Settings/MySetupSet/MySetupRemoconSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_04_16_RES_06;По ширине проходит
+リモコン設定;Пульт;Пульт;264;38;P_FONT_22x26;73.56;73.56;Settings/MySetupSet/MySetupRemoconSet.lyt;Prts/MenuBar/MenuBar4.lyt;STR_MM_07_04_16_RES_00;По ширине проходит
+パラメーター設定;Параметры;Параметры;198;26;P_FONT_22x26;133.74;133.74;Settings/MySetupSet/MySetupVehicleInfo.lyt;Prts/Btn/ListPara4_T2_LL.lyt;STR_MM_07_04_04_RES_11;По ширине проходит
+その他 車両情報;Данные авто;Данные авто;198;26;P_FONT_22x26;151.96;151.96;Settings/MySetupSet/MySetupVehicleInfo.lyt;Prts/Btn/ListPara4_T2_LL.lyt;STR_MM_07_04_04_RES_12;По ширине проходит
+音量設定;Громкость;Громкость;264;38;P_FONT_22x26;127.64;127.64;Settings/MySetupSet/MySetupVolume.lyt;Prts/MenuBar/MenuBar4.lyt;STR_MM_07_04_02_RES_00;По ширине проходит
+ステアリングリモコン設定;Кнопки руля;Кнопки руля;264;38;P_FONT_22x26;148.82;148.82;Settings/MySetupSet/MySetupSteeringRemoteCtrlSet.lyt;Prts/MenuBar/MenuBar4.lyt;STR_MM_07_04_20_RES_00;По ширине проходит
+他のアダプター;Другой адаптер;Другой адаптер;372;28;P_FONT_24x28;209.8;209.8;Settings/BusinessSet/TerminalSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_12_03_RES_04;По ширине проходит
+ETCユニット/ETC2.0ユニット;Блок ETC/ETC 2.0;Блок ETC/ETC 2.0;372;28;P_FONT_24x28;218.74;218.74;Settings/BusinessSet/TerminalSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_12_03_RES_03;По ширине проходит
+外部コマンド通信;Внешние команды;Внешние команды;372;28;P_FONT_24x28;234.12;234.12;Settings/BusinessSet/TerminalSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_12_03_RES_01;По ширине проходит
+出力間隔;Интервал;Интервал;297;38;P_FONT_22x26;112.75;112.75;Maintenance/CpuRate/CpuRate.lyt;Maintenance/CpuRate/CpuRate.lyt;STR_MM_99_042_01_RES_09;По ширине проходит
+出力設定;Вывод;Вывод;297;38;P_FONT_22x26;76.45;76.45;Maintenance/CpuRate/CpuRate.lyt;Maintenance/CpuRate/CpuRate.lyt;STR_MM_99_042_01_RES_08;По ширине проходит
+ユーザーID変更;Изменить ID;Изменить ID;198;38;M_FONT_22x26;149.76;149.76;VIS/VISSetting/SettingConfirm.lyt;Prts/Btn/Cmd322_T1_M.lyt;STR_MM_17_02_02_RES_123;По ширине проходит
+Bluetooth 機器3;Устройство BT 3;BT 3;176;38;P_FONT_22x26;196.21;49.0;Info/System/InstallationStatus_StdCon3.lyt;Info/System/InstallationStatus_StdCon3.lyt;STR_MM_06_04_03_RES_111;По ширине проходит
+Bluetooth 機器2;Устройство BT 2;BT 2;176;38;P_FONT_22x26;196.21;49.0;Info/System/InstallationStatus_StdCon3.lyt;Info/System/InstallationStatus_StdCon3.lyt;STR_MM_06_04_03_RES_13;По ширине проходит
+Bluetooth 機器2;Устройство BT 2;BT 2;176;38;P_FONT_22x26;196.21;49.0;Info/System/InstallationStatus_StdCon2.lyt;Info/System/InstallationStatus_StdCon2.lyt;STR_MM_06_04_03_RES_13;По ширине проходит
+Bluetooth 機器1;Устройство BT 1;BT 1;176;38;P_FONT_22x26;196.21;49.0;Info/System/InstallationStatus_StdCon3.lyt;Info/System/InstallationStatus_StdCon3.lyt;STR_MM_06_04_03_RES_12;По ширине проходит
+Bluetooth 機器1;Устройство BT 1;BT 1;176;38;P_FONT_22x26;196.21;49.0;Info/System/InstallationStatus_StdCon2.lyt;Info/System/InstallationStatus_StdCon2.lyt;STR_MM_06_04_03_RES_12;По ширине проходит
+▼ 標準接続3;Подключение 3;Связь 3;145;32;P_FONT_18x22;149.5;72.83;Info/System/InstallationStatus_StdCon3.lyt;Info/System/InstallationStatus_StdCon3.lyt;STR_MM_06_04_03_RES_95;По ширине проходит
+パーキングブレーキ;Ручной тормоз;Ручной тормоз;440;38;P_FONT_22x26;178.06;178.06;Info/System/InstallationStatus_StdCon1.lyt;Info/System/InstallationStatus_StdCon1.lyt;STR_MM_06_04_03_RES_09;По ширине проходит
+バック信号;Задний ход;Задний ход;440;38;P_FONT_22x26;137.38;137.38;Info/System/InstallationStatus_StdCon1.lyt;Info/System/InstallationStatus_StdCon1.lyt;STR_MM_06_04_03_RES_08;По ширине проходит
+イルミネーション;Подсветка;Подсветка;440;38;P_FONT_22x26;128.23;128.23;Info/System/InstallationStatus_StdCon1.lyt;Info/System/InstallationStatus_StdCon1.lyt;STR_MM_06_04_03_RES_07;По ширине проходит
+車速パルス;Датчик скорости;Датчик скорости;440;38;P_FONT_22x26;203.98;203.98;Info/System/InstallationStatus_StdCon1.lyt;Info/System/InstallationStatus_StdCon1.lyt;STR_MM_06_04_03_RES_04;По ширине проходит
+▼ 標準接続1;Подключение 1;Подключение 1;154;32;P_FONT_18x22;149.5;149.5;Info/System/InstallationStatus_StdCon1.lyt;Info/System/InstallationStatus_StdCon1.lyt;STR_MM_06_04_03_RES_01;По ширине проходит
+取付位置;Место установки;Монтаж;176;38;P_FONT_22x26;206.72;99.03;Info/System/InstallationStatus_StdCon2.lyt;Info/System/InstallationStatus_StdCon2.lyt;STR_MM_06_04_03_RES_11;По ширине проходит
+測位状態;Позиционирование;Позиция;176;38;P_FONT_22x26;226.88;102.52;Info/System/InstallationStatus_StdCon2.lyt;Info/System/InstallationStatus_StdCon2.lyt;STR_MM_06_04_03_RES_63;По ширине проходит
+GPSアンテナ;Антенна GPS;Антенна GPS;176;38;P_FONT_22x26;150.15;150.15;Info/System/InstallationStatus_StdCon2.lyt;Info/System/InstallationStatus_StdCon2.lyt;STR_MM_06_04_03_RES_10;По ширине проходит
+▼ 標準接続2;Подключение 2;Связь 2;145;32;P_FONT_18x22;149.5;72.83;Info/System/InstallationStatus_StdCon2.lyt;Info/System/InstallationStatus_StdCon2.lyt;STR_MM_06_04_03_RES_02;По ширине проходит
+カード有効期限;Срок действия карты;Срок действия карты;440;38;P_FONT_22x26;256.93;256.93;Info/System/InstallationStatus_OptCon.lyt;Info/System/InstallationStatus_OptCon.lyt;STR_MM_06_04_03_RES_16;По ширине проходит
+車載器管理番号;Номер блока;Номер блока;440;38;P_FONT_22x26;151.92;151.92;Info/System/InstallationStatus_OptCon.lyt;Info/System/InstallationStatus_OptCon.lyt;STR_MM_06_04_03_RES_15;По ширине проходит
+ETCユニット/ETC2.0ユニット;Блок ETC/ETC 2.0;Блок ETC/ETC 2.0;440;38;P_FONT_22x26;200.51;200.51;Info/System/InstallationStatus_OptCon.lyt;Info/System/InstallationStatus_OptCon.lyt;STR_MM_06_04_03_RES_14;По ширине проходит
+▼ オプション接続;Доп. опции;Доп. опции;151;32;P_FONT_18x22;107.22;107.22;Info/System/InstallationStatus_OptCon.lyt;Info/System/InstallationStatus_OptCon.lyt;STR_MM_06_04_03_RES_03;По ширине проходит
+▼ オプション接続;Доп. опции;Доп. опции;151;32;P_FONT_18x22;107.22;107.22;Info/System/InstallationStatus_OptCon2.lyt;Info/System/InstallationStatus_OptCon2.lyt;STR_MM_06_04_03_RES_03;По ширине проходит
+ドライブレコーダー;Видеорегистратор;Видеорегистратор;440;38;P_FONT_22x26;223.8;223.8;Info/System/InstallationStatus_OptCon2.lyt;Info/System/InstallationStatus_OptCon2.lyt;STR_MM_06_04_03_RES_91;По ширине проходит
+:空き;: свободно;:св.;54;32;P_FONT_18x22;103.02;31.0;Info/System/MediaSpaceInfo.lyt;Info/System/MediaSpaceInfo.lyt;STR_MM_06_04_04_RES_02;По ширине проходит
+:使用済;: занято;:зан.;72;32;P_FONT_18x22;77.92;41.91;Info/System/MediaSpaceInfo.lyt;Info/System/MediaSpaceInfo.lyt;STR_MM_06_04_04_RES_01;По ширине проходит
+SDカード;Карта SD;Карта SD;396;38;P_FONT_22x26;105.88;105.88;Info/System/MediaSpaceInfo.lyt;Info/System/MediaSpaceInfo.lyt;STR_MM_06_04_04_RES_03;По ширине проходит
+デバイスナンバー;Номер устройства;Номер;144;22;P_FONT_18x22;180.04;62.57;Info/System/SystemStatusMenu.lyt;Info/System/SystemStatusMenu.lyt;STR_MM_06_04_01_RES_01;По ширине проходит
+パスワードロック状態：;Защита паролем:;Защита паролем:;396;26;P_FONT_22x26;201.99;201.99;DataUpdate/DealerMedia/Screen.lyt;DataUpdate/DealerMedia/Screen.lyt;STR_MM_16_09_01_RES_02;По ширине проходит
+ディーラー用メディア残り更新回数：;Осталось обновлений:;Осталось обновлений:;396;26;P_FONT_22x26;266.41;266.41;DataUpdate/DealerMedia/Screen.lyt;DataUpdate/DealerMedia/Screen.lyt;STR_MM_16_09_01_RES_01;По ширине проходит
+ディーラー用メディア有効期限：;Носитель дилера годен до:;Носитель дилера годен до:;396;26;P_FONT_22x26;325.43;325.43;DataUpdate/DealerMedia/Screen.lyt;DataUpdate/DealerMedia/Screen.lyt;STR_MM_16_09_01_RES_00;По ширине проходит
+▼ ナビゲーション;Навигация;Навигация;154;32;P_FONT_18x22;104.0;104.0;Info/Version/VersionInfo_Navi.lyt;Info/Version/VersionInfo_Navi.lyt;STR_MM_06_05_01_RES_09;По ширине проходит
+連携データ;Общие данные;Общие данные;440;38;P_FONT_22x26;175.15;175.15;Info/Version/VersionInfo_HUD.lyt;Info/Version/VersionInfo_HUD.lyt;STR_MM_06_05_01_RES_26;По ширине проходит
+プログラムバージョン;Версия ПО;Версия ПО;440;38;P_FONT_22x26;123.76;123.76;Info/Version/VersionInfo_HUD.lyt;Info/Version/VersionInfo_HUD.lyt;STR_MM_06_05_01_RES_25;По ширине проходит
+ビーコン;Маяк;Маяк;187;38;P_FONT_22x26;62.54;62.54;Info/VICS/CongestionInfo.lyt;Info/VICS/CongestionInfo.lyt;STR_MM_06_02_01_RES_05;По ширине проходит
+履歴取得;Загрузить журнал;Журнал;171;38;P_FONT_22x26;220.4;91.18;Info/VICS/CongestionInfo.lyt;Prts/Btn/Cmd42_T1_M.lyt;STR_MM_06_02_01_RES_20;По ширине проходит
+連続取得;Автозагрузка;Автозагрузка;171;26;P_FONT_22x26;166.32;166.32;Info/VICS/CongestionInfo.lyt;Prts/Btn/Cmd74_T1M1_M.lyt;STR_MM_06_02_01_RES_19;По ширине проходит
+情報取得;Получить данные;Обновить;182;26;P_FONT_22x26;209.92;117.21;Info/VICS/CongestionInfo.lyt;Prts/Btn/Cmd73_T1_M.lyt;STR_MM_06_02_01_RES_17;По ширине проходит
+FM多重VICS;FM VICS;FM VICS;187;26;P_FONT_22x26;94.46;94.46;Info/VICS/CongestionInfo.lyt;Info/VICS/CongestionInfo.lyt;STR_MM_06_02_01_RES_26;По ширине проходит
+放送局選択;Выбор станции;Станции;182;26;P_FONT_22x26;177.69;100.99;Info/VICS/CongestionInfo.lyt;Prts/Btn/Cmd112_T1_M.lyt;STR_MM_06_02_01_RES_16;По ширине проходит
+いいえ;Нет;Нет;112;48;P_FONT_28x32;57.37;57.37;VIS/VISMessage/Detail.lyt;Prts/Btn/Cmd328_T1_M.lyt;STR_MM_17_01_02_RES_11;По ширине проходит
+はい;Да;Да;112;48;P_FONT_28x32;40.13;40.13;VIS/VISMessage/Detail.lyt;Prts/Btn/Cmd327_T1_M.lyt;STR_MM_17_01_02_RES_10;По ширине проходит
+確認終了;Готово;Готово;168;48;P_FONT_28x32;107.79;107.79;VIS/VISMessage/Detail.lyt;Prts/Btn/Cmd326_T1_M.lyt;STR_MM_17_01_02_RES_07;По ширине проходит
+取り外し;Извлечь;Извлечь;102;38;P_FONT_22x26;96.79;96.79;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd358_T1M1_M.lyt;STR_MM_03_01_02_RES_13;По ширине проходит
+取り外し;Извлечь;Извлечь;102;38;P_FONT_22x26;96.79;96.79;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd358_T1M1_M.lyt;STR_MM_03_01_02_RES_13;По ширине проходит
+ETC利用履歴;История ETC;История ETC;170;26;P_FONT_22x26;151.51;151.51;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_03_01_02_RES_07;По ширине проходит
+ETC利用履歴;История ETC;История ETC;170;38;P_FONT_22x26;151.51;151.51;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd368_T1M1_M.lyt;STR_MM_03_01_02_RES_07;По ширине проходит
+マップクリップ;MapClip;MapClip;170;26;P_FONT_22x26;91.0;91.0;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_03_01_02_RES_03;По ширине проходит
+マップクリップ;MapClip;MapClip;170;38;P_FONT_22x26;91.0;91.0;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd368_T1M1_M.lyt;STR_MM_03_01_02_RES_03;По ширине проходит
+バージョン情報;Версия ПО;Версия ПО;170;26;P_FONT_22x26;123.76;123.76;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_03_01_02_RES_05;По ширине проходит
+バージョン情報;Версия ПО;Версия ПО;170;38;P_FONT_22x26;123.76;123.76;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd368_T1M1_M.lyt;STR_MM_03_01_02_RES_05;По ширине проходит
+システム情報;О системе;О системе;170;26;P_FONT_22x26;123.51;123.51;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_03_01_02_RES_04;По ширине проходит
+システム情報;О системе;О системе;170;38;P_FONT_22x26;123.51;123.51;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd368_T1M1_M.lyt;STR_MM_03_01_02_RES_04;По ширине проходит
+ｴｺｽﾃｰﾀｽ詳細;Эко-данные;Эко-данные;170;26;P_FONT_22x26;140.64;140.64;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_03_01_02_RES_06;По ширине проходит
+ｴｺｽﾃｰﾀｽ詳細;Эко-данные;Эко-данные;170;38;P_FONT_22x26;140.64;140.64;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd368_T1M1_M.lyt;STR_MM_03_01_02_RES_06;По ширине проходит
+ウェザーライブ;Погода;Погода;170;26;P_FONT_22x26;87.47;87.47;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_03_01_02_RES_08;По ширине проходит
+渋滞情報;Пробки;Пробки;170;26;P_FONT_22x26;87.23;87.23;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_03_01_02_RES_02;По ширине проходит
+渋滞情報;Пробки;Пробки;170;38;P_FONT_22x26;87.23;87.23;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd368_T1M1_M.lyt;STR_MM_03_01_02_RES_02;По ширине проходит
+ルート情報;Маршрут;Маршрут;170;26;P_FONT_22x26;109.39;109.39;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_03_01_02_RES_01;По ширине проходит
+ルート情報;Маршрут;Маршрут;170;38;P_FONT_22x26;109.39;109.39;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd368_T1M1_M.lyt;STR_MM_03_01_02_RES_01;По ширине проходит
+ﾌﾟﾛｰﾌﾞ情報保存;Сохранить трек;Запись трека;190;26;P_FONT_22x26;188.34;155.53;Menu/HomeMenu/InfoMenu.lyt;Prts/Btn/Cmd148_T1M1_M.lyt;STR_MM_03_01_02_RES_10;По ширине проходит
+消去;Удалить;Удалить;372;28;P_FONT_24x28;112.07;112.07;Settings/ReturnPlaceEdit/ReturnPlaceEdit.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_07_37_RES_03;По ширине проходит
+登録;Добавить;Добавить;372;28;P_FONT_24x28;126.79;126.79;Settings/ReturnPlaceEdit/ReturnPlaceEdit.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_07_37_RES_02;По ширине проходит
+入力設定;Входы;Входы;374;26;P_FONT_22x26;76.74;76.74;Settings/HDMISet/Screen.lyt;Prts/Btn/ListPara10_T2_LL.lyt;STR_MM_07_09_52_RES_01;По ширине проходит
+オート放送局サーチ設定;Автопоиск станций;Автопоиск станций;374;26;P_FONT_22x26;233.23;233.23;Settings/TvSet/OneSegFuncSet.lyt;Prts/Btn/ListPara10_T2_LL.lyt;STR_MM_07_09_54_RES_04;По ширине проходит
+視聴者設定クリア;Сброс настроек ТВ;Сброс настроек ТВ;374;26;P_FONT_22x26;221.74;221.74;Settings/TvSet/OneSegFuncSet.lyt;Prts/Btn/ListPara10_T2_LL.lyt;STR_MM_07_09_54_RES_02;По ширине проходит
+中継局;Ретранслятор;Ретранслятор;372;28;P_FONT_24x28;181.75;181.75;Settings/TvSet/AutoSrch.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_12_RES_02;По ширине проходит
+中継局+系列局;Ретрансляторы и сеть;Ретрансляторы и сеть;372;28;P_FONT_24x28;288.86;288.86;Settings/TvSet/AutoSrch.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_12_RES_01;По ширине проходит
+全チャンネル;Все каналы;Все каналы;372;28;P_FONT_24x28;142.89;142.89;Settings/TvSet/CHListDisp.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_20_RES_02;По ширине проходит
+メインチャンネル;Основной канал;Основной канал;372;28;P_FONT_24x28;206.07;206.07;Settings/TvSet/CHListDisp.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_20_RES_01;По ширине проходит
+"番組表で表示するチャンネルを設定します。
+主要なサービスを表示する場合はメインチャンネル、
+すべてのサービスを表示する場合は全チャンネルを設定します。";Выберите основные или все каналы для отображения в телепрограмме.;Выберите основные или все каналы.;770;38;P_FONT_22x26;859.5;427.54;Settings/TvSet/CHListDisp.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_09_20_RES_03;По ширине проходит
+非表示;Скрыть;Скрыть;372;28;P_FONT_24x28;97.43;97.43;Settings/DiscSet/DVDAngle.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_06_RES_03;По ширине проходит
+表示;Показать;Показать;372;28;P_FONT_24x28;121.11;121.11;Settings/DiscSet/DVDAngle.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_06_RES_02;По ширине проходит
+"使用されるディスクにより期待通りの動作ができない場合があります。
+その際には設定をOFFにして再生してください。";Если диск воспроизводится неверно, отключите эту функцию.;Если диск воспроизводится неверно, отключите эту функцию.;770;38;P_FONT_22x26;753.7;753.7;Settings/DiscSet/DVDAutoPlay.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_09_09_RES_04;По ширине проходит
+低;Мин.;Мин.;54;32;P_FONT_18x22;45.31;45.31;Settings/DiscSet/DVDLimitSet.lyt;Settings/DiscSet/DVDLimitSet.lyt;STR_MM_07_09_08_RES_11;По ширине проходит
+高;Макс.;+;54;32;P_FONT_18x22;53.96;10.94;Settings/DiscSet/DVDLimitSet.lyt;Settings/DiscSet/DVDLimitSet.lyt;STR_MM_07_09_08_RES_10;По ширине проходит
+パンスキャン;Панорама;Панорама;372;28;P_FONT_24x28;125.07;125.07;Settings/DiscSet/TVAspect.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_03_RES_05;По ширине проходит
+レターボックス;С полями;С полями;372;28;P_FONT_24x28;121.5;121.5;Settings/DiscSet/TVAspect.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_03_RES_04;По ширине проходит
+設定はDVD-Video、DVD-VRソースすべてに反映されます。;Настройки действуют для DVD-Video и DVD-VR.;Настройки действуют для DVD-Video и DVD-VR.;770;38;P_FONT_22x26;571.08;571.08;Settings/DiscSet/TVAspect.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_09_03_RES_01;По ширине проходит
+マニュアル;Вручную;Вручную;372;28;P_FONT_24x28;112.09;112.09;Settings/TvSet/EventRelay.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_14_RES_02;По ширине проходит
+オート;Авто;Авто;372;28;P_FONT_24x28;66.43;66.43;Settings/TvSet/EventRelay.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_14_RES_01;По ширине проходит
+番組表取得／サーチ優先;Приоритет программы ТВ;Приоритет программы ТВ;372;28;P_FONT_24x28;335.74;335.74;Settings/TvSet/FourCH.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_21_RES_02;По ширине проходит
+受信性能優先;Приоритет приёма;Приоритет приёма;372;28;P_FONT_24x28;242.84;242.84;Settings/TvSet/FourCH.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_21_RES_01;По ширине проходит
+"[受信性能優先]では4チューナーで放送を受信します。
+[番組表取得／サーチ優先]では必要に応じて2チューナーで
+放送を受信し、残りの2チューナーで番組表取得／サーチを行います。";При приоритете приёма работают 4 тюнера. При приоритете телепрограммы 2 тюнера могут использоваться для поиска и обновления программы.;Два тюнера могут искать каналы и обновлять программу.;770;38;P_FONT_22x26;1762.99;694.16;Settings/TvSet/FourCH.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_09_21_RES_03;По ширине проходит
+第2言語;Второй язык;Второй язык;372;28;P_FONT_24x28;164.68;164.68;Settings/TvSet/Indication.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_13_RES_02;По ширине проходит
+第1言語;Первый язык;Первый язык;372;28;P_FONT_24x28;169.09;169.09;Settings/TvSet/Indication.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_13_RES_01;По ширине проходит
+4チューナー固定;4 тюнера;4 тюнера;372;28;P_FONT_24x28;116.7;116.7;Settings/TvSet/IntelSrch.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_55_RES_03;По ширине проходит
+オート;Авто;Авто;372;28;P_FONT_24x28;66.43;66.43;Settings/TvSet/IntelSrch.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_55_RES_02;По ширине проходит
+"視聴中に中継局サーチ／番組情報取得を行うかどうかを設定します。
+[オート]にすると自動で受信感度のよい中継局に切換／番組表更新を
+行います。通常は[オート]でご利用ください。";В режиме «Авто» выбирается ретранслятор с лучшим сигналом и обновляется телепрограмма.;Автовыбор лучшего сигнала и обновление программы.;770;38;P_FONT_22x26;1137.55;653.74;Settings/TvSet/IntelSrch.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_09_55_RES_01;По ширине проходит
+録音設定;Настройки записи;Настройки записи;363;26;P_FONT_22x26;214.07;214.07;Settings/SDSet/SDSet.lyt;Prts/Btn/ListPara1_T3M1_LLL.lyt;STR_MM_07_09_41_RES_09;По ширине проходит
+映像出力設定;Видеовыход;Видеовыход;363;26;P_FONT_22x26;149.39;149.39;Settings/SDSet/SDSet.lyt;Prts/Btn/ListPara1_T3M1_LLL.lyt;STR_MM_07_09_41_RES_06;По ширине проходит
+"CD録音時の録音音質を設定します。
+SDカードの空き容量が16GBの場合、『標準』は最大約4,400曲、
+『高音質』は最大約1700曲を録音できます。
+（録音曲数の制限は録音する曲の長さに依存します。）";На 16 ГБ свободного места помещается около 4400 треков обычного или 1700 высокого качества. Количество зависит от длительности.;На 16 ГБ поместится около 4400 или 1700 треков.;770;38;P_FONT_22x26;1631.63;585.05;Settings/SDSet/RecSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_09_33_RES_03;По ширине проходит
+CD録音音質設定;Качество записи CD;Качество записи CD;297;26;P_FONT_22x26;235.05;235.05;Settings/SDSet/RecSet.lyt;Settings/SDSet/RecSet.lyt;STR_MM_07_09_33_RES_02;По ширине проходит
+オート録音モード;Автозапись;Автозапись;297;26;P_FONT_22x26;140.13;140.13;Settings/SDSet/RecSet.lyt;Settings/SDSet/RecSet.lyt;STR_MM_07_09_33_RES_01;По ширине проходит
+アスペクト比固定;Фикс. формат;Фикс. формат;372;28;P_FONT_24x28;183.55;183.55;Settings/DiscSet/VideoOutput.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_36_RES_03;По ширине проходит
+フル;Во весь экран;Во весь экран;372;28;P_FONT_24x28;175.0;175.0;Settings/DiscSet/VideoOutput.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_09_36_RES_02;По ширине проходит
+シンク切換;Синхронизация;Синхронизация;297;26;P_FONT_22x26;183.88;183.88;Settings/TvSet/SegSwitch.lyt;Settings/TvSet/SegSwitch.lyt;STR_MM_07_09_11_RES_06;По ширине проходит
+切換設定;Переключение;Переключение;297;26;P_FONT_22x26;173.2;173.2;Settings/TvSet/SegSwitch.lyt;Settings/TvSet/SegSwitch.lyt;STR_MM_07_09_11_RES_05;По ширине проходит
+AUX設定;Настройки AUX;Вход AUX;170;38;P_FONT_22x26;182.92;113.82;Settings/SourceSet/SrcSetTop.lyt;Prts/Btn/Cmd391_T1M1_M.lyt;STR_MM_07_09_01_RES_06;По ширине проходит
+AUX設定;Настройки AUX;Вход AUX;170;38;P_FONT_22x26;182.92;113.82;Settings/SourceSet/SrcSetTop.lyt;Prts/Btn/Cmd391_T1M1_M.lyt;STR_MM_07_09_01_RES_06;По ширине проходит
+AUX設定;Настройки AUX;Вход AUX;234;26;P_FONT_22x26;182.92;113.82;Settings/SourceSet/SrcSetTop.lyt;Prts/Btn/Cmd329_T1M1_M.lyt;STR_MM_07_09_01_RES_06;По ширине проходит
+MSV／SD設定;MSV/SD;MSV/SD;170;38;P_FONT_22x26;91.66;91.66;Settings/SourceSet/SrcSetTop.lyt;Prts/Btn/Cmd390_T1M1_M.lyt;STR_MM_07_09_01_RES_05;По ширине проходит
+MSV／SD設定;MSV/SD;MSV/SD;170;38;P_FONT_22x26;91.66;91.66;Settings/SourceSet/SrcSetTop.lyt;Prts/Btn/Cmd390_T1M1_M.lyt;STR_MM_07_09_01_RES_05;По ширине проходит
+MSV／SD設定;MSV/SD;MSV/SD;234;26;P_FONT_22x26;91.66;91.66;Settings/SourceSet/SrcSetTop.lyt;Prts/Btn/Cmd329_T1M1_M.lyt;STR_MM_07_09_01_RES_05;По ширине проходит
+DTV設定;ТВ;ТВ;170;38;P_FONT_22x26;30.6;30.6;Settings/SourceSet/SrcSetTop.lyt;Prts/Btn/Cmd390_T1M1_M.lyt;STR_MM_07_09_01_RES_02;По ширине проходит
+DTV設定;ТВ;ТВ;170;38;P_FONT_22x26;30.6;30.6;Settings/SourceSet/SrcSetTop.lyt;Prts/Btn/Cmd390_T1M1_M.lyt;STR_MM_07_09_01_RES_02;По ширине проходит
+DTV設定;ТВ;ТВ;234;26;P_FONT_22x26;30.6;30.6;Settings/SourceSet/SrcSetTop.lyt;Prts/Btn/Cmd329_T1M1_M.lyt;STR_MM_07_09_01_RES_02;По ширине проходит
+DISC設定;Диск;Диск;170;38;P_FONT_22x26;59.42;59.42;Settings/SourceSet/SrcSetTop.lyt;Prts/Btn/Cmd390_T1M1_M.lyt;STR_MM_07_09_01_RES_01;По ширине проходит
+DISC設定;Диск;Диск;234;26;P_FONT_22x26;59.42;59.42;Settings/SourceSet/SrcSetTop.lyt;Prts/Btn/Cmd329_T1M1_M.lyt;STR_MM_07_09_01_RES_01;По ширине проходит
+HDMI設定;HDMI;HDMI;234;26;P_FONT_22x26;67.06;67.06;Settings/SourceSet/SrcSetTop.lyt;Prts/Btn/Cmd329_T1M1_M.lyt;STR_MM_07_09_01_RES_03;По ширине проходит
+日時設定;Дата и время;Дата и время;170;26;P_FONT_22x26;158.58;158.58;Settings/AdjustSet/AdjustMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_07_06_01_RES_05;По ширине проходит
+日時設定;Дата и время;Дата и время;234;38;P_FONT_22x26;158.58;158.58;Settings/AdjustSet/AdjustMenu.lyt;Prts/Btn/Cmd378_T1_M.lyt;STR_MM_07_06_01_RES_05;По ширине проходит
+日時設定;Дата и время;Дата и время;233;26;P_FONT_22x26;158.58;158.58;Settings/AdjustSet/AdjustMenu.lyt;Prts/Btn/Cmd159_T1M1_M.lyt;STR_MM_07_06_01_RES_05;По ширине проходит
+別道路切換;Другая дорога;Смена пути;170;26;P_FONT_22x26;177.59;137.04;Settings/AdjustSet/AdjustMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_07_06_01_RES_04;По ширине проходит
+別道路切換;Другая дорога;Смена пути;233;38;P_FONT_22x26;177.59;137.04;Settings/AdjustSet/AdjustMenu.lyt;Prts/Btn/Cmd377_T1_M1_M.lyt;STR_MM_07_06_01_RES_04;По ширине проходит
+別道路切換;Другая дорога;Смена пути;233;26;P_FONT_22x26;177.59;137.04;Settings/AdjustSet/AdjustMenu.lyt;Prts/Btn/Cmd159_T1M1_M.lyt;STR_MM_07_06_01_RES_04;По ширине проходит
+自車位置修正;Позиция авто;Позиция авто;170;26;P_FONT_22x26;163.87;163.87;Settings/AdjustSet/AdjustMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_07_06_01_RES_03;По ширине проходит
+自車位置修正;Позиция авто;Позиция авто;233;38;P_FONT_22x26;163.87;163.87;Settings/AdjustSet/AdjustMenu.lyt;Prts/Btn/Cmd377_T1_M1_M.lyt;STR_MM_07_06_01_RES_03;По ширине проходит
+自車位置修正;Позиция авто;Позиция авто;233;26;P_FONT_22x26;163.87;163.87;Settings/AdjustSet/AdjustMenu.lyt;Prts/Btn/Cmd159_T1M1_M.lyt;STR_MM_07_06_01_RES_03;По ширине проходит
+音量/消音設定;Громкость и приглушение;Громк./звук;170;26;P_FONT_22x26;311.31;143.02;Settings/AdjustSet/AdjustMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_07_06_01_RES_02;По ширине проходит
+音量/消音設定;Громкость и приглушение;Громк./звук;233;38;P_FONT_22x26;311.31;143.02;Settings/AdjustSet/AdjustMenu.lyt;Prts/Btn/Cmd377_T1_M1_M.lyt;STR_MM_07_06_01_RES_02;По ширине проходит
+"ナビゲーションの音声案内やハンズフリー通話の受話音を
+どのフロントスピーカーから出力するかを設定します。";Выберите передний динамик для подсказок и звонков.;Выберите передний динамик для подсказок и звонков.;770;38;P_FONT_22x26;655.6;655.6;Settings/VolumeSet/GuideHFSPSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_06_04_RES_06;По ширине проходит
+消音レベル;Уровень приглушения;Уровень приглушения;297;38;P_FONT_22x26;263.17;263.17;Settings/VolumeSet/MuteSet.lyt;Settings/VolumeSet/MuteSet.lyt;STR_MM_07_06_03_RES_02;По ширине проходит
+消音タイミング;Когда приглушать;Когда приглушать;297;38;P_FONT_22x26;220.35;220.35;Settings/VolumeSet/MuteSet.lyt;Settings/VolumeSet/MuteSet.lyt;STR_MM_07_06_03_RES_01;По ширине проходит
+方位を合わせてください。;Уточните направление.;Уточните направление.;770;38;P_FONT_22x26;276.87;276.87;Settings/SwitchRoadSet/CarDirSet.lyt;Settings/SwitchRoadSet/CarDirSet.lyt;STR_MM_07_06_06_RES_01;По ширине проходит
+"[編集]でルート探索に使用する駐車場入口ポイントが指定できます。
+[消去]で記録した施設が消去できます。";«Изменить» задаёт въезд на парковку для маршрута. «Удалить» стирает сохранённый объект.;Измените въезд на парковку или удалите объект.;770;38;P_FONT_22x26;1130.35;602.04;Settings/AutoParking/AutoParkingMemo.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_07_22_RES_01;По ширине проходит
+並べ替え;Сортировка;Сортировка;168;26;M_FONT_22x26;141.5;141.5;Settings/AutoParking/ParkingDel.lyt;Prts/Btn/Cmd110_T2M1_MM.lyt;STR_MM_07_07_25_RES_07;По ширине проходит
+：不使用;Выкл.;Выкл.;99;22;P_FONT_18x22;53.93;53.93;Settings/AutoParking/ParkingEntrance.lyt;Settings/AutoParking/ParkingEntrance.lyt;STR_MM_07_07_24_RES_01;По ширине проходит
+マーク部分を押すと設定を変更できます。;Коснитесь значка для изменения настройки.;Коснитесь значка для изменения настройки.;490;32;P_FONT_18x22;434.69;434.69;Settings/AutoParking/ParkingEntrance.lyt;Settings/AutoParking/ParkingEntrance.lyt;STR_MM_07_07_24_RES_02;По ширине проходит
+並べ替え;Сортировка;Сортировка;168;26;M_FONT_22x26;141.5;141.5;Settings/AutoParking/ParkingSelect .lyt;Prts/Btn/Cmd110_T2M1_MM.lyt;STR_MM_07_07_23_RES_06;По ширине проходит
+プラン読み込み;Загрузить план;Загрузить план;190;26;P_FONT_22x26;183.82;183.82;NAVI/DrivePlan/DrivePlanMenu.lyt;Prts/Btn/Cmd148_T1M1_M.lyt;STR_MM_04_07_01_RES_04;По ширине проходит
+並べ替え;Сортировка;Сортировка;168;26;M_FONT_22x26;141.5;141.5;Settings/PointEdit/PointDel.lyt;Prts/Btn/Cmd110_T2M1_MM.lyt;STR_MM_07_07_17_RES_07;По ширине проходит
+地点読み込み;Импорт мест;Импорт;146;26;P_FONT_22x26;155.34;91.02;Settings/PointEdit/PointEditMenu.lyt;Prts/Btn/Cmd215_T1M1_M.lyt;STR_MM_07_07_02_RES_06;По ширине проходит
+地点書き出し;Экспорт мест;Экспорт;146;26;P_FONT_22x26;162.81;98.48;Settings/PointEdit/PointEditMenu.lyt;Prts/Btn/Cmd215_T1M1_M.lyt;STR_MM_07_07_02_RES_05;По ширине проходит
+並べ替え;Сортировка;Сортировка;168;26;M_FONT_22x26;141.5;141.5;Settings/PointEdit/PointList.lyt;Prts/Btn/Cmd110_T2M1_MM.lyt;STR_MM_07_07_03_RES_04;По ширине проходит
+文字入力履歴消去;Стереть историю ввода;Очистить ввод;233;26;P_FONT_22x26;285.4;179.89;Settings/NaviDataEdit/DataEditMenu.lyt;Prts/Btn/Cmd159_T1M1_M.lyt;STR_MM_07_07_01_RES_13;По ширине проходит
+文字入力履歴消去;Стереть историю ввода;Очистить ввод;233;38;P_FONT_22x26;285.4;179.89;Settings/NaviDataEdit/DataEditMenu.lyt;Prts/Btn/Cmd375_T1M1_M.lyt;STR_MM_07_07_01_RES_13;По ширине проходит
+検索履歴消去;Очистить историю поиска;Стереть историю;233;26;P_FONT_22x26;313.04;208.77;Settings/NaviDataEdit/DataEditMenu.lyt;Prts/Btn/Cmd159_T1M1_M.lyt;STR_MM_07_07_01_RES_06;По ширине проходит
+検索履歴消去;Очистить историю поиска;Стереть историю;233;38;P_FONT_22x26;313.04;208.77;Settings/NaviDataEdit/DataEditMenu.lyt;Prts/Btn/Cmd375_T1M1_M.lyt;STR_MM_07_07_01_RES_06;По ширине проходит
+よく行くﾗﾝｷﾝｸﾞ消去;Очистить частые места;Стереть топ мест;233;26;P_FONT_22x26;283.43;212.41;Settings/NaviDataEdit/DataEditMenu.lyt;Prts/Btn/Cmd159_T1M1_M.lyt;STR_MM_07_07_01_RES_12;По ширине проходит
+よく行くﾗﾝｷﾝｸﾞ消去;Очистить частые места;Стереть топ мест;233;38;P_FONT_22x26;283.43;212.41;Settings/NaviDataEdit/DataEditMenu.lyt;Prts/Btn/Cmd375_T1M1_M.lyt;STR_MM_07_07_01_RES_12;По ширине проходит
+ドライブプラン;План поездки;План поездки;233;26;P_FONT_22x26;162.57;162.57;Settings/NaviDataEdit/DataEditMenu.lyt;Prts/Btn/Cmd159_T1M1_M.lyt;STR_MM_07_07_01_RES_04;По ширине проходит
+ドライブプラン;План поездки;План поездки;233;38;P_FONT_22x26;162.57;162.57;Settings/NaviDataEdit/DataEditMenu.lyt;Prts/Btn/Cmd375_T1M1_M.lyt;STR_MM_07_07_01_RES_04;По ширине проходит
+登録地;Мои места;Мои места;233;26;P_FONT_22x26;127.45;127.45;Settings/NaviDataEdit/DataEditMenu.lyt;Prts/Btn/Cmd159_T1M1_M.lyt;STR_MM_07_07_01_RES_01;По ширине проходит
+登録地;Мои места;Мои места;233;38;P_FONT_22x26;127.45;127.45;Settings/NaviDataEdit/DataEditMenu.lyt;Prts/Btn/Cmd375_T1M1_M.lyt;STR_MM_07_07_01_RES_01;По ширине проходит
+ランキング全消去;Очистить рейтинг;Очистить рейтинг;285;26;P_FONT_22x26;219.19;219.19;Settings/FrequentDest/DestRankingDelList.lyt;Prts/Btn/Cmd205_T1_M.lyt;STR_MM_07_07_36_RES_07;По ширине проходит
+並べ替え;Сортировка;Сортировка;168;26;M_FONT_22x26;141.5;141.5;Settings/SrchHistory/SrchHistoryDel.lyt;Prts/Btn/Cmd110_T2M1_MM.lyt;STR_MM_07_07_34_RES_09;По ширине проходит
+その他 車両情報;Данные авто;Данные авто;198;26;P_FONT_22x26;151.96;151.96;Settings/FuelCostSet/VehicleInfoSet_Part.lyt;Prts/Btn/ListPara4_T2_LL.lyt;STR_MM_07_02_01_RES_06;По ширине проходит
+パラメーター設定;Параметры;Параметры;198;26;P_FONT_22x26;133.74;133.74;Settings/FuelCostSet/VehicleInfoSet_Part.lyt;Prts/Btn/ListPara4_T2_LL.lyt;STR_MM_07_02_01_RES_09;По ширине проходит
+レベル;Уровень;Уровень;220;26;P_FONT_22x26;98.69;98.69;Settings/AudioSet/BusBooster.lyt;Settings/AudioSet/BusBooster.lyt;STR_MM_07_08_36_RES_01;По ширине проходит
+スピーカーやサブウーファーから出力される低音域の増強効果を設定します。;Усиление низких частот динамиков и сабвуфера.;Усиление низких частот динамиков и сабвуфера.;770;38;P_FONT_22x26;588.79;588.79;Settings/AudioSet/BusBooster.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_08_36_RES_04;По ширине проходит
+"選択した周波数より低い周波数の音がサブウーファー以外の
+各スピーカーから出力されないように設定できます。";Частоты ниже порога не поступают на динамики. На сабвуфер фильтр не действует.;Срез низких частот для всех динамиков, кроме сабвуфера.;770;38;P_FONT_22x26;1020.14;706.51;Settings/AudioSet/HighFilter.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_08_35_RES_04;По ширине проходит
+カットオフ周波数;Частота среза;Частота среза;220;26;P_FONT_22x26;167.62;167.62;Settings/AudioSet/HighFilter.lyt;Settings/AudioSet/HighFilter.lyt;STR_MM_07_08_35_RES_02;По ширине проходит
+設定;Настройки;Настройки;220;26;P_FONT_22x26;127.72;127.72;Settings/AudioSet/HighFilter.lyt;Settings/AudioSet/HighFilter.lyt;STR_MM_07_08_35_RES_01;По ширине проходит
+"信号などで停車している状態とAVソース音量の
+アッテネート機能を連動させるかどうかを設定します。";Приглушать звук AV при остановке, например на светофоре.;Приглушать звук AV при остановке, например на светофоре.;770;38;P_FONT_22x26;722.85;722.85;Settings/AudioSet/IdlingStop.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_08_38_RES_01;По ширине проходит
+効果;Эффект;Эффект;220;26;P_FONT_22x26;101.74;101.74;Settings/AudioSet/Loudness.lyt;Settings/AudioSet/Loudness.lyt;STR_MM_07_08_33_RES_02;По ширине проходит
+設定;Настройки;Настройки;220;26;P_FONT_22x26;127.72;127.72;Settings/AudioSet/Loudness.lyt;Settings/AudioSet/Loudness.lyt;STR_MM_07_08_33_RES_01;По ширине проходит
+"小さな音量で聞いているときに、低・高音の不足感を補正して、
+メリハリのある音にする事ができます。";Тонкомпенсация усиливает басы и высокие частоты при малой громкости.;Усиление басов и верхов на малой громкости.;770;38;P_FONT_22x26;896.18;547.36;Settings/AudioSet/Loudness.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_08_33_RES_06;По ширине проходит
+サブウーファー;Сабвуфер;Сабвуфер;180;22;P_FONT_18x22;98.08;98.08;Settings/AudioSet/SpeakerOut.lyt;Settings/AudioSet/SpeakerOut.lyt;STR_MM_07_08_24_RES_09;По ширине проходит
+リアR;Задний правый;Задний правый;180;22;P_FONT_18x22;146.31;146.31;Settings/AudioSet/SpeakerOut.lyt;Settings/AudioSet/SpeakerOut.lyt;STR_MM_07_08_24_RES_08;По ширине проходит
+フロントR;Передний правый;Передний правый;180;22;P_FONT_18x22;170.84;170.84;Settings/AudioSet/SpeakerOut.lyt;Settings/AudioSet/SpeakerOut.lyt;STR_MM_07_08_20_RES_14;По ширине проходит
+リアL;Задний левый;Задний левый;180;22;P_FONT_18x22;136.31;136.31;Settings/AudioSet/SpeakerOut.lyt;Settings/AudioSet/SpeakerOut.lyt;STR_MM_07_08_24_RES_06;По ширине проходит
+フロントL;Передний левый;Передний левый;180;22;P_FONT_18x22;160.84;160.84;Settings/AudioSet/SpeakerOut.lyt;Settings/AudioSet/SpeakerOut.lyt;STR_MM_07_08_24_RES_02;По ширине проходит
+各スピーカーからの出力レベルを調整することができます。;Настройте громкость каждого динамика.;Настройте громкость каждого динамика.;770;38;P_FONT_22x26;501.62;501.62;Settings/AudioSet/SpeakerOut.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_08_24_RES_01;По ширине проходит
+サブウーファーから出力される音の設定を行うことができます。;Настройте звук сабвуфера.;Настройте звук сабвуфера.;770;38;P_FONT_22x26;328.92;328.92;Settings/AudioSet/SubWoofer.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_08_34_RES_09;По ширине проходит
+レベル;Уровень;Уровень;220;26;P_FONT_22x26;98.69;98.69;Settings/AudioSet/SubWoofer.lyt;Settings/AudioSet/SubWoofer.lyt;STR_MM_07_08_34_RES_04;По ширине проходит
+カットオフ周波数;Частота среза;Частота среза;220;26;P_FONT_22x26;167.62;167.62;Settings/AudioSet/SubWoofer.lyt;Settings/AudioSet/SubWoofer.lyt;STR_MM_07_08_34_RES_03;По ширине проходит
+位相;Фаза;Фаза;220;26;P_FONT_22x26;58.45;58.45;Settings/AudioSet/SubWoofer.lyt;Settings/AudioSet/SubWoofer.lyt;STR_MM_07_08_34_RES_02;По ширине проходит
+サブウーファー出力;Выход сабвуфера;Выход сабвуфера;220;26;P_FONT_22x26;211.81;211.81;Settings/AudioSet/SubWoofer.lyt;Settings/AudioSet/SubWoofer.lyt;STR_MM_07_08_34_RES_01;По ширине проходит
+サブウーファー;Сабвуфер;Сабвуфер;180;22;P_FONT_18x22;98.08;98.08;Settings/AudioSet/TimeAlignmentSet.lyt;Settings/AudioSet/TimeAlignmentSet.lyt;STR_MM_07_08_37_RES_07;По ширине проходит
+リアR;Задний правый;Задний правый;180;22;P_FONT_18x22;146.31;146.31;Settings/AudioSet/TimeAlignmentSet.lyt;Settings/AudioSet/TimeAlignmentSet.lyt;STR_MM_07_08_37_RES_06;По ширине проходит
+フロントR;Передний правый;Передний правый;180;22;P_FONT_18x22;170.84;170.84;Settings/AudioSet/TimeAlignmentSet.lyt;Settings/AudioSet/TimeAlignmentSet.lyt;STR_MM_07_08_37_RES_05;По ширине проходит
+リアL;Задний левый;Задний левый;180;22;P_FONT_18x22;136.31;136.31;Settings/AudioSet/TimeAlignmentSet.lyt;Settings/AudioSet/TimeAlignmentSet.lyt;STR_MM_07_08_37_RES_04;По ширине проходит
+フロントL;Передний левый;Передний левый;180;22;P_FONT_18x22;160.84;160.84;Settings/AudioSet/TimeAlignmentSet.lyt;Settings/AudioSet/TimeAlignmentSet.lyt;STR_MM_07_08_37_RES_02;По ширине проходит
+リスニングポジションがフロントR、フロントLの時に設定できます。;Доступно для переднего правого или левого места.;Доступно для переднего правого или левого места.;770;38;P_FONT_22x26;621.97;621.97;Settings/AudioSet/TimeAlignmentSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_08_37_RES_01;По ширине проходит
+お好みの音場をリアルに再現することができます。;Выберите звуковое поле.;Выберите звуковое поле.;770;38;P_FONT_22x26;300.37;300.37;Settings/AudioSet/VSC.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_08_32_RES_09;По ширине проходит
+フラット（初期状態）;Без коррекции;Без коррекции;220;26;P_FONT_22x26;173.37;173.37;Settings/AudioSet/AudioSet.lyt;Prts/Btn/ListOthers9_T1_L.lyt;STR_MM_07_08_01_RES_57;По ширине проходит
+後席メイン;Задние места;Задние места;220;26;P_FONT_22x26;162.75;162.75;Settings/AudioSet/AudioSet.lyt;Prts/Btn/ListOthers9_T1_L.lyt;STR_MM_07_08_01_RES_56;По ширине проходит
+前席メイン;Передние места;Передние места;220;26;P_FONT_22x26;192.74;192.74;Settings/AudioSet/AudioSet.lyt;Prts/Btn/ListOthers9_T1_L.lyt;STR_MM_07_08_01_RES_55;По ширине проходит
+音声くっきり;Чёткая речь;Чёткая речь;220;26;P_FONT_22x26;143.92;143.92;Settings/AudioSet/AudioSet.lyt;Prts/Btn/ListOthers9_T1_L.lyt;STR_MM_07_08_01_RES_54;По ширине проходит
+迫力アップ;Мощный звук;Мощный звук;220;26;P_FONT_22x26;162.46;162.46;Settings/AudioSet/AudioSet.lyt;Prts/Btn/ListOthers9_T1_L.lyt;STR_MM_07_08_01_RES_53;По ширине проходит
+サブウーファー;Сабвуфер;Сабвуфер;112;20;P_FONT_16x20;87.18;87.18;Settings/AudioSet/AudioSet.lyt;Prts/Btn/Cmd332_T2_MM.lyt;STR_MM_07_08_01_RES_60;По ширине проходит
+設定読み込み;Загрузить настройки;Загрузить;231;38;P_FONT_22x26;253.87;123.38;Settings/AudioSet/AudioSet.lyt;Prts/Btn/Cmd389_T1M1_M.lyt.lyt;STR_MM_07_08_01_RES_67;По ширине проходит
+前後左右の音量バランスを調整することができます。;Настройте баланс между передними и задними, левыми и правыми динамиками.;Настройте баланс звука спереди и сзади, слева и справа.;770;38;P_FONT_22x26;965.13;674.31;Settings/AudioSet/FB.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_08_11_RES_06;По ширине проходит
+バランス;Баланс;Баланс;110;38;P_FONT_22x26;80.17;80.17;Settings/AudioSet/FB.lyt;Settings/AudioSet/FB.lyt;STR_MM_07_08_11_RES_02;По ширине проходит
+フェーダー;Фейдер;Фейдер;110;26;P_FONT_22x26;92.18;92.18;Settings/AudioSet/FB.lyt;Settings/AudioSet/FB.lyt;STR_MM_07_08_11_RES_01;По ширине проходит
+詳細設定;Доп. настройки;Доп. настройки;260;26;P_FONT_22x26;183.36;183.36;Settings/AudioSet/GEQ.lyt;Prts/Btn/Cmd241_T1_M.lyt;STR_MM_07_08_18_RES_13;По ширине проходит
+乗車位置や乗車人数に合わせて、聞く位置を設定することができます。;Выберите позицию слушателя с учётом рассадки пассажиров.;Выберите позицию слушателя с учётом рассадки пассажиров.;770;38;P_FONT_22x26;742.78;742.78;Settings/AudioSet/LP.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_08_20_RES_02;По ширине проходит
+音量大;Громче;＋;54;22;P_FONT_18x22;70.01;18.0;Settings/AudioSet/SLA.lyt;Settings/AudioSet/SLA.lyt;STR_MM_07_08_12_RES_16;По ширине проходит
+FM基準;За основу принят FM;От FM;73;22;P_FONT_18x22;203.17;60.97;Settings/AudioSet/SLA.lyt;Settings/AudioSet/SLA.lyt;STR_MM_07_08_12_RES_15;По ширине проходит
+音量小;Тише;-;54;22;P_FONT_18x22;51.96;6.75;Settings/AudioSet/SLA.lyt;Settings/AudioSet/SLA.lyt;STR_MM_07_08_12_RES_14;По ширине проходит
+渋滞情報連続取得設定;Обновление пробок;Обновление пробок;363;26;P_FONT_22x26;234.64;234.64;Settings/SmartLoopSet/SmartLoopSet.lyt;Prts/Btn/ListPara1_T3M1_LLL.lyt;STR_MM_07_03_01_RES_14;По ширине проходит
+渋滞情報取得開始設定;Загрузка пробок;Загрузка пробок;363;26;P_FONT_22x26;197.6;197.6;Settings/SmartLoopSet/SmartLoopSet.lyt;Prts/Btn/ListPara1_T3M1_LLL.lyt;STR_MM_07_03_01_RES_13;По ширине проходит
+SDカード保存設定;Запись на SD;Запись на SD;363;26;P_FONT_22x26;150.15;150.15;Settings/SmartLoopSet/SmartLoopSet.lyt;Prts/Btn/ListPara1_T3M1_LLL.lyt;STR_MM_07_03_01_RES_12;По ширине проходит
+プローブ情報送信設定;Отправка данных о поездке;Отправка данных о поездке;363;26;P_FONT_22x26;332.7;332.7;Settings/SmartLoopSet/SmartLoopSet.lyt;Prts/Btn/ListPara1_T3M1_LLL.lyt;STR_MM_07_03_01_RES_11;По ширине проходит
+"蓄積型ﾌﾟﾛｰﾌﾞ情報をSDｶｰﾄﾞへ保存する設定をします。
+[ｵｰﾄ(1km)][ｵｰﾄ(500m)]を設定すると自車が自宅周辺1kmあるいは
+500m以内で蓄積型ﾌﾟﾛｰﾌﾞ情報を自動的にSDｶｰﾄﾞへ保存します。
+[ﾏﾆｭｱﾙ]を設定すると情報ﾒﾆｭｰ画面の[ﾌﾟﾛｰﾌﾞ情報保存]を押下する
+ことで蓄積型ﾌﾟﾛｰﾌﾞ情報をSDｶｰﾄﾞへ保存します。";Автозапись данных на SD в радиусе 1 км или 500 м от дома. В ручном режиме выберите сохранение данных в меню информации.;Автозапись на SD в радиусе 500 м или 1 км от дома.;770;38;P_FONT_22x26;1537.48;616.54;Settings/SmartLoopSet/SDStorageSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_03_05_RES_04;По ширине проходит
+マニュアル;Вручную;Вручную;372;28;P_FONT_24x28;112.09;112.09;Settings/SmartLoopSet/SDStorageSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_03_05_RES_03;По ширине проходит
+オート(500m);Авто (500 м);Авто (500 м);372;28;P_FONT_24x28;166.45;166.45;Settings/SmartLoopSet/SDStorageSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_03_05_RES_02;По ширине проходит
+オート(1km);Авто (1 км);Авто (1 км);372;28;P_FONT_24x28;152.31;152.31;Settings/SmartLoopSet/SDStorageSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_03_05_RES_01;По ширине проходит
+"[連続取得設定]は、オンデマンドVICSやスマートループ渋滞情報を
+一度取得したあと、自動的に連続取得するかどうかを設定します。
+[取得時間間隔]は、連続自動取得する間隔を設定します。ﾙｰﾄの有無
+により時間間隔は変わります。（）内はﾙｰﾄなし時の時間間隔です。
+取得時はBluetooth Audio再生が中断する場合があります。";Автообновление VICS и SmartLoop после первой загрузки. В скобках указан интервал без маршрута. Звук Bluetooth может прерываться.;Интервал без маршрута указан в скобках.;770;38;P_FONT_22x26;1618.12;495.56;Settings/SmartLoopSet/TJInfoContinues.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_03_04_RES_03;По ширине проходит
+取得時間間隔;Интервал;Интервал;143;26;P_FONT_22x26;112.75;112.75;Settings/SmartLoopSet/TJInfoContinues.lyt;Settings/SmartLoopSet/TJInfoContinues.lyt;STR_MM_07_03_04_RES_02;По ширине проходит
+連続取得設定;Автообновление;Автообновление;297;26;P_FONT_22x26;201.04;201.04;Settings/SmartLoopSet/TJInfoContinues.lyt;Settings/SmartLoopSet/TJInfoContinues.lyt;STR_MM_07_03_04_RES_01;По ширине проходит
+"携帯電話または通信モジュールの接続を検知後、自動的に
+スマートループ渋滞情報の取得を開始するかどうかを設定します。";Автоматически загружать пробки SmartLoop при подключении телефона или модуля связи.;Загружать пробки при подключении телефона или модема.;770;38;P_FONT_22x26;1106.07;715.79;Settings/SmartLoopSet/TJInfoStart.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_03_03_RES_01;По ширине проходит
+マニュアル;Вручную;Вручную;372;28;P_FONT_24x28;112.09;112.09;Settings/SmartLoopSet/TJInfoStart.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_03_03_RES_03;По ширине проходит
+オート;Авто;Авто;372;28;P_FONT_24x28;66.43;66.43;Settings/SmartLoopSet/TJInfoStart.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_03_03_RES_02;По ширине проходит
+"ONにするとプローブ情報がサーバーにアップロードされ、
+スマートループの各種サービスを受けることができます。
+アップロードは通信による渋滞情報取得時および
+SDカードを使ってナビスタジオ経由で行うことができます。";При включении данные поездок отправляются на сервер SmartLoop при загрузке пробок или через SD и NaviStudio.;SmartLoop отправляет данные поездок на сервер.;770;38;P_FONT_22x26;1363.11;589.2;Settings/SmartLoopSet/ProbeInfoSendingSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_03_02_RES_01;По ширине проходит
+"「エンジンスイッチＯＮ時起動時」を選択した場合、
+起動するたびにパスワード入力起動ロック画面が表示されます。";При выборе включения зажигания пароль запрашивается при каждом запуске.;Запрашивать пароль при каждом включении зажигания.;770;38;P_FONT_22x26;941.02;672.35;Settings/StartLockSet/PsdTimingSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_11_05_RES_01;По ширине проходит
+設定しない;Не задавать;Не задавать;372;28;P_FONT_24x28;158.29;158.29;Settings/StartLockSet/PsdTimingSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_11_05_RES_04;По ширине проходит
+エンジンスイッチＯＮ時;При включении зажигания;При включении зажигания;372;28;P_FONT_24x28;345.86;345.86;Settings/StartLockSet/PsdTimingSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_11_05_RES_03;По ширине проходит
+バッテリー交換時;При замене АКБ;При замене АКБ;372;28;P_FONT_24x28;205.22;205.22;Settings/StartLockSet/PsdTimingSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_11_05_RES_02;По ширине проходит
+パスワード変更;Сменить пароль;Сменить пароль;374;26;P_FONT_22x26;191.64;191.64;Settings/StartLockSet/StartLockSet.lyt;Prts/Btn/ListPara10_T2_LL.lyt;STR_MM_07_11_01_RES_05;По ширине проходит
+パスワード認証タイミング;Когда запрашивать пароль;Когда запрашивать пароль;374;26;P_FONT_22x26;318.65;318.65;Settings/StartLockSet/StartLockSet.lyt;Prts/Btn/ListPara10_T2_LL.lyt;STR_MM_07_11_01_RES_01;По ширине проходит
+現在の設定;Текущие параметры;Текущие;154;38;P_FONT_22x26;243.53;106.77;Settings/ComModuleSet/ComModuleSetMenu.lyt;Settings/ComModuleSet/ComModuleSetMenu.lyt;STR_MM_07_05_56_RES_01;По ширине проходит
+お出かけランチャーやチェックウィンドウなどの表示時間を設定します。;Задайте время показа панели и окна проверки.;Задайте время показа панели и окна проверки.;770;38;P_FONT_22x26;556.85;556.85;Settings/GestureSet/DispTimeSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_10_12_RES_01;По ширине проходит
+音設定;Звук;Звук;154;38;P_FONT_22x26;56.43;56.43;Settings/GestureSet/GestureSetMenu.lyt;Prts/Btn/ListAll31_T2_LL.lyt;STR_MM_07_10_01_RES_16;По ширине проходит
+感度設定;Чувствительность;Чувствит.;154;38;P_FONT_22x26;222.69;118.71;Settings/GestureSet/GestureSetMenu.lyt;Prts/Btn/ListAll31_T2_LL.lyt;STR_MM_07_10_01_RES_05;По ширине проходит
+表示時間設定;Время показа;Время;154;38;P_FONT_22x26;159.66;73.64;Settings/GestureSet/GestureSetMenu.lyt;Prts/Btn/ListAll31_T2_LL.lyt;STR_MM_07_10_01_RES_31;По ширине проходит
+基本設定;Основные настройки;Основные;154;38;P_FONT_22x26;248.69;118.21;Settings/GestureSet/GestureSetMenu.lyt;Prts/Btn/ListAll31_T2_LL.lyt;STR_MM_07_10_01_RES_56;По ширине проходит
+低;Мин.;Мин.;302;26;P_FONT_22x26;55.38;55.38;Settings/GestureSet/SensorResponseSet.lyt;Prts/Btn/Cmd27_T1_M.lyt;STR_MM_07_10_03_RES_03;По ширине проходит
+高;Макс.;Макс.;302;26;P_FONT_22x26;65.96;65.96;Settings/GestureSet/SensorResponseSet.lyt;Prts/Btn/Cmd27_T1_M.lyt;STR_MM_07_10_03_RES_02;По ширине проходит
+"エアージェスチャーの感度を設定します。
+実際に手を近づけることで反応距離を確認することができます。
+感度を高くすると遠くからでも反応しやすくなります。";Поднесите руку, чтобы проверить дальность реакции. Чем выше чувствительность, тем дальше срабатывает датчик.;Поднесите руку для проверки чувствительности.;770;38;P_FONT_22x26;1407.89;594.61;Settings/GestureSet/SensorResponseSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_10_03_RES_01;По ширине проходит
+チェックウィンドウ;Проверка;Проверка;266;42;P_FONT_24x28;122.21;122.21;Settings/GestureSet/SensorUseSet.lyt;Prts/Btn/Cmd331_T1M1_M.lyt;STR_MM_07_10_02_RES_05;По ширине проходит
+お出かけランチャー;Быстрый запуск;Быстрый запуск;266;42;P_FONT_24x28;208.79;208.79;Settings/GestureSet/SensorUseSet.lyt;Prts/Btn/Cmd331_T1M1_M.lyt;STR_MM_07_10_02_RES_04;По ширине проходит
+"お出かけﾗﾝﾁｬｰをONにすると、普段は地図を広く見せることができ、
+手を近づけることで操作に必要なﾀｯﾁｷｰを表示することができます。
+ﾁｪｯｸｳｨﾝﾄﾞｳをONにすると、必要な情報をさっとﾁｪｯｸすることができます。";Панель запуска освобождает карту и показывает кнопки при приближении руки. Окно проверки даёт быстрый доступ к информации.;Поднесите руку, чтобы увидеть кнопки и данные.;770;38;P_FONT_22x26;1603.72;595.69;Settings/GestureSet/SensorUseSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_10_02_RES_01;По ширине проходит
+工場出荷状態に戻す;Сбросить до заводских настроек;Заводской сброс;246;26;P_FONT_22x26;394.99;199.9;Settings/InitSet/RestoreFactoryMenu.lyt;Prts/Btn/Cmd174_T1_M.lyt;STR_MM_07_05_43_RES_29;По ширине проходит
+地図言語設定;Язык карты;Язык карты;374;26;P_FONT_22x26;138.7;138.7;Settings/LanguageSet/LangSet.lyt;Prts/Btn/ListPara10_T2_LL.lyt;STR_MM_07_05_105_RES_07;По ширине проходит
+メニュー/誘導言語設定;Язык меню и подсказок;Язык меню и подсказок;374;26;P_FONT_22x26;280.9;280.9;Settings/LanguageSet/LangSet.lyt;Prts/Btn/ListPara10_T2_LL.lyt;STR_MM_07_05_105_RES_02;По ширине проходит
+地図注記の言語を設定します。;Выберите язык надписей на карте.;Выберите язык надписей на карте.;770;38;P_FONT_22x26;411.17;411.17;Settings/LanguageSet/MapLangSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_05_107_RES_01;По ширине проходит
+韓国語;Корейский;Корейский;372;28;P_FONT_24x28;138.27;138.27;Settings/LanguageSet/MapLangSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_107_RES_05;По ширине проходит
+中国語;Китайский;Китайский;372;28;P_FONT_24x28;138.55;138.55;Settings/LanguageSet/MapLangSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_107_RES_04;По ширине проходит
+英語;Английский;Английский;372;28;P_FONT_24x28;156.09;156.09;Settings/LanguageSet/MapLangSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_107_RES_03;По ширине проходит
+日本語;Японский;Японский;372;28;P_FONT_24x28;122.61;122.61;Settings/LanguageSet/MapLangSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_107_RES_02;По ширине проходит
+メニュー画面の表示、誘導音声の言語を設定します。;Выберите язык меню и голосовых подсказок.;Выберите язык меню и голосовых подсказок.;770;38;P_FONT_22x26;542.21;542.21;Settings/LanguageSet/MenuLangSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_05_106_RES_01;По ширине проходит
+韓国語;Корейский;Корейский;372;28;P_FONT_24x28;138.27;138.27;Settings/LanguageSet/MenuLangSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_106_RES_05;По ширине проходит
+中国語;Китайский;Китайский;372;28;P_FONT_24x28;138.55;138.55;Settings/LanguageSet/MenuLangSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_106_RES_04;По ширине проходит
+英語;Английский;Английский;372;28;P_FONT_24x28;156.09;156.09;Settings/LanguageSet/MenuLangSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_106_RES_03;По ширине проходит
+日本語;Японский;Японский;372;28;P_FONT_24x28;122.61;122.61;Settings/LanguageSet/MenuLangSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_106_RES_02;По ширине проходит
+カスタムダイレクト設定;Быстрый доступ;Быстрый доступ;372;28;P_FONT_24x28;216.07;216.07;Settings/RemoconSet/RemoconSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_98_RES_02;По ширине проходит
+ステアリングリモコン設定;Кнопки руля;Кнопки руля;372;28;P_FONT_24x28;162.35;162.35;Settings/RemoconSet/RemoconSet.lyt;Prts/Btn/Cmd28_T1_M.lyt;STR_MM_07_05_98_RES_01;По ширине проходит
+"設定をONにするとAUXソースを
+ドライブレコーダーソースに変更します。";При включении вместо AUX будет доступен видеорегистратор.;При включении вместо AUX будет доступен видеорегистратор.;770;38;P_FONT_22x26;762.63;762.63;Settings/DriveRecorder/DriveRecorderSetting.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_05_108_RES_01;По ширине проходит
+明;+;+;22;26;P_FONT_22x26;13.37;13.37;Settings/IllumiColorSet/IllumiColorDetailSet.lyt;Prts/Btn/Cmd195_T1M1_M.lyt;STR_MM_07_05_40_RES_35;По ширине проходит
+暗;-;-;22;26;P_FONT_22x26;8.25;8.25;Settings/IllumiColorSet/IllumiColorDetailSet.lyt;Prts/Btn/Cmd194_T1M1_M.lyt;STR_MM_07_05_40_RES_34;По ширине проходит
+イルミネーションの設定を行います;Настройте подсветку.;Настройте подсветку.;770;38;P_FONT_22x26;266.61;266.61;Settings/IllumiColorSet/IllumiColorDetailSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_05_40_RES_25;По ширине проходит
+明るさ;Яркость;Яркость;110;26;P_FONT_22x26;97.59;97.59;Settings/IllumiColorSet/IllumiColorDetailSet.lyt;Settings/IllumiColorSet/IllumiColorDetailSet.lyt;STR_MM_07_05_40_RES_27;По ширине проходит
+色調;Тон;Тон;110;26;P_FONT_22x26;45.1;45.1;Settings/IllumiColorSet/IllumiColorDetailSet.lyt;Settings/IllumiColorSet/IllumiColorDetailSet.lyt;STR_MM_07_05_40_RES_26;По ширине проходит
+グリーン;Зелёный;Зелёный;233;26;P_FONT_22x26;102.44;102.44;Settings/IllumiColorSet/IllumiColorSet.lyt;Prts/Btn/Cmd269_T1M1_M.lyt;STR_MM_07_05_39_RES_14;По ширине проходит
+ブルー;Синий;Синий;233;26;P_FONT_22x26;73.05;73.05;Settings/IllumiColorSet/IllumiColorSet.lyt;Prts/Btn/Cmd269_T1M1_M.lyt;STR_MM_07_05_39_RES_13;По ширине проходит
+オレンジ;Оранжевый;Оранжевый;233;26;P_FONT_22x26;140.63;140.63;Settings/IllumiColorSet/IllumiColorSet.lyt;Prts/Btn/Cmd269_T1M1_M.lyt;STR_MM_07_05_39_RES_12;По ширине проходит
+レッド;Красный;Красный;233;26;P_FONT_22x26;100.38;100.38;Settings/IllumiColorSet/IllumiColorSet.lyt;Prts/Btn/Cmd269_T1M1_M.lyt;STR_MM_07_05_39_RES_11;По ширине проходит
+ホワイト;Белый;Белый;233;26;P_FONT_22x26;74.83;74.83;Settings/IllumiColorSet/IllumiColorSet.lyt;Prts/Btn/Cmd269_T1M1_M.lyt;STR_MM_07_05_39_RES_10;По ширине проходит
+ETC/ETC2.0起動時音声案内;Голос при запуске ETC;Голос при запуске ETC;374;26;P_FONT_22x26;266.15;266.15;Settings/EtcDsrcSet/Menu.lyt;Prts/Btn/ListPara10_T2_LL.lyt;STR_MM_07_05_01_RES_04;По ширине проходит
+ETC2.0アップリンク機能設定;Передача данных ETC 2.0;Передача данных ETC 2.0;374;26;P_FONT_22x26;295.8;295.8;Settings/EtcDsrcSet/Menu.lyt;Prts/Btn/ListPara10_T2_LL.lyt;STR_MM_07_05_01_RES_01;По ширине проходит
+EVモードで使用する場合は[ON]を選択してください。;Для режима электромобиля выберите ON.;Для режима электромобиля выберите ON.;770;38;P_FONT_22x26;513.01;513.01;Settings/EvSet/EvSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_05_102_RES_01;По ширине проходит
+"映像画面時刻
+表示設定";Часы на видео;Часы на видео;366;76;P_FONT_22x26;168.94;168.94;Settings/SystemSet/OtherSetMenu.lyt;Prts/Btn/Cmd373_T1M1_M.lyt;STR_MM_07_05_88_RES_02;По ширине проходит
+オープニング設定;Заставка;Заставка;366;76;P_FONT_22x26;107.14;107.14;Settings/SystemSet/OtherSetMenu.lyt;Prts/Btn/Cmd373_T1M1_M.lyt;STR_MM_07_05_88_RES_06;По ширине проходит
+"挿入されたSDカードをパソコンリンク用として登録するための
+登録確認メッセージを表示するかどうかを設定します。
+※SDカードを登録すると、この設定は自動的にOFFになります。";Показывать запрос регистрации SD для связи с ПК. После регистрации запрос отключится.;После регистрации SD запрос отключится.;770;38;P_FONT_22x26;1087.47;509.14;Settings/SDReg/SDRegMsgSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_05_91_RES_01;По ширине проходит
+NAVI･AV設定初期化;Сброс NAVI и AV;Сброс NAVI и AV;246;26;P_FONT_22x26;194.04;194.04;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd25_T1_M.lyt;STR_MM_07_05_85_RES_07;По ширине проходит
+その他設定;Другие настройки;Другие настройки;233;38;P_FONT_22x26;218.2;218.2;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd371_T1M1_M.lyt;STR_MM_07_05_85_RES_06;По ширине проходит
+"ETC/ETC2.0 
+設定";ETC/ETC 2.0;ETC/ETC 2.0;233;38;P_FONT_22x26;137.71;137.71;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd371_T1M1_M.lyt;STR_MM_07_05_85_RES_10;По ширине проходит
+"ETC/ETC2.0 
+設定";ETC/ETC 2.0;ETC/ETC 2.0;234;38;P_FONT_22x26;137.71;137.71;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd357_T1M1_M.lyt;STR_MM_07_05_85_RES_10;По ширине проходит
+"ETC/ETC2.0 
+設定";ETC/ETC 2.0;ETC/ETC 2.0;130;48;P_FONT_20x24;125.2;125.2;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd270_T1M1_M.lyt;STR_MM_07_05_85_RES_10;По ширине проходит
+リモコン設定;Пульт;Пульт;233;38;P_FONT_22x26;73.56;73.56;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd371_T1M1_M.lyt;STR_MM_07_05_85_RES_14;По ширине проходит
+リモコン設定;Пульт;Пульт;132;26;P_FONT_22x26;73.56;73.56;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd270_T1M1_M.lyt;STR_MM_07_05_85_RES_14;По ширине проходит
+ﾊﾞｯｸｶﾒﾗ設定;Камера;Камера;233;38;P_FONT_22x26;85.87;85.87;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd371_T1M1_M.lyt;STR_MM_07_05_85_RES_08;По ширине проходит
+ﾊﾞｯｸｶﾒﾗ設定;Камера;Камера;132;26;P_FONT_22x26;85.87;85.87;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd270_T1M1_M.lyt;STR_MM_07_05_85_RES_08;По ширине проходит
+"Bluetooth
+設定";Bluetooth;Bluetooth;233;38;P_FONT_22x26;107.37;107.37;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd371_T1M1_M.lyt;STR_MM_07_05_85_RES_01;По ширине проходит
+"Bluetooth
+設定";Bluetooth;Bluetooth;130;48;P_FONT_20x24;97.61;97.61;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd270_T1M1_M.lyt;STR_MM_07_05_85_RES_01;По ширине проходит
+カスタム設定;Свой режим;Свой;233;38;P_FONT_22x26;145.76;58.25;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd371_T1M1_M.lyt;STR_MM_07_05_85_RES_02;По ширине проходит
+カスタム設定;Свой режим;Свой;234;38;P_FONT_22x26;145.76;58.25;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd357_T1M1_M.lyt;STR_MM_07_05_85_RES_02;По ширине проходит
+カスタム設定;Свой режим;Свой;132;26;P_FONT_22x26;145.76;58.25;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd270_T1M1_M.lyt;STR_MM_07_05_85_RES_02;По ширине проходит
+"通信ﾓｼﾞｭｰﾙ 
+設定";Модуль связи;Связь;234;38;P_FONT_22x26;168.19;69.8;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd357_T1M1_M.lyt;STR_MM_07_05_85_RES_09;По ширине проходит
+"通信ﾓｼﾞｭｰﾙ 
+設定";Модуль связи;Связь;130;48;P_FONT_20x24;152.9;63.46;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd270_T1M1_M.lyt;STR_MM_07_05_85_RES_09;По ширине проходит
+"ﾄﾞﾗｲﾌﾞﾚｺｰﾀﾞｰ
+設定";Регистратор;Видео;130;48;P_FONT_20x24;137.12;66.32;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd270_T1M1_M.lyt;STR_MM_07_05_85_RES_17;По ширине проходит
+"ｲﾙﾐﾈｰｼｮﾝｶﾗｰ 
+設定";Подсветка;Подсветка;130;48;P_FONT_20x24;116.57;116.57;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd270_T1M1_M.lyt;STR_MM_07_05_85_RES_13;По ширине проходит
+"ｴｱｰｼﾞｪｽﾁｬｰ 
+設定";Жесты;Жесты;130;48;P_FONT_20x24;73.36;73.36;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd270_T1M1_M.lyt;STR_MM_07_05_85_RES_12;По ширине проходит
+音声認識設定;Распознавание речи;Голос;132;26;P_FONT_22x26;234.81;68.65;Settings/SystemSet/SystemSetMenu.lyt;Prts/Btn/Cmd270_T1M1_M.lyt;STR_MM_07_05_85_RES_15;По ширине проходит
+DVD などの映像画面に時計を表示するかどうかを設定します。;Показывать часы при просмотре DVD и другого видео.;Показывать часы при просмотре DVD и другого видео.;770;38;P_FONT_22x26;653.96;653.96;Settings/TimeSet/VideoTimeDispSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_05_48_RES_01;По ширине проходит
+"フリーワード音声検索の候補を表示後、自動的に
+一番上の候補を選択して検索を開始するかどうかを設定します。";Автоматически выбрать первый результат голосового поиска.;Автоматически выбрать первый результат голосового поиска.;770;38;P_FONT_22x26;754.4;754.4;Settings/VRSet/VoiceAutoSelectSet.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_07_05_120_RES_00;По ширине проходит
+"各ＩＤとパスワードの入力をしてください。
+入力が完了したら[決定]を押してください。";Введите ID и пароли, затем нажмите ОК.;Введите ID и пароли, затем нажмите ОК.;770;38;P_FONT_22x26;486.16;486.16;VIS/VISSetting/TelematicsReg.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_17_02_05_RES_01;По ширине проходит
+パスワード;Пароль;Пароль;374;26;P_FONT_22x26;85.22;85.22;VIS/VISSetting/TelematicsReg.lyt;Prts/Btn/ListPara10_T2_LL.lyt;STR_MM_17_02_05_RES_05;По ширине проходит
+車両ID;ID авто;ID авто;374;26;P_FONT_22x26;87.67;87.67;VIS/VISSetting/TelematicsReg.lyt;Prts/Btn/ListPara10_T2_LL.lyt;STR_MM_17_02_05_RES_04;По ширине проходит
+企業ID;ID компании;ID компании;374;26;P_FONT_22x26;147.65;147.65;VIS/VISSetting/TelematicsReg.lyt;Prts/Btn/ListPara10_T2_LL.lyt;STR_MM_17_02_05_RES_03;По ширине проходит
+システム設定;Система;Система;178;26;P_FONT_22x26;101.48;101.48;Menu/HomeMenu/SetEditMenu.lyt;Prts/Btn/Cmd118_T1_M.lyt;STR_MM_03_01_03_RES_13;По ширине проходит
+調整・補正;Коррекция;Коррекция;178;26;P_FONT_22x26;128.77;128.77;Menu/HomeMenu/SetEditMenu.lyt;Prts/Btn/Cmd118_T1_M.lyt;STR_MM_03_01_03_RES_12;По ширине проходит
+機能設定;Функции;Функции;233;38;P_FONT_22x26;106.48;106.48;Menu/HomeMenu/SetEditMenu.lyt;Prts/Btn/Cmd370_T1M1_M.lyt;STR_MM_03_01_03_RES_08;По ширине проходит
+機能設定;Функции;Функции;170;26;P_FONT_22x26;106.48;106.48;Menu/HomeMenu/SetEditMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_03_01_03_RES_08;По ширине проходит
+ソース別設定;Настройки источников;Источники;233;38;P_FONT_22x26;272.82;127.65;Menu/HomeMenu/SetEditMenu.lyt;Prts/Btn/Cmd370_T1M1_M.lyt;STR_MM_03_01_03_RES_07;По ширине проходит
+ソース別設定;Настройки источников;Источники;170;26;P_FONT_22x26;272.82;127.65;Menu/HomeMenu/SetEditMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_03_01_03_RES_07;По ширине проходит
+オーディオ設定;Звук;Звук;233;38;P_FONT_22x26;56.43;56.43;Menu/HomeMenu/SetEditMenu.lyt;Prts/Btn/Cmd370_T1M1_M.lyt;STR_MM_03_01_03_RES_06;По ширине проходит
+オーディオ設定;Звук;Звук;170;26;P_FONT_22x26;56.43;56.43;Menu/HomeMenu/SetEditMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_03_01_03_RES_06;По ширине проходит
+マイセットアップ;Настройка;Настройка;190;38;P_FONT_22x26;125.93;125.93;Menu/HomeMenu/SetEditMenu.lyt;Prts/Btn/Cmd25_T1M1_L.lyt;STR_MM_03_01_03_RES_14;По ширине проходит
+マイセットアップ;Настройка;Настройка;190;26;P_FONT_22x26;125.93;125.93;Menu/HomeMenu/SetEditMenu.lyt;Prts/Btn/Cmd23_T1M1_L.lyt;STR_MM_03_01_03_RES_14;По ширине проходит
+ﾃﾚﾏﾃｨｸｽ初期登録;Телематика;Телематика;170;26;P_FONT_22x26;144.79;144.79;Menu/HomeMenu/SetEditMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_03_01_03_RES_15;По ширине проходит
+ｽﾏｰﾄﾙｰﾌﾟ設定;SmartLoop;SmartLoop;170;26;P_FONT_22x26;119.39;119.39;Menu/HomeMenu/SetEditMenu.lyt;Prts/Btn/Cmd21_T1M1_M.lyt;STR_MM_03_01_03_RES_09;По ширине проходит
+発信;Позвонить;Зв.;74;26;P_FONT_22x26;128.01;33.88;Mobile/MemoryDial/MemDialDetail.lyt;Prts/Btn/Cmd217_T1M1_M.lyt;STR_MM_08_01_03_RES_08;По ширине проходит
+不在着信;Пропущенные;Пропущенные;261;26;P_FONT_22x26;165.66;165.66;Mobile/CallHistory/HistoryList.lyt;Prts/Btn/Tab16_T1M1_M.lyt;STR_MM_08_02_01_RES_04;По ширине проходит
+着信履歴;Входящие;Входящие;261;26;P_FONT_22x26;121.38;121.38;Mobile/CallHistory/HistoryList.lyt;Prts/Btn/Tab15_T1M1_M.lyt;STR_MM_08_02_01_RES_03;По ширине проходит
+発信履歴;Исходящие;Исходящие;262;26;P_FONT_22x26;136.32;136.32;Mobile/CallHistory/HistoryList.lyt;Prts/Btn/Tab10_T1M2_M.lyt;STR_MM_08_02_01_RES_02;По ширине проходит
+発着信履歴;Журнал звонков;Журнал звонков;234;26;P_FONT_22x26;193.19;193.19;Mobile/MemoryDial/TopMenu.lyt;Prts/Btn/Cmd24_T1M1_M.lyt;STR_MM_08_01_01_RES_04;По ширине проходит
+発着信履歴;Журнал звонков;Журнал звонков;233;38;P_FONT_22x26;193.19;193.19;Mobile/MemoryDial/TopMenu.lyt;Prts/Btn/Cmd375_T1M1_M.lyt;STR_MM_08_01_01_RES_04;По ширине проходит
+メモリダイヤル;Контакты;Контакты;234;26;P_FONT_22x26;117.64;117.64;Mobile/MemoryDial/TopMenu.lyt;Prts/Btn/Cmd24_T1M1_M.lyt;STR_MM_08_01_01_RES_03;По ширине проходит
+メモリダイヤル;Контакты;Контакты;233;38;P_FONT_22x26;117.64;117.64;Mobile/MemoryDial/TopMenu.lyt;Prts/Btn/Cmd375_T1M1_M.lyt;STR_MM_08_01_01_RES_03;По ширине проходит
+ダイヤル発信;Набор номера;Набор номера;234;26;P_FONT_22x26;163.89;163.89;Mobile/MemoryDial/TopMenu.lyt;Prts/Btn/Cmd24_T1M1_M.lyt;STR_MM_08_01_01_RES_02;По ширине проходит
+ダイヤル発信;Набор номера;Набор номера;233;38;P_FONT_22x26;163.89;163.89;Mobile/MemoryDial/TopMenu.lyt;Prts/Btn/Cmd375_T1M1_M.lyt;STR_MM_08_01_01_RES_02;По ширине проходит
+交通情報;Дорожная обстановка;Трафик;118;34;P_FONT_20x24;243.03;85.11;Menu/HomeMenu/HomeMenuAv.lyt;Prts/Btn/Cmd307_T1M1_M.lyt;STR_MM_03_01_01_RES_43;По ширине проходит
+交通情報;Дорожная обстановка;Трафик;118;34;P_FONT_20x24;243.03;85.11;Menu/HomeMenu/HomeMenuAv.lyt;Prts/Btn/Cmd306_T1M1_M.lyt;STR_MM_03_01_01_RES_43;По ширине проходит
+"ドライブ
+レコーダー";Регистратор;Видео;118;58;P_FONT_20x24;137.12;66.32;Menu/HomeMenu/HomeMenuAv.lyt;Prts/Btn/Cmd307_T1M1_M.lyt;STR_MM_03_01_01_RES_91;По ширине проходит
+"ドライブ
+レコーダー";Регистратор;Видео;118;58;P_FONT_20x24;137.12;66.32;Menu/HomeMenu/HomeMenuAv.lyt;Prts/Btn/Cmd306_T1M1_M.lyt;STR_MM_03_01_01_RES_91;По ширине проходит
+言語;Язык;Язык;166;34;P_FONT_20x24;54.34;54.34;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd403_T1M3_M.lyt;STR_MM_03_01_01_RES_71;По ширине проходит
+言語;Язык;Язык;164;34;P_FONT_20x24;54.34;54.34;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd310_T1M1_M.lyt;STR_MM_03_01_01_RES_71;По ширине проходит
+データ初期化;Сброс данных;Сброс данных;166;34;P_FONT_20x24;149.83;149.83;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd403_T1M3_M.lyt;STR_MM_03_01_01_RES_70;По ширине проходит
+データ初期化;Сброс данных;Сброс данных;164;34;P_FONT_20x24;149.83;149.83;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd310_T1M1_M.lyt;STR_MM_03_01_01_RES_70;По ширине проходит
+ランキング;Рейтинг;Рейтинг;83;28;P_FONT_16x20;70.78;70.78;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd380_T2M1_M.lyt;STR_MM_03_01_01_RES_88;По ширине проходит
+スタッフメニュー;Сервис;Сервис;164;34;P_FONT_20x24;75.69;75.69;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd310_T1M1_M.lyt;STR_MM_03_01_01_RES_75;По ширине проходит
+走行終了処理;Конец пути;Конец пути;164;34;P_FONT_20x24;123.14;123.14;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd310_T1M1_M.lyt;STR_MM_03_01_01_RES_72;По ширине проходит
+ユーザーID;ID пользователя;ID;164;34;P_FONT_20x24;180.85;23.93;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd310_T1M1_M.lyt;STR_MM_03_01_01_RES_78;По ширине проходит
+登録地読込;Загрузить места;Загрузить места;230;34;P_FONT_20x24;182.24;182.24;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd311_T1M2_M.lyt;STR_MM_03_01_01_RES_82;По ширине проходит
+SD地点検索;Поиск на SD;Поиск на SD;230;34;P_FONT_20x24;127.91;127.91;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd311_T1M2_M.lyt;STR_MM_03_01_01_RES_81;По ширине проходит
+メッセージ履歴;История сообщений;История сообщений;230;34;P_FONT_20x24;216.92;216.92;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd311_T1M2_M.lyt;STR_MM_03_01_01_RES_77;По ширине проходит
+目的地検索;Поиск цели;Поиск цели;230;34;P_FONT_20x24;122.75;122.75;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd311_T1M2_M.lyt;STR_MM_03_01_01_RES_64;По ширине проходит
+周辺施設;Рядом;Рядом;166;34;P_FONT_20x24;70.37;70.37;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_13;По ширине проходит
+周辺施設;Рядом;Рядом;166;34;P_FONT_20x24;70.37;70.37;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_13;По ширине проходит
+周辺施設;Рядом;Рядом;166;34;P_FONT_20x24;70.37;70.37;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_13;По ширине проходит
+ジャンル;Жанр;Жанр;166;34;P_FONT_20x24;56.51;56.51;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_12;По ширине проходит
+ジャンル;Жанр;Жанр;166;34;P_FONT_20x24;56.51;56.51;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_12;По ширине проходит
+検索履歴;История поиска;Истор.;166;34;P_FONT_20x24;171.34;70.5;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_58;По ширине проходит
+自宅;Дом;Дом;166;34;P_FONT_20x24;46.56;46.56;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_16;По ширине проходит
+自宅;Дом;Дом;166;34;P_FONT_20x24;46.56;46.56;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_16;По ширине проходит
+電話番号;Номер;Номер;230;34;P_FONT_20x24;69.52;69.52;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd311_T1M2_M.lyt;STR_MM_03_01_01_RES_11;По ширине проходит
+電話番号;Номер;Номер;166;34;P_FONT_20x24;69.52;69.52;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_11;По ширине проходит
+電話番号;Номер;Номер;166;34;P_FONT_20x24;69.52;69.52;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_11;По ширине проходит
+名称;Название;Название;230;34;P_FONT_20x24;100.19;100.19;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd311_T1M2_M.lyt;STR_MM_03_01_01_RES_09;По ширине проходит
+名称;Название;Название;166;34;P_FONT_20x24;100.19;100.19;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_09;По ширине проходит
+名称;Название;Название;166;34;P_FONT_20x24;100.19;100.19;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_09;По ширине проходит
+他の検索;Ещё;Ещё;166;34;P_FONT_20x24;42.35;42.35;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_74;По ширине проходит
+登録地/履歴;Места и история;Места;166;34;P_FONT_20x24;181.79;67.84;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_62;По ширине проходит
+登録地/履歴;Места и история;Места;166;34;P_FONT_20x24;181.79;67.84;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_62;По ширине проходит
+住所;Адрес;Адрес;166;34;P_FONT_20x24;67.49;67.49;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_10;По ширине проходит
+住所;Адрес;Адрес;166;34;P_FONT_20x24;67.49;67.49;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd300_T1M1_M.lyt;STR_MM_03_01_01_RES_10;По ширине проходит
+目的地検索;Поиск цели;Поиск цели;341;34;P_FONT_20x24;122.75;122.75;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd309_T1M1_M.lyt;STR_MM_03_01_01_RES_63;По ширине проходит
+フリーワード音声検索;Голосовой поиск;Голосовой поиск;256;34;P_FONT_20x24;182.27;182.27;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd303_T1M1_M.lyt;STR_MM_03_01_01_RES_61;По ширине проходит
+よく行く;Частые места;Часто;84;34;P_FONT_20x24;148.65;63.04;Menu/HomeMenu/HomeMenuNavi.lyt;Prts/Btn/Cmd301_T2M1_RL.lyt;STR_MM_03_01_01_RES_59;По ширине проходит
+自宅;Дом;Дом;170;38;P_FONT_22x26;51.22;51.22;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd404_T1M1_M.lyt;STR_MM_03_01_04_RES_08;По ширине проходит
+自宅;Дом;Дом;170;38;P_FONT_22x26;51.22;51.22;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd404_T1M1_M.lyt;STR_MM_03_01_04_RES_08;По ширине проходит
+自宅;Дом;Дом;220;38;P_FONT_22x26;51.22;51.22;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd313_T1M1_M.lyt;STR_MM_03_01_04_RES_08;По ширине проходит
+ジャンル;Жанр;Жанр;170;38;P_FONT_22x26;62.17;62.17;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd404_T1M1_M.lyt;STR_MM_03_01_04_RES_07;По ширине проходит
+ジャンル;Жанр;Жанр;170;38;P_FONT_22x26;62.17;62.17;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd404_T1M1_M.lyt;STR_MM_03_01_04_RES_07;По ширине проходит
+ジャンル;Жанр;Жанр;170;38;P_FONT_22x26;62.17;62.17;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd312_T1M1_M.lyt;STR_MM_03_01_04_RES_07;По ширине проходит
+よく行く;Частые места;Часто;86;38;P_FONT_22x26;163.52;69.34;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd405_T2M1_M.lyt;STR_MM_03_01_04_RES_19;По ширине проходит
+よく行く;Частые места;Часто;86;38;P_FONT_22x26;163.52;69.34;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd405_T2M1_M.lyt;STR_MM_03_01_04_RES_19;По ширине проходит
+よく行く;Частые места;Часто;90;38;P_FONT_22x26;163.52;69.34;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd315_T2M1_RL.lyt;STR_MM_03_01_04_RES_19;По ширине проходит
+登録地/履歴;Места и история;Места;170;38;P_FONT_22x26;199.97;74.63;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd404_T1M1_M.lyt;STR_MM_03_01_04_RES_06;По ширине проходит
+登録地/履歴;Места и история;Места;170;38;P_FONT_22x26;199.97;74.63;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd312_T1M1_M.lyt;STR_MM_03_01_04_RES_06;По ширине проходит
+電話番号;Номер;Номер;170;38;P_FONT_22x26;76.47;76.47;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd404_T1M1_M.lyt;STR_MM_03_01_04_RES_05;По ширине проходит
+電話番号;Номер;Номер;170;38;P_FONT_22x26;76.47;76.47;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd312_T1M1_M.lyt;STR_MM_03_01_04_RES_05;По ширине проходит
+周辺施設;Рядом;Рядом;170;38;P_FONT_22x26;77.41;77.41;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd404_T1M1_M.lyt;STR_MM_03_01_04_RES_04;По ширине проходит
+周辺施設;Рядом;Рядом;170;38;P_FONT_22x26;77.41;77.41;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd312_T1M1_M.lyt;STR_MM_03_01_04_RES_04;По ширине проходит
+住所;Адрес;Адрес;170;38;P_FONT_22x26;74.24;74.24;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd404_T1M1_M.lyt;STR_MM_03_01_04_RES_02;По ширине проходит
+住所;Адрес;Адрес;170;38;P_FONT_22x26;74.24;74.24;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd312_T1M1_M.lyt;STR_MM_03_01_04_RES_02;По ширине проходит
+名称;Название;Название;170;38;P_FONT_22x26;110.2;110.2;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd404_T1M1_M.lyt;STR_MM_03_01_04_RES_01;По ширине проходит
+名称;Название;Название;170;38;P_FONT_22x26;110.2;110.2;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd312_T1M1_M.lyt;STR_MM_03_01_04_RES_01;По ширине проходит
+緯度経度;Координаты;Координаты;170;38;P_FONT_22x26;148.46;148.46;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd404_T1M1_M.lyt;STR_MM_03_01_04_RES_09;По ширине проходит
+緯度経度;Координаты;Координаты;170;38;P_FONT_22x26;148.46;148.46;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd312_T1M1_M.lyt;STR_MM_03_01_04_RES_09;По ширине проходит
+自宅;Дом;Дом;170;38;P_FONT_22x26;51.22;51.22;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd312_T1M1_M.lyt;STR_MM_03_01_04_RES_20;По ширине проходит
+緯度経度;Координаты;Координаты;170;38;P_FONT_22x26;148.46;148.46;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd312_T1M1_M.lyt;STR_MM_03_01_04_RES_18;По ширине проходит
+ジャンル;Жанр;Жанр;170;38;P_FONT_22x26;62.17;62.17;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd312_T1M1_M.lyt;STR_MM_03_01_04_RES_17;По ширине проходит
+スタッフメニュー;Сервис;Сервис;233;38;P_FONT_22x26;83.26;83.26;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd314_T1M1_M.lyt;STR_MM_03_01_04_RES_16;По ширине проходит
+検索履歴;История поиска;История поиска;233;38;P_FONT_22x26;188.47;188.47;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd314_T1M1_M.lyt;STR_MM_03_01_04_RES_15;По ширине проходит
+自宅;Дом;Дом;233;38;P_FONT_22x26;51.22;51.22;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd314_T1M1_M.lyt;STR_MM_03_01_04_RES_14;По ширине проходит
+電話番号;Номер;Номер;233;38;P_FONT_22x26;76.47;76.47;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd314_T1M1_M.lyt;STR_MM_03_01_04_RES_12;По ширине проходит
+名称;Название;Название;233;38;P_FONT_22x26;110.2;110.2;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd314_T1M1_M.lyt;STR_MM_03_01_04_RES_11;По ширине проходит
+よく行くランキング;Частые места;Частые места;220;38;P_FONT_22x26;163.52;163.52;Menu/HomeMenu/DestMenu.lyt;Prts/Btn/Cmd313_T1M1_M.lyt;STR_MM_03_01_04_RES_10;По ширине проходит
+閉じる;Закрыть;Закр.;86;38;P_FONT_22x26;100.94;60.65;Menu/RakuRakuMenu/AvSourceSelect.lyt;Prts/Btn/Cmd367_T1M1_M.lyt;STR_MM_03_02_03_RES_16;По ширине проходит
+閉じる;Закрыть;Закр.;86;38;P_FONT_22x26;100.94;60.65;Menu/RakuRakuMenu/RakuRakuMenu.lyt;Prts/Btn/Cmd367_T1M1_M.lyt;STR_MM_03_02_01_RES_08;По ширине проходит
+AVソースの音量アップ / ダウン;Громкость AV;Громкость AV;360;28;P_FONT_24x28;180.88;180.88;Menu/RakuRakuMenu/RemoteOpeShow.lyt;Menu/RakuRakuMenu/RemoteOpeShow.lyt;STR_MM_03_02_02_RES_47;По ширине проходит
+トラックアップ / ダウン など;Смена трека и др.;Смена трека и др.;360;28;P_FONT_24x28;229.37;229.37;Menu/RakuRakuMenu/RemoteOpeShow.lyt;Menu/RakuRakuMenu/RemoteOpeShow.lyt;STR_MM_03_02_02_RES_46;По ширине проходит
+広域 / 詳細;Масштаб;Масштаб;360;28;P_FONT_24x28;116.24;116.24;Menu/RakuRakuMenu/RemoteOpeShow.lyt;Menu/RakuRakuMenu/RemoteOpeShow.lyt;STR_MM_03_02_02_RES_45;По ширине проходит
+地図スクロール;Прокрутка карты;Прокрутка карты;360;28;P_FONT_24x28;225.91;225.91;Menu/RakuRakuMenu/RemoteOpeShow.lyt;Menu/RakuRakuMenu/RemoteOpeShow.lyt;STR_MM_03_02_02_RES_44;По ширине проходит
+"店頭展示モードで起動する場合には
+[店頭展示]を2秒以上タッチしつづけてください。
+【注意】店頭展示モードでは、ルート設定をすると
+自動的にデモ走行が始まります。";Для режима витрины удерживайте «Демо в магазине» не менее 2 секунд. При выборе маршрута автоматически начнётся демонстрация.;"Удерживайте «Демо в магазине» не менее 2 секунд.
+При выборе маршрута демонстрация движения
+начнётся автоматически.";770;140;P_FONT_22x26;1637.98;620.02;Opening/Opening/ExhibitionMode.lyt;Opening/Opening/ExhibitionMode.lyt;STR_MM_13_01_02_RES_03;По ширине проходит
+"[確認]にタッチしてナビゲーションを起動してください。
+しばらく走行しセンサーの初期学習が終了すると、
+この画面は表示されなくなります。";Нажмите ОК для запуска навигации. После калибровки датчиков в движении это окно исчезнет.;"Нажмите ОК для запуска навигации.
+После калибровки датчиков в движении
+это окно исчезнет.";770;114;P_FONT_22x26;1158.74;484.15;Opening/Opening/ExhibitionMode.lyt;Opening/Opening/ExhibitionMode.lyt;STR_MM_13_01_02_RES_02;По ширине проходит
+"エンジンを切らずにお待ちください。
+更新用SDカードが
+破損する可能性があります。";Не выключайте двигатель. Иначе карта SD с обновлением может повредиться.;"Не выключайте двигатель!
+Карта SD с обновлением может повредиться.";770;102;P_FONT_22x26;944.28;543.23;DataUpdate/RenewalAllFull/Updating.lyt;DataUpdate/RenewalAllFull/Updating.lyt;STR_MM_16_03_01_RES_07;По ширине проходит
+"商品を工場出荷時の状態に戻します。
+処理が完了するまで、ナビゲーションの操作をしないでください。
+操作をすると処理に失敗することがあります。
+準備が完了すると自動でシステムを再起動しますので、
+電源を切らずにお待ちください。";Возврат к заводским настройкам. До завершения не нажимайте кнопки и не выключайте питание. Устройство перезапустится автоматически.;"Сброс до заводских настроек.
+Не нажимайте кнопки и не выключайте питание.
+Дождитесь автоматической перезагрузки.";770;178;P_FONT_22x26;1708.77;578.8;Opening/Opening/Opening.lyt;Opening/Opening/Opening.lyt;MSG_MM_13_01_01_RES_00;По ширине проходит
+"ナビスタンバイ中です。
+ナビスタンバイ中は、ナビゲーションの
+音声案内も出力されません。
+画面をタッチするとナビスタンバイを解除します。";Режим ожидания. Голосовые подсказки отключены. Для выхода коснитесь экрана.;Коснитесь экрана, чтобы выйти из режима ожидания.;770;38;P_FONT_22x26;997.82;646.45;AV/NaviStandby/NaviStandby.lyt;Prts/Msg/GuidenceMsg0.lyt;STR_MM_10_18_01_RES_00;По ширине проходит
+色合い;Оттенок;Тон;88;38;P_FONT_22x26;103.88;45.1;AV/ScrAdj/BackCamAdjust1.lyt;AV/ScrAdj/BackCamAdjust1.lyt;STR_MM_10_16_03_RES_15;По ширине проходит
+濃;Ярче;+;44;26;P_FONT_22x26;55.53;13.37;AV/ScrAdj/BackCamAdjust1.lyt;Prts/Btn/Cmd30_T1M1_M.lyt;STR_MM_10_16_03_RES_17;По ширине проходит
+淡;Бледнее;-;44;26;P_FONT_22x26;99.52;8.25;AV/ScrAdj/BackCamAdjust1.lyt;Prts/Btn/Cmd29_T1M1_M.lyt;STR_MM_10_16_03_RES_16;По ширине проходит
+色の濃さ;Насыщенность;Нас.;88;38;P_FONT_22x26;175.74;47.68;AV/ScrAdj/BackCamAdjust1.lyt;AV/ScrAdj/BackCamAdjust1.lyt;STR_MM_10_16_03_RES_14;По ширине проходит
+色温度;Темп. цвета;Темп.;88;38;P_FONT_22x26;143.14;67.82;AV/ScrAdj/BackCamAdjust1.lyt;AV/ScrAdj/BackCamAdjust1.lyt;STR_MM_10_16_03_RES_13;По ширине проходит
+明;+;+;44;26;P_FONT_22x26;13.37;13.37;AV/ScrAdj/BackCamAdjust1.lyt;Prts/Btn/Cmd30_T1M1_M.lyt;STR_MM_10_16_03_RES_12;По ширине проходит
+暗;-;-;44;26;P_FONT_22x26;8.25;8.25;AV/ScrAdj/BackCamAdjust1.lyt;Prts/Btn/Cmd29_T1M1_M.lyt;STR_MM_10_16_03_RES_11;По ширине проходит
+明るさ;Яркость;Ярк.;88;38;P_FONT_22x26;97.59;48.55;AV/ScrAdj/BackCamAdjust1.lyt;AV/ScrAdj/BackCamAdjust1.lyt;STR_MM_10_16_03_RES_06;По ширине проходит
+高;Макс.;+;44;26;P_FONT_22x26;65.96;13.37;AV/ScrAdj/BackCamAdjust1.lyt;Prts/Btn/Cmd30_T1M1_M.lyt;STR_MM_10_16_03_RES_10;По ширине проходит
+低;Мин.;-;44;26;P_FONT_22x26;55.38;8.25;AV/ScrAdj/BackCamAdjust1.lyt;Prts/Btn/Cmd29_T1M1_M.lyt;STR_MM_10_16_03_RES_09;По ширине проходит
+黒の濃さ;Уровень чёрного;Чёрн.;88;38;P_FONT_22x26;200.17;61.78;AV/ScrAdj/BackCamAdjust1.lyt;AV/ScrAdj/BackCamAdjust1.lyt;STR_MM_10_16_03_RES_01;По ширине проходит
+バックカメラ画質調整;Изображение камеры;Видео камеры;220;38;P_FONT_22x26;257.1;168.57;AV/ScrAdj/BackCamAdjust1.lyt;AV/ScrAdj/BackCamAdjust1.lyt;STR_MM_10_16_03_RES_00;По ширине проходит
+色合い;Оттенок;Тон;88;38;P_FONT_22x26;103.88;45.1;AV/ScrAdj/ScrnAdjust1.lyt;AV/ScrAdj/ScrnAdjust1.lyt;STR_MM_10_16_01_RES_15;По ширине проходит
+濃;Ярче;+;44;26;P_FONT_22x26;55.53;13.37;AV/ScrAdj/ScrnAdjust1.lyt;Prts/Btn/Cmd30_T1M1_M.lyt;STR_MM_10_16_01_RES_17;По ширине проходит
+淡;Бледнее;-;44;26;P_FONT_22x26;99.52;8.25;AV/ScrAdj/ScrnAdjust1.lyt;Prts/Btn/Cmd29_T1M1_M.lyt;STR_MM_10_16_01_RES_16;По ширине проходит
+色の濃さ;Насыщенность;Нас.;88;38;P_FONT_22x26;175.74;47.68;AV/ScrAdj/ScrnAdjust1.lyt;AV/ScrAdj/ScrnAdjust1.lyt;STR_MM_10_16_01_RES_14;По ширине проходит
+色温度;Темп. цвета;Темп.;88;38;P_FONT_22x26;143.14;67.82;AV/ScrAdj/ScrnAdjust1.lyt;AV/ScrAdj/ScrnAdjust1.lyt;STR_MM_10_16_01_RES_13;По ширине проходит
+明;+;+;44;26;P_FONT_22x26;13.37;13.37;AV/ScrAdj/ScrnAdjust1.lyt;Prts/Btn/Cmd30_T1M1_M.lyt;STR_MM_10_16_01_RES_12;По ширине проходит
+暗;-;-;44;26;P_FONT_22x26;8.25;8.25;AV/ScrAdj/ScrnAdjust1.lyt;Prts/Btn/Cmd29_T1M1_M.lyt;STR_MM_10_16_01_RES_11;По ширине проходит
+明るさ;Яркость;Ярк.;88;38;P_FONT_22x26;97.59;48.55;AV/ScrAdj/ScrnAdjust1.lyt;AV/ScrAdj/ScrnAdjust1.lyt;STR_MM_10_16_01_RES_06;По ширине проходит
+高;Макс.;+;44;26;P_FONT_22x26;65.96;13.37;AV/ScrAdj/ScrnAdjust1.lyt;Prts/Btn/Cmd30_T1M1_M.lyt;STR_MM_10_16_01_RES_10;По ширине проходит
+低;Мин.;-;44;26;P_FONT_22x26;55.38;8.25;AV/ScrAdj/ScrnAdjust1.lyt;Prts/Btn/Cmd29_T1M1_M.lyt;STR_MM_10_16_01_RES_09;По ширине проходит
+黒の濃さ;Уровень чёрного;Чёрн.;88;38;P_FONT_22x26;200.17;61.78;AV/ScrAdj/ScrnAdjust1.lyt;AV/ScrAdj/ScrnAdjust1.lyt;STR_MM_10_16_01_RES_01;По ширине проходит
+画質調整;Изображение;Изображение;220;38;P_FONT_22x26;161.49;161.49;AV/ScrAdj/ScrnAdjust1.lyt;AV/ScrAdj/ScrnAdjust1.lyt;STR_MM_10_16_01_RES_00;По ширине проходит
+ハンズフリー通話でエコーが気になる場合は受話音量を下げてみてください;При эхо во время разговора убавьте громкость собеседника.;При эхо во время разговора убавьте громкость собеседника.;770;38;P_FONT_22x26;731.2;731.2;Interrupt/PhoneStatus/TalkingMenu.lyt;Interrupt/PhoneStatus/TalkingMenu.lyt;STR_MM_12_02_04_RES_03;По ширине проходит
+受話音量;Громкость речи;Речь;110;38;P_FONT_22x26;188.31;53.54;Interrupt/PhoneStatus/TalkingMenu.lyt;Interrupt/PhoneStatus/TalkingMenu.lyt;STR_MM_12_02_04_RES_00;По ширине проходит
+電話を切る;Завершить;Завершить;168;26;P_FONT_22x26;129.2;129.2;Interrupt/PhoneStatus/TalkingMenu.lyt;Prts/Btn/Cmd172_T1M1_M.lyt;STR_MM_12_02_04_RES_06;По ширине проходит
+SDカード取り外し;Извлечь SD-карту;Извлечь SD;162;22;P_FONT_18x22;172.89;109.2;AV/DispAdj/FlapSet.lyt;Prts/Btn/Cmd85_T1_M.lyt;STR_MM_10_17_02_RES_04;По ширине проходит
+SDカード挿入;Вставить SD-карту;Вставить SD;162;22;P_FONT_18x22;183.38;119.7;AV/DispAdj/FlapSet.lyt;Prts/Btn/Cmd85_T1_M.lyt;STR_MM_10_17_02_RES_03;По ширине проходит
+元ルート;Прежний маршрут;Исход.;96;28;P_FONT_24x28;240.45;86.62;Interrupt/RouteAdviser/RouteAdviser.lyt;Prts/Btn/Msg1_T1M1.lyt;STR_MM_12_03_01_RES_14;По ширине проходит
+新ルート;Новый маршрут;Новый;96;28;P_FONT_24x28;206.51;84.5;Interrupt/RouteAdviser/RouteAdviser.lyt;Prts/Btn/Msg1_T1M1.lyt;STR_MM_12_03_01_RES_13;По ширине проходит
