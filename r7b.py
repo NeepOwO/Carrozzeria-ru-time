@@ -39,14 +39,14 @@ def native():
  b+=struct.pack('<7I',*row)+bytes(28)
  assert origin+len(b)<=vpage+4096
  return b,l
-def firmware():
+def firmware(make_layout=layout7b):
  d=r7a.firmware()
  b,l=native()
  assert list(loads(59777660))==[59777632] and u(d,59777660)==0xc89310
  put(d,59777660,l['events'])
  put(d,4706636,0xb44+len(b))
  d[page+0xb44:page+0xb44+len(b)]=b
- raw=layout7b()
+ raw=make_layout()
  z=universal.compress(raw)
  e,p,_,c=dict(slots(d))['layoutCreators.dat']
  _,q,_,sz=dict(slots(d))['initDB.dat']
