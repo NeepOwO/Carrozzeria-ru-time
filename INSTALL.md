@@ -10,6 +10,8 @@
 | AVIC-RZ501 | `0x04011000` | [R7E · ZIP](https://github.com/NeepOwO/Carrozzeria-ru-time/releases/download/r7e/AVIC-RZ501-Pioneer-RU-R7E-ZONES-TEST.zip) | Проверена на магнитоле |
 | AVIC-RZ22 | V2.001 · `0x02001000` | [R7E · тестовый ZIP](https://github.com/NeepOwO/Carrozzeria-ru-time/releases/download/rz22-r7e-test/AVIC-RZ22-V2.001-RU-R7E-EXPERIMENTAL.zip) | Только на ПК, на магнитоле не проверена |
 
+**Другие версии и модели.** Для них начните с [анализа заводской копии](https://github.com/NeepOwO/Carrozzeria-ru-time/blob/main/PORTING.md). Шаги ниже относятся только к двум вариантам в таблице.
+
 1. Сверьте модель и заводскую версию. Скачайте **один ZIP** из таблицы. Для RZ22 это экспериментальная сборка. Если версия неизвестна, сначала [проверьте заводскую копию](https://github.com/NeepOwO/Carrozzeria-ru-time/blob/main/BUILD.md).
 2. Распакуйте ZIP на пустую флешку FAT32. В корне должна быть папка `NAVIVUP`, внутри неё `AVICRZ09`. Этот путь одинаков у обеих моделей. Не смешивайте архивы.
 3. На стоянке обеспечьте стабильное питание. После загрузки магнитолы вставьте флешку. Следуйте подсказкам. **До окончания обновления не выключайте питание и не вынимайте флешку.**

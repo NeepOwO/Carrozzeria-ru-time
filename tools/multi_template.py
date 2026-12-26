@@ -40,15 +40,22 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def load_patch(profile):
+def load_catalog():
     with open(__file__, "rb") as stream:
         for line in stream:
             if line.strip() == b"# BEGIN R7E DATA":
                 break
         data = base64.b64decode(b"".join(x[1:].strip() for x in stream), validate=True)
     if digest(data) != PAYLOAD_HASH:
-        raise ValueError("Повреждены данные скрипта. Скачайте Carrozzeria_RU_Time.py заново.")
-    zip_hash, rows = json.loads(zlib.decompress(data))[str(profile)]
+        raise ValueError("Повреждены данные скрипта. Скачайте обновлятор заново.")
+    return json.loads(zlib.decompress(data))
+
+
+# adaptive engine
+
+
+def load_patch(profile):
+    zip_hash, rows, _ = load_catalog()[str(profile)]
     count = PROFILES[profile][2]
     if len(rows) != count or len({r[0] for r in rows}) != count:
         raise ValueError("Повреждён список файлов.")
@@ -148,9 +155,9 @@ def gui():
     from tkinter import filedialog, messagebox
     from concurrent.futures import ThreadPoolExecutor
     root = tk.Tk()
-    root.title("Carrozzeria · RU Time · R7E")
+    root.title("Carrozzeria · RU Time · R7E Adaptive")
     root.resizable(False, False)
-    label = tk.Label(root, width=74, height=4, text="RZ501 0x04011000 или RZ22 V2.001 (тест)\nВыберите копию на компьютере. Исходник останется без изменений.")
+    label = tk.Label(root, width=74, height=4, text="Первые две кнопки — RZ501 и RZ22 (тест). Другие — через анализ.\nВыберите копию на компьютере. Исходник останется без изменений.")
     label.pack(padx=18, pady=10)
     pool = ThreadPoolExecutor(max_workers=1)
     import queue
@@ -172,6 +179,25 @@ def gui():
         else:
             messagebox.showinfo("Готово", result)
             root.destroy()
+    def explore(report):
+        choice = messagebox.askyesnocancel("Источник","Да — ZIP, нет — папка NAVIVUP")
+        if choice is None:
+            return
+        name = filedialog.askopenfilename(filetypes=[("ZIP","*.zip")]) if choice else filedialog.askdirectory()
+        if not name:
+            return
+        if not report and not messagebox.askokcancel("Экспериментальная сборка",
+                "Совпадение компонентов не гарантирует работу на магнитоле. Создать ZIP на ПК?"):
+            return
+        ext = ".json" if report else ".zip"
+        target = filedialog.asksaveasfilename(initialfile=("report" if report else "R7E-EXPERIMENTAL")+ext,
+                                               defaultextension=ext)
+        if not target:
+            return
+        for button in buttons:
+            button.config(state="disabled")
+        root.protocol("WM_DELETE_WINDOW",lambda:None)
+        finish(pool.submit(variant,Path(name),Path(target),report,updates.put))
     def start(archive):
         name = (filedialog.askopenfilename(title="Заводской архив", filetypes=[("ZIP","*.zip")])
                 if archive else filedialog.askdirectory(title="Укажите заводскую папку NAVIVUP"))
@@ -195,6 +221,8 @@ def gui():
         finish(pool.submit(convert,Path(name),Path(target),False,updates.put))
     buttons = [tk.Button(root,text=title,width=34,command=lambda i=i:start(i))
                for i,title in enumerate(["Выбрать папку NAVIVUP", "Выбрать заводской ZIP"])]
+    buttons.extend([tk.Button(root,text=title,width=34,command=lambda i=i:explore(i))
+                    for i,title in [(True,"Анализ другой прошивки"),(False,"Адаптация PS140 · тест")]])
     for button in buttons:
         button.pack(pady=5)
     tk.Label(root,text="Всё делаете на свой страх и риск. Автор ответственности не несёт.\nСкрипт только создаёт архив. Установка выполняется отдельно.").pack(pady=15)
@@ -209,9 +237,16 @@ if __name__ == "__main__":
         cli = argparse.ArgumentParser(description=__doc__)
         cli.add_argument("source",type=Path)
         cli.add_argument("-o","--output",type=Path,default=None)
-        cli.add_argument("--check-only",action="store_true")
+        modes=cli.add_mutually_exclusive_group()
+        for flag in ("--analyze","--adapt","--check-only"):
+            modes.add_argument(flag,action="store_true")
         args = cli.parse_args()
         try:
-            print(convert(args.source,args.output,args.check_only))
+            if args.analyze or args.adapt:
+                if args.adapt and not args.output:
+                    cli.error("Для --adapt укажите новый ZIP через -o")
+                print(variant(args.source,args.output,args.analyze,lambda t:print(t,file=sys.stderr)))
+            else:
+                print(convert(args.source,args.output,args.check_only))
         except Exception as exc:
             sys.exit(str(exc))
