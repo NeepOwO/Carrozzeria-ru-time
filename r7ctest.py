@@ -1,4 +1,5 @@
 from r7c import *
+from sh4_slots import check_slots
 import struct
 from clock_persist import encode,latest
 mask=0xffffffff
@@ -10,6 +11,7 @@ def verify(d):
  assert block==b
  ops={}
  def decode(buf,addr):
+  check_slots(buf,addr)
   for i in cs.disasm(bytes(buf),addr):
    op=i.mnemonic
    args=i.op_str.split(',')
@@ -32,7 +34,7 @@ def verify(d):
  mt=u(d,58682840)-origin
  assert block[mt:mt+84]==rom[rb+0xbfc070:rb+0xbfc070+84]
  assert block[mt+84:mt+140]==block[tap+84:tap+140]
- decode(d[56250604:56250610],56250604-cb)
+ decode(d[56250604:56250612],56250604-cb)
  decode(d[58682308:58682330],58682308-cb)
  events=[u(d,64802832+28*j+16)for j in range(11)]
  imports={v:k for k,v in nf.calls.items()}
