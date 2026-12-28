@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="ru"><meta charset="utf-8"><title>R9B · AVIC-RZ501</title><style>
+*{box-sizing:border-box}body{background:#0b111b;color:#edf4ff;font:16px/1.5 Segoe UI, sans-serif;margin:0 auto;width:min(94vw,832px);padding:4vh 0}main{overflow:hidden}article{width:832px;height:483px;position:relative;background:url(BACKGROUND);transform-origin:top left;overflow:hidden}header{position:absolute;left:27px;top:10px;width:496px;height:40px;display:flex;align-items:center;padding:0 6px;gap:12px;background:#ffffff25;border:2px solid #fff;border-radius:4px;font-size:23px;font-weight:600}header img{max-height:36px}button{position:absolute;color:#fff;cursor:pointer;background:transparent;border:solid transparent;border-width:0 18px;border-image:url(NORMAL) 0 18 fill stretch;font:500 24px Arial,sans-serif;text-shadow:0 1px 2px #000}button.on{border-image-source:url(SELECTED);color:#171717;text-shadow:none}button:active{border-image-source:url(PRESSED)}button:hover{filter:brightness(1.16)}button:focus-visible{outline:2px solid #8bf3ff}#return{position:absolute;top:0;right:0;width:154px;height:53px;background:url(RETURN) no-repeat;color:#222;padding:12px 0 0 62px;font:600 22px Segoe UI;cursor:pointer}h1{font-size:24px}p{color:#b4c6de}strong{color:#7edfff}.label{position:absolute;pointer-events:none;white-space:nowrap;font:22px/28px Arial;text-align:center;color:white;text-shadow:0 1px 2px black}
+.label.on{color:#161616;text-shadow:none}
+code{word-break:break-all}header img{max-width:42px}
+</style>
+<h1>AVIC-RZ501 · R9B · Реконструкция из ZIP</h1>
+<main><article><header><img src="ICON"><span></span></header><div id="return">Назад</div></article></main>
+<p><strong id="status"></strong></p>
+<p>Стрелки листают страницы. Номер страницы возвращает к выбранному поясу. Работают «Часы на видео», «Часовой пояс» и «Назад». Остальные пункты показаны для ориентира. Названия и координаты кнопок взяты из разметки. Шапка, шрифт, подсветка и обработка касаний воспроизведены приблизительно.</p>
+<p>SHA-256 · <code>DIGEST</code></p>
+<select id="lang"><option>Русский</option><option>English</option></select>
+<select id="variant"><option>4 + 1</option><option>3 + 1</option><option>2 + 1</option></select>
+<script>
+const rects=RECTS, pages=PAGES, a=document.querySelector('article')
+const menu=MENUDATA, lang=document.querySelector("#lang"), variant=document.querySelector("#variant")
+let video=0, pg=3, zone=26
+function place(type,[x,y,w,h,t]){
+ let el=document.createElement(type)
+ el.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px'
+ el.textContent=t
+ a.append(el)
+ return el
+}
+const buttons=rects.map((r,j)=>{
+ let b=place('button',r)
+ b.onclick=()=>{
+  if(j===8||j===9)pg=(pg+(j===8?4:1))%5
+  else if(j===10)pg=zone>>3
+  else if(pg*8+j<39)zone=pg*8+j
+  show()
+ }
+ return b
+})
+function show(){
+ reset()
+ buttons.forEach(b=>b.hidden=false)
+ buttons.forEach((b,j)=>b.classList.toggle('on',j<8 && pg*8+j===zone))
+ pages[pg].forEach((r,j)=>{
+  let el=place('div',r)
+  el.className='label'+(j<8 && pg*8+j===zone?' on':'')
+ })
+ document.querySelector('#status').textContent='Выбрано — '+pages[zone>>3][zone%8][4]+'   ·   Страница '+pages[pg][8][4]
+}
+function reset(){
+ a.querySelectorAll('.label,.extra').forEach(el=>el.remove())
+ buttons.forEach(b=>b.hidden=true)
+ a.querySelector('span').textContent=menu.header[lang.selectedIndex]
+}
+function display(isVideo=false){
+ reset()
+ let l=lang.selectedIndex
+ if(!isVideo)a.querySelector('span').textContent=menu.title[l]
+ document.querySelector('#status').textContent=isVideo?menu.help[l]:menu.title[l]
+ if(isVideo){
+  let guide=place('div',[16,384,800,48,menu.help[l]])
+  guide.className='extra label'
+ }
+ let rows=isVideo?menu.video:menu.variants[variant.selectedIndex]
+ rows.forEach((r,j)=>{
+  let b=place('button',[...r.slice(0,4),r[4+l]])
+  b.className='extra'+(isVideo&&j===video?' on':'')
+  b.style.fontSize=r[3]===132?'18px':(isVideo?'22px':'17px')
+  b.style.padding='0'
+  b.style.whiteSpace='pre-line'
+  b.dataset.name=r[6]
+  if(isVideo)b.onclick=()=>{video=j;display(true)}
+  else if(r[6].startsWith('VideoTimeDispSet'))b.onclick=()=>display(true)
+  else if(r[6]==='DayBtn2')b.onclick=show
+ })
+}
+document.querySelector('#return').onclick=()=>display()
+variant.onchange=lang.onchange=()=>display()
+function resize(){let m=a.parentNode,k=m.clientWidth/832;a.style.transform='scale('+k+')';m.style.height=483*k+'px'}
+onresize=resize
+display()
+resize()
+</script></html>
