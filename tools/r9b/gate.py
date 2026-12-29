@@ -165,8 +165,9 @@ def verify(ref,path,dest):
             assert table==z.read(ROOT+n)
     test_rom.rom=old
     test_rom.verify(d)
-    subprocess.run([sys.executable,str(Path(__file__).with_name('calendar_lab.py'))],check=True)
-    subprocess.run([sys.executable,str(Path(__file__).with_name('negative.py')),str(ref),str(path)],check=True)
+    import calendar_lab, negative
+    calendar_lab.verify()
+    negative.verify(ref,path)
     dest.mkdir(exist_ok=True,parents=True)
     render(dest,buttons,pages,assets,digest,menu_data)
     assert digest==e.digest(path.read_bytes())
@@ -187,7 +188,10 @@ def render(dest,buttons,pages,assets,digest,menu_data):
     f=dest/'R9B.html'
     f.write_text(html,encoding='utf8')
     with sync_playwright() as pw:
-        browser=pw.chromium.launch()
+        options={}
+        if getattr(sys,'frozen',False):
+            options['executable_path']=str(Path(sys._MEIPASS)/'renderer/chrome-headless-shell.exe')
+        browser=pw.chromium.launch(**options)
         tab=browser.new_page(viewport={'width':1024,'height':800})
         tab.goto(f.resolve().as_uri())
         tab.evaluate('document.fonts.ready')

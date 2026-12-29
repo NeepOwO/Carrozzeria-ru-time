@@ -2,7 +2,12 @@ from pathlib import Path
 import os,json,shutil,ctypes,zipfile,hashlib,time,tempfile,stat
 from ctypes import wintypes as wt
 import engine as e
+import sys
+if not getattr(sys,'frozen',False):
+    sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'r9b'))
 import upgrade9
+assert upgrade9.VER==0x04011017
+R9B_SHA='e454ce18028acc914e06f72356f4f14e6215307001a5697b10caa9deaab8e975'
 base=Path(__file__).parent
 def check(ok,key):
     if not ok: raise ValueError(key)
@@ -58,8 +63,10 @@ def analyze(src):
                 info.update(kind='custom',model=m)
     if info['root']=='NAVIVUP/AVICRZ09/' and info['files']==json.loads((base/'r9.json').read_text()):
         info.update(kind='R9',model='501')
+    if info['root']=='NAVIVUP/AVICRZ09/' and info['files']==json.loads((base/'r9b.json').read_text()):
+        info.update(kind='R9B',model='501')
     if info.get('model')=='501' and info['kind'] in ('stock','R8','custom') and (info['kind']=='stock' or int(info['version'],16)==upgrade9.VER8):
-        info.update(target='R9',output_version=hex(upgrade9.VER),matches=['AVIC-RZ501'])
+        info.update(target='R9B',output_version=hex(upgrade9.VER),matches=['AVIC-RZ501'])
         info.pop('blocked',None)
     else:info['target']='R8'
     return info
@@ -80,15 +87,17 @@ def build(src,info,work,pic):
             z.writestr(root+n,data)
     with zipfile.ZipFile(orig) as z:
         for n,h in info['files'].items():check(e.digest(z.read(root+n))==h,'changed')
-    if info['target']=='R9':
+    if info['target']=='R9B':
         out=dest/upgrade9.MARK
         with tempfile.TemporaryDirectory(dir=dest) as tmp:
             plain=Path(tmp)/'R8.zip'
             if info['kind']=='stock':e.variant(orig,plain,False,lambda x:None)
-            elif info['kind']=='custom':upgrade9.restore8(orig,plain)
+            elif info['kind']=='custom':restore8(orig,plain)
             else:plain=orig
             result=upgrade9.convert(plain,Path(tmp)/out.name)
-            check(result==json.loads((base/'r9.json').read_text()),'changed')
+            candidate=Path(tmp)/out.name
+            check(result==json.loads((base/'r9b.json').read_text()) and sha(candidate)==R9B_SHA,'changed')
+            candidate.with_suffix('.audit').rename(out.with_suffix('.audit'))
             (Path(tmp)/out.name).rename(out)
     else:
         out=dest/('R8-'+info.get('model','experimental')+'.zip')
@@ -142,3 +151,39 @@ def write_usb(key,bundle,info):
         if saved.exists() and not live.exists():saved.rename(live)
         raise
     return count
+
+# Rebuild the known plain R8 on disk; reject any remaining differences.
+def restore8(source,dest):
+    import struct
+    def check(ok):
+        if not ok:raise ValueError("changed")
+    with e.package(source) as (root,platform,names,read):
+        check(root=='NAVIVUP/AVICRZ09/' and set(names)==set(upgrade9.stock8))
+        check(e.Platform(read(platform)).ver==upgrade9.VER8)
+        records={n:e.crc_record(read(n)) for n in names}
+        original=e.Platform(read(platform))
+        for k in ('PS140PLT.VER','PS140APL.VER'):
+            e.version_table(k,read(k),original,records,{platform:original.data})
+        rows=e.load_catalog()['501'][1]
+        with zipfile.ZipFile(dest,'x',zipfile.ZIP_STORED) as z:
+            for row in rows:
+                n=row[0][len(root):]
+                data=bytearray(read(n))
+                if n==e.ART:
+                    p,c,names_at,ns,base,sz=struct.unpack_from('<6I',data,20)
+                    check(p+c<=len(data) and c%16==0)
+                    offsets={}
+                    for j in range(p,p+c,16):
+                        a=names_at+e.word(data,j+4)
+                        name=data[a:a+100].decode('utf-16le',errors='ignore').split(chr(0))[0].replace(chr(92),'/')
+                        if name in ('mn/P24_bmp/P24_MN_0001.bmp','mn/P24_bmp/P24_MN_0002.bmp'):
+                            offsets[name]=base+e.word(data,j+8)
+                    x,y=[offsets[k] for k in sorted(offsets)]
+                    check(max(x,y)+1205622<=len(data))
+                    data[y+54:y+1205622]=data[x+54:x+1205622]
+                elif n in (e.PLT,'PS140PLT.VER','PS140APL.VER'):
+                    for pos,encoded in row[-1]:
+                        part=e.base64.b64decode(encoded,validate=True)
+                        data[pos:pos+len(part)]=part
+                check(e.digest(data)==upgrade9.stock8[n])
+                z.writestr(root+n,data)

@@ -2,7 +2,7 @@
 
 Русский и английский интерфейс, выбор часового пояса и полноэкранные часы по касанию для Pioneer Carrozzeria.
 
-[AVIC-RZ501 · R9B TEST · ZIP](https://github.com/NeepOwO/Carrozzeria-ru-time/releases/download/r9b-test/AVIC-RZ501-R9B-TEST.zip) · [Установка](INSTALL.md) · [Своя заставка](SPLASH.md)
+[Мастер R9B · Windows x64](https://github.com/NeepOwO/Carrozzeria-ru-time/releases/download/r9b-test/Carrozzeria-R9B.exe) · [AVIC-RZ501 · R9B TEST · ZIP](https://github.com/NeepOwO/Carrozzeria-ru-time/releases/download/r9b-test/AVIC-RZ501-R9B-TEST.zip) · [Установка](INSTALL.md) · [Своя заставка](SPLASH.md)
 
 > [!WARNING]
 > **Всё делаете на свой страх и риск. Автор ответственности не несёт.** Возможны потеря настроек, перезагрузки и полный отказ магнитолы. Наличие резервной копии не гарантирует восстановление.
@@ -24,7 +24,11 @@
 
 ## Мастер для Windows
 
-**На AVIC-RZ501 используйте готовый ZIP R9B.** Старый мастер R9 создаёт пакет с ошибкой меню. Для других поддерживаемых моделей сохраняется прежний [мастер Windows x64](https://github.com/NeepOwO/Carrozzeria-ru-time/releases/download/r9-test/Carrozzeria-R9.exe). Храните заводскую копию отдельно.
+[Скачать Carrozzeria-R9B.exe](https://github.com/NeepOwO/Carrozzeria-ru-time/releases/download/r9b-test/Carrozzeria-R9B.exe) · [SHA-256 программы](Carrozzeria-R9B.exe.sha256)
+
+Для AVIC-RZ501 мастер собирает R9B TEST из заводской базы 0x04011000 или R8 версии 0x04011014, включая вариант с дополнительной заставкой. Выходной ZIP со штатной графикой должен совпасть с опубликованным R9B вплоть до SHA-256. Старый мастер R9 для RZ501 не используйте.
+
+Проверки и построение макета выполняются локально. Python и отдельный браузер для EXE не нужны. Программа не подписана. Для других поддерживаемых моделей сохраняются профили R8.
 
 Модели нет в списке? [Проверьте возможность адаптации](PORTING.md). Совпадение компонентов позволяет собрать экспериментальный ZIP на ПК, но не гарантирует работу оборудования.
 

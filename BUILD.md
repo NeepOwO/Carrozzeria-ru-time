@@ -9,9 +9,7 @@
 
 [Сборка, макет и автоматические проверки](tools/r9b/README.md) · [Установка готового ZIP](INSTALL.md) · [Правила выпуска](AGENTS.md)
 
-Мастер R9 не собирает R9B. На RZ501 в R9 обнаружено расхождение подписей и действий. Не устанавливайте её.
-
-## Старый мастер для остальных моделей
+Мастер R9B запускает сборщик и приёмку из tools/r9b для RZ501. В сборку EXE входят Playwright и Chromium Headless Shell. Профили остальных моделей остаются на R8.
 
 ## Windows x64
 
@@ -19,10 +17,13 @@
 
 ```powershell
 python -m pip install -r requirements.txt
+python -m playwright install --only-shell chromium
 python prep.py ../Carrozzeria_R8.py
 python wizard.py
 ```
 
-Для сборки EXE запустите `./build.ps1`. Результат появится в `dist/Carrozzeria-R9.exe`. Встроенная проверка `--check-app` загружает профили, оба языка и графику. Запускать её можно отдельно.
+Для сборки EXE запустите `./build.ps1`. Результат появится в `dist/Carrozzeria-R9B.exe`. Встроенная проверка `--check-app` загружает профили, оба языка и графику. Запускать её можно отдельно.
 
 [Сборка R8](BUILD-R8.md) · [Сборка R7E](BUILD-R7E.md) · [Другие модели](PORTING.md)
+
+Проверка EXE без доступа к USB выполняется командой `dist/Carrozzeria-R9B.exe --check-build путь_к_копии новый_каталог`. Дождитесь файла PASS.txt или FAIL.txt. При успехе сохраняются исходный комплект, готовый ZIP и отчёт с макетом.

@@ -23,7 +23,7 @@ def local(y,month,day,h,m,offset):
   day=1;month+=1
   if month==13:y+=1;month=1
  return y,month,day,total//60,total%60
-if __name__=='__main__':
+def verify():
  assert local(2026,12,27,8,45,420)==(2026,12,27,15,45)
  count=0
  for i,page in enumerate(PAGES):
@@ -38,3 +38,5 @@ if __name__=='__main__':
      count+=1
  print(count,'calendar tests',len(OFFSETS),'zones',len(PAGES),'pages')
  for page in PAGES:print([caption(z) for z in page])
+
+if __name__=='__main__':verify()

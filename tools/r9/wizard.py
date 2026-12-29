@@ -67,7 +67,7 @@ class Task(QThread):
         except Exception as ex:self.error=ex;self.trace=traceback.format_exc()
 class Wizard(QMainWindow):
     def __init__(self):
-        super().__init__();self.setWindowTitle('Carrozzeria RU Time   ·   R9')
+        super().__init__();self.setWindowTitle('Carrozzeria RU Time   ·   R9B')
         self.prefs=QSettings('Carrozzeria','RU-Time')
         self.en=self.prefs.value('lang','RU')=='EN'
         self.work=Path(QStandardPaths.writableLocation(QStandardPaths.DocumentsLocation))/'Carrozzeria'
@@ -167,7 +167,7 @@ class Wizard(QMainWindow):
             QMessageBox.information(self,'AVIC-RZ501',str(f)+'\n'+self.sdguide())
         else:self.pic=Path(s);self.draw()
     def sdguide(self):
-        return self.t('RZ501. Скопируйте OPENING.jpg в корень SD. Вставьте SD. Настройки → Система → Прочие → Заставка. Подтвердите импорт. Если установлена R8 с наложением, сначала обновите до R9.','RZ501. Place OPENING.jpg in the root of an SD card. Insert SD. Settings → System → Other → Opening screen. Confirm import. If R8 has an overlay, update to R9 first.')
+        return self.t('RZ501. Скопируйте OPENING.jpg в корень SD. Вставьте SD. Настройки → Система → Прочие → Заставка. Подтвердите импорт. Если установлена R8 с наложением, сначала обновите до R9B.','RZ501. Place OPENING.jpg in the root of an SD card. Insert SD. Settings → System → Other → Opening screen. Confirm import. If R8 has an overlay, update to R9B first.')
     def guide(self):
         if self.mode=='end':
             return self.t('Установка прошивки','Install firmware'),[
@@ -217,7 +217,7 @@ class Wizard(QMainWindow):
         layout=lay(frame,True,gap=0)
         side=named(QFrame(),'aside');side.setFixedWidth(245)
         s=lay(side,m=19,gap=6)
-        add(s,10,label('Carrozzeria','brand'),label('RU TIME   /   R9','eyebrow'),29,label(t('ЭТАПЫ ОБНОВЛЕНИЯ','UPDATE STEPS'),'caption'),9)
+        add(s,10,label('Carrozzeria','brand'),label('RU TIME   /   R9B','eyebrow'),29,label(t('ЭТАПЫ ОБНОВЛЕНИЯ','UPDATE STEPS'),'caption'),9)
         for i,k in enumerate(t(['Флешка','Снятие прошивки','Совместимость','Адаптация','Запись на USB','Установка'],['USB drive','Read firmware','Compatibility','Adapt firmware','Write to USB','Installation']),1):
             add(s,label(('✓' if i<n else str(i).zfill(2))+'     '+k,'now' if i==n else 'done' if i<n else 'step'))
         add(s,None,label(t('⚠   Важно','⚠   Important'),'amber'),label(self.warning(),'caption',True),5)
@@ -263,13 +263,13 @@ class Wizard(QMainWindow):
             cur=t('Заводская копия','Factory package') if exact else t('Источник не подтверждён','Unconfirmed origin') if unknown else t('R8 с дополнительной заставкой','R8 with an overlay') if kind=='custom' else 'Carrozzeria '+kind
             add(body,card(label(m,'title'),row(para(cur),None,label(i['version'],'eyebrow')),row(para(t('Проверено файлов','Files checked')),None,label(str(len(i['files'])),'good'))))
             back(self.start);add(nav,btn(t('Отчёт','Report'),self.save_report))
-            if exact or i['target']=='R9' or (unknown and test and not bad):
+            if exact or i['target']=='R9B' or (unknown and test and not bad):
                 reason=t('Файлы совпали с заводской версией.','Stock file hashes match.') if exact else t('Экспериментальная сборка только на ПК. Нужен стенд с возможностью восстановления.','Experimental PC build only. Test on a bench with recovery available.')
-                if not exact and i['target']=='R9':
-                    reason=t('Мастер сверит R8 и соберёт R9 без второго слоя заставки. Сохраните исходный заводской комплект отдельно.','The wizard will check R8 and build R9 without the overlay. Keep your original factory backup separately.')
+                if not exact and i['target']=='R9B':
+                    reason=t('Мастер сверит R8 и соберёт R9B без второго слоя заставки. Сохраните исходный заводской комплект отдельно.','The wizard will check R8 and build R9B without the overlay. Keep your original factory backup separately.')
                 if model=='09':reason+=t(' Общий пакет. По нему нельзя определить точную модель.',' Shared package. Exact model cannot be identified.')
                 add(body,card(label(t('Доступна адаптация','Adaptation available')+'   →   '+i['output_version'],'good'),para(reason)))
-                agree=QCheckBox(t('Сверил модель и версию на магнитоле','I checked the model and version on the unit') if exact or i['target']=='R9' else t('Понимаю риск экспериментальной сборки','I understand this is experimental'))
+                agree=QCheckBox(t('Сверил модель и версию на магнитоле','I checked the model and version on the unit') if exact or i['target']=='R9B' else t('Понимаю риск экспериментальной сборки','I understand this is experimental'))
                 add(body,agree)
                 z=action(t('Настроить ','Configure ')+i['target'],lambda:self.go('adapt'),False);agree.toggled.connect(z.setEnabled)
             elif unknown:
@@ -286,10 +286,10 @@ class Wizard(QMainWindow):
         elif self.mode=='adapt':
             target=self.info['target']
             title(t('Адаптация прошивки','Adapt firmware'),self.info['matches'][0]+'   →   '+self.info['output_version'])
-            desc=t('39 смещений UTC, 5 страниц, дата и время из UTC. R9 для RZ501 проверена только на ПК.','39 UTC offsets, 5 pages, date and time from UTC. R9 for RZ501 is PC-tested only.') if target=='R9' else t('11 часовых поясов, большие часы по касанию.','11 time zones and full-screen clock.')
+            desc=t('39 смещений UTC на 5 страницах. «Часовой пояс» под «Заставкой», «Часы на видео» отдельно. R9B для RZ501 проверена только на ПК.','39 UTC offsets on 5 pages. Time zone below Startup image, separate Video clock controls. R9B for RZ501 is PC-tested only.') if target=='R9B' else t('11 часовых поясов, большие часы по касанию.','11 time zones and full-screen clock.')
             add(body,hero(t('Русский и English','Russian and English'),desc),label(t('Одна заставка при запуске','One startup screen'),'title'))
-            if target=='R9':
-                add(body,para(t('Второго слоя в R9 нет. Для своей заставки сохраните OPENING.jpg на SD и импортируйте в настройках магнитолы. В ZIP картинка не встраивается.','R9 has no overlay. Save OPENING.jpg to SD and import it in the unit settings. The picture is separate from the ZIP.')),row(btn(t('Подготовить JPEG для SD','Export JPEG for SD'),lambda:self.picture(True)),None))
+            if target=='R9B':
+                add(body,para(t('Второго слоя в R9B нет. Для своей заставки сохраните OPENING.jpg на SD и импортируйте в настройках магнитолы. В ZIP картинка не встраивается.','R9B has no overlay. Save OPENING.jpg to SD and import it in the unit settings. The picture is separate from the ZIP.')),row(btn(t('Подготовить JPEG для SD','Export JPEG for SD'),lambda:self.picture(True)),None))
             else:add(body,para(t('В сборке остаётся штатная графика.','The build keeps the original graphics.')))
             add(body,label(str(self.work),'caption',True))
             back(lambda:self.go('match' if self.info['kind']!='unknown' else 'check'))
@@ -299,7 +299,7 @@ class Wizard(QMainWindow):
             add(body,self.drives(),card(label(t('Входной пакет сохранён и проверен','Input package saved and verified'),'good'),para(str(self.bundle[0].parent)),label(t('Установка может начаться автоматически','Installation may start automatically'),'amber',True),para(t('Сверьте модель. Предыдущая папка NAVIVUP будет переименована. Несовместимая прошивка может вывести магнитолу из строя.','Check your model. The old NAVIVUP folder will be renamed. Incompatible firmware may disable your unit.'))))
             add(nav,btn(t('Открыть папку','Open folder'),lambda:os.startfile(self.bundle[0].parent)))
             back(self.start)
-            if self.info['kind']=='stock' or self.info['target']=='R9':
+            if self.info['kind']=='stock' or self.info['target']=='R9B':
                 consent=QCheckBox(t('Действую на свой страх и риск','I proceed at my own risk'));add(body,consent)
                 z=action(t('Записать на USB','Write to USB'),self.write,False);consent.toggled.connect(lambda x:z.setEnabled(x and bool(self.key)))
             else:add(body,para(t('Экспериментальный ZIP сохранён. Запись отключена.','Experimental ZIP saved. USB writing disabled.')))
@@ -315,6 +315,21 @@ def failure(tp,err,tb):
         QMessageBox.warning(None,'Carrozzeria',str(err)[:320])
     else:sys.__excepthook__(tp,err,tb)
 if __name__=='__main__':
+    if '--check-build' in sys.argv:
+        # Exercise the same backend without enumerating or writing USB drives.
+        work=Path(sys.argv[3])
+        work.mkdir(parents=True,exist_ok=False)
+        try:
+            src=Path(sys.argv[2])
+            info=b.analyze(src)
+            assert info['target']=='R9B'
+            out,digest,n,backup=b.build(src,info,work,None)
+            assert digest==b.R9B_SHA and n==56 and b.analyze(out)['kind']=='R9B'
+            (work/'PASS.txt').write_text(info['kind']+' '+digest)
+        except Exception:
+            (work/'FAIL.txt').write_text(traceback.format_exc(),encoding='utf8')
+            sys.exit(1)
+        sys.exit(0)
     if '--check-app' not in sys.argv:sys.excepthook=failure
     QApplication.setAttribute(Qt.AA_EnableHighDpiScaling)
     app=QApplication(sys.argv);app.setStyle('Fusion');app.setStyleSheet(STYLE)

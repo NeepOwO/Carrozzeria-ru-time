@@ -103,7 +103,7 @@ def transform(raw):
         nop(t,t+10);half(t,mov(m,0))
     from menu import build
     import ui_zip as ui
-    packed=build(ui.unpack(Path(__file__).parent.joinpath('../r9a/pages.lzx').read_bytes(),16))
+    packed=build(ui.unpack((Path(__file__).parent/('pages.lzx' if getattr(__import__('sys'),'frozen',False) else '../r9a/pages.lzx')).read_bytes(),16))
     t,x,n=old.files[e.LAYOUT]
     check(x+max(n,len(packed))<=page and not any(d[x+n:x+len(packed)]))
     d[x:x+max(n,len(packed))]=packed.ljust(n,b'\0')
